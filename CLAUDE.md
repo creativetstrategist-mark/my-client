@@ -96,3 +96,8 @@ Bjorn Santoku, Tiger Cleaver, Knife Sharpener), written as "Broll clip of <scene
 other-knife montages), and leave
 every filled cell, property and Status untouched. Don't run it on a brief the
 user hasn't named.
+
+**AppLovin hard rule:** if the concept name contains "Applovin", every clip
+must be b-roll of a knife cutting food (meat or veggies): no talking heads,
+no montages, no forging clip, no collage, no unboxing or holding shots, no
+paper or bottle cuts. See the skill's step 5.

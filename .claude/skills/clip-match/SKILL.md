@@ -79,6 +79,8 @@ Fetch the page and note:
   → that footage wins for the beat it names.
 - **Clips already used** in filled Visual cells (by scene name): don't reuse
   them.
+- **AppLovin:** if the `Concept Name` (or page title) contains "Applovin" in
+  any case, the AppLovin hard rule in step 5 applies to every cell you fill.
 
 ### 3. List the empty Visual cells
 
@@ -107,6 +109,36 @@ library currently has more than 100 clips, so expect at least 2 pages. Always
 load live (the team adds clips every few days); don't cache.
 
 ### 5. Match each empty row
+
+**AppLovin hard rule (the user's rule, 30 Nov 2026).** It overrides
+everything below, including the fixed visuals, Multi and PSH rules and the
+brief's own shot requests. AppLovin is a strict platform: it only accepts knife
+ads that show a knife cutting food. When the concept name contains "Applovin":
+- Every entry in every cell you fill is a b-roll clip of a knife **cutting
+  food, meat or veggies**: slicing, chopping, dicing or carving steak,
+  chicken, roast, brisket, ribs, onion, tomato, cucumber, peppers, herbs,
+  fruit and so on.
+- **Banned:**
+  - talking heads, and anyone talking, presenting, pitching or reacting
+  - selfies
+  - unboxing, box, gift, holding, turning or "catching the light" shots
+  - knives planted in, or lying beside, food
+  - every montage line, `Hand forging clip` and the 12-tile collage
+  - cutting anything that isn't food (paper, bottles, cardboard, watch
+    bands, foam, cord)
+- Prefer `Hands only` or `No person` cutting clips. A `Solo` or `Couple`
+  clip is OK only when its name is purely the cut (e.g. "Wife slicing raw
+  chicken breast with Feather"). Never use one that talks, presents or reacts.
+- A line that features a knife with no library gets `broll clip of cutting
+  food using <knife>`, not its montage. In a Multi brief, use that knife's own
+  library cutting clips.
+- PSH-only AppLovin briefs: only `PSH-CUT` shots that cut food (never CUT28,
+  which is paper).
+- No gap notes. Offer, social-proof, box and story beats all get food-cutting
+  clips that fit the line's mood. If the brief itself asks for a non-cutting
+  shot, still write cutting clips and flag the conflict in the report.
+- Filled cells stay untouched. List any filled cell that breaks this rule in
+  the report so the user can decide.
 
 **Fixed visuals come first.** These are the user's house rules. Write the
 text exactly as shown, as a plain line (no link):
