@@ -5114,6 +5114,162 @@ With yesterday's set that is **seven wordings in two days**, two of them phrases
 struck once already, and the variation is now *inside a single concept family*.
 This has been raised three entries running. It is one sentence, written once.
 
+## 🚨 18 assigned, and the stale-count flag inverts (2026-11-30)
+
+The largest run in this play: **18 briefs, all Andy's, all gate-clean**, queue empty
+at the close. Four days since the last sweep.
+
+| Concept | Briefs | Editors |
+|---|---|---|
+| One Knife Away | NK1040, NK1041, NK1042 | Hammad, Onyeka, Anas |
+| Which Knife To Pick | NK1043, NK1044, NK1045 | Hasnain, Anas, Naveed |
+| Sharpener iterations | NK1054, NK1055, NK1056, NK1057 | Umar ×4 |
+| **AppLovin 60s** | NK1058–NK1065 | Umar ×3, Onyeka ×2, Hasnain, Hammad, Naveed |
+
+No due day was named, so nothing was threaded.
+
+### 🆕 Three new things in the schema
+
+- **`Content` = `AI VO Whisper`** (NK1045, 1054, 1058, 1061, 1065) and **`AI VO ASMR`**
+  (NK1059). Whisper/ASMR is now a content type, not a note.
+- **`Ite-Voice`** and **`Ite-Length`**, which bring the iteration axes to five:
+  `Ite-Script` (new script), `Ite-Reskin` (new visuals), `Ite-Product` (new knife),
+  `Ite-Voice` (new voice treatment), `Ite-Length` (new platform cut).
+- **A platform content rule, which is a new class entirely.** All eight AppLovin
+  briefs carry the same red callout:
+
+  > *"The video is under a minute. It should never go over a minute."*
+  > *"**Only use clips of the knife cutting fruits, meats or food. NEVER EVER show a
+  > clip of the knife not cutting food in the video.** If you do, you will have to
+  > revise the video to remove it. **It's not allowed on the platform.**"*
+
+  Everything in this file until now has been a brand rule. This is a **distribution
+  constraint**, and it is stricter than anything Meta imposes.
+
+  ⚠️ **And it has a gap.** The instruction on each is *"Re-cut your NK### project"* —
+  projects cut for Meta, before this rule existed, whose libraries are full of
+  knife-not-cutting shots. The editor is told what is forbidden and which project to
+  re-cut, but **not which inherited clips qualify**. **NK1058's Visual column is
+  empty throughout**, so Umar has the restriction, the script, and no shot list.
+  The other seven do list food-cutting clips, so the fix is one brief, not eight.
+
+### 🚨 The stale customer count: the flag inverts
+
+**NK1055 and NK1057 each carry a new ⚠️ "Accuracy guards for this brief" block — and
+the guard specifies the stale number:**
+
+> NK1055: *"**The customer count on screen is 100,000.** No review counts or star ratings."*
+> NK1057: *"No review counts or star ratings on screen. **The customer count (100,000) is fine.**"*
+
+For three weeks this file has treated the 100,000/147,000 fork as a fact that keeps
+slipping through, and proposed making the rule travel. **The rule now travels. It
+carries the wrong number.**
+
+**But it is not a position, and NK1061 proves it**: *"**Over 147,000 customers.**"*
+Same author, same sweep, same day. So Andy does not believe 100,000 — **the accuracy
+block is itself inherited boilerplate, carrying a value that was corrected after the
+block was written.**
+
+> **The mechanism built to stop stale facts is transmitting one.** That is a sharper
+> and more useful statement than "the number is wrong again", and it means the fix is
+> to correct the guard block at source, not to ask for more guard blocks.
+
+Count in this sweep: **100,000 in six briefs** (NK1040, 1041, 1042, 1044, 1045, 1054,
+plus the two guard blocks and NK1055's on-screen super), **147,000 in one** (NK1061).
+
+### ⚠️ Correcting my own last two entries, again — old copy is right, new writing is wrong
+
+The 11-25 and 11-26 entries built an inheritance story: the Santoku error comes from
+source material, the briefs faithfully transmit it. **This sweep inverts that.**
+
+| Brief | Source | Santoku facts |
+|---|---|---|
+| **NK1063** | word-for-word re-cut of **shipped NK599** | *"a dragon **sculpted** into the **brass** bolster"*, *"a handle **carved by hand**"*, *"**Brass bolster**"* — **all correct** |
+| **NK1040** | newly written this week | *"a **copper** bolster shaped like a dragon"*, *"**rosewood** handle"* |
+| **NK1041** | newly written this week | *"a **copper** dragon wrapped round the bolster"*, *"**rosewood** in the hand"* |
+
+**The produced archive is accurate. The fresh writing is not.** And both NK1040 and
+NK1041 contain the contradiction inside themselves: their **Visual cells say
+"brass dragon"** (from Mark's Broll Selection) while their **VO says copper**.
+
+So the sequence is: correct in the shipped scripts → correct in Mark's briefs →
+correct in Mark's clip library → **wrong in Mauro's PSH shot list and wrong in newly
+written VO**. Fixing the shot-list cell remains worth doing and remains insufficient.
+**The thing I have not found is what Andy writes Santoku copy *from* when writing
+fresh**, and three entries of mine have each claimed to have found it. I should stop
+claiming the cause and report the distribution.
+
+### 🚨 "Five times sharper than average knives" is live in a shipped ad
+
+**NK1062** says: *"is **five times sharper than average knives**, and stays that way"*
+— and its instruction is *"The script below is the NK862 script, **word for word**"*.
+
+This is the invented-multiplier class **Mark personally ordered fixed on 2026-10-20**
+(NK646's *"three times the control"*), generalised by NK911/912 to *"a feeling, not a
+measurement"*, and recorded on 11-09 across all six of NK800–805. **It is in a
+produced ad (NK862) and is now being copied forward by instruction into three more
+exports.** Same mechanic in NK1043/1044/1045: *"the finger hole gives you **ten times
+more control**"*, in all three cuts.
+
+**This is the most actionable item in the sweep**, because the fix is at the source
+script, and every `Ite-Length` re-cut of it inherits the claim verbatim.
+
+### ⚠️ Other claims with explicit rules against them
+
+All in NK1043/1044/1045, which share a script:
+
+- **"sixty-seven layers of Damascus steel"** — the layer count NK1019 bans by name
+  (*"No spec stack. No layer counts, hardness numbers or steel names"*) and NK637 was
+  flagged for.
+- **"The Tiger Cleaver: ten inches of pure steel"** — the size claim NK913/NK914
+  retired by rule (*"never its size"*).
+- **"We invented the finger hole five years ago, it took the internet by storm, and
+  everyone started copying it"** — a **priority-of-invention claim**, new to this file
+  and the one with legal rather than brand exposure.
+
+And scarcity on the wrong products: **NK1042 says the Blackout is *"the one that sells
+out every batch"*** against Mark's *"Scarcity is the Feather's only; never on the
+Blackout"*; NK1041 puts *"neither stays on the shelf long"* on the Santoku, which has
+no run limit. **"Biggest deal we've ever run"** appears in five briefs.
+
+### ✅ What is getting better, and it is a lot
+
+This file has been one-sided, so this is recorded at equal length.
+
+- **NK1045 is the best-built brief in the corpus, Andy's or Mark's.** A locked script
+  with a full VO block, *"This brief is 5 assets, not one"*, sound design treated as
+  half the ad, *"Do not generate new AI footage without asking Mark or Andy first"*,
+  and a **"Check before you upload" checklist** ending with *"Put the Frame **folder**
+  URL in Delivery Link (Copy folder URL). Not an f.io share link."* — which is exactly
+  the delivery step this play depends on.
+- **The ordered length fallback**, on all eight AppLovin briefs: *"If the cut lands
+  over 55 s, cut these lines in this order and nothing else: 1)… 2)… **Never add
+  words.**"* A precise answer to a real editing problem.
+- ✅ **The bleep instruction exists now.** NK1061's profane customer-comment hook
+  carries *"Bleep it: middle of the word only, 'F\*ck' in captions"*. That closes the
+  NK769/NK779 flag — profanity in a hook with no bleep instruction — open since 11-09.
+- ✅ **The `\[customer voice\}` bracket typo is fixed** (NK1057 pairs them correctly).
+- ✅ **The BJORN pronunciation note has propagated** from Mark's NK947 into NK1044.
+- ✅ **Both sides of the knife/sharpener conflict are now guarded** — correcting
+  yesterday's flag that only the knife briefs were. NK1054/1055/1056/1057 all say
+  *"The demo knife is a plain supermarket kitchen knife, **never one of ours**"*, the
+  mirror of Mark's *"never show or name the Rolling Sharpener"*.
+- ✅ **Black Friday and Evergreen are cleanly separated**: the sharpener iterations say
+  *"Evergreen: no Black Friday, no season, no date on screen"*, where NK896 last week
+  was explicitly a Black Friday story.
+
+**So the split is now clean and worth stating plainly: Andy's production craft is the
+strongest in the corpus and improving weekly. The defect is confined to product facts
+and claim hygiene — and the one place that could fix both, the accuracy-guard block,
+is carrying a stale value.**
+
+### Umar's load
+
+**Seven of 18 to Umar** (NK1054–1058, 1060, 1063), the third sweep running where he
+takes the largest share. Six of the seven are re-cuts of his own existing projects,
+which is the cheapest possible work per brief — but it is the third consecutive run,
+and the pattern is now worth a scheduling decision rather than another note.
+
 ## Run history
 
 ¹ Out-of-scope rows are **not counted here**, per the hard rule — the column
@@ -5172,3 +5328,4 @@ a malformed row). See *What "never touch" covers*.
 | 2026-11-25 | **8** | — | — | 0 | **Seventh "assign task due on friday", and the day's largest sweep.** Four of Mark's (NK1028→Renniel, NK1029→Abdul, NK1030→Ali, NK1031→Umar) and **four of Andy's that arrived mid-run** (NK1010/1011/1012/1013→Umar) — created 05:48–07:33 but released into the queue after the opening query, the **NK708 pattern for the third time**; the closing re-query caught them. All eight gate-clean on all three person-naming tokens; the COLD 7 briefs carry 6 naming rows each for 5 hooks. 🎯 **Headline: the propagation finding is traced to a single table cell.** `PSH-PROD22` in Mauro's **Nov 2026 B-roll shot list** reads *"Engraving pass, then the **dragon copper bolster** rotating, **rosewood handle**"* — **both wrong facts in one cell**, inherited verbatim by NK1010 (×2) and NK1012 (×3). **And the same table's Blackout row is right** (*"the opener on the handle end"*), which is why **NK1013 is right too** (*"The bottle opener is in the handle, never the blade"*, ebony handle). So the two briefs are two faithful transcriptions of one source that is right in one row and wrong in another — not a careful author and a careless one. ⚠️ **This corrects the previous two entries**: the leverage is **not** pasting Mark's callouts into Andy's templates (aimed one level too high) but **fixing one cell** — to *"the sculpted dragon brass bolster rotating, hand-carved wood handle"*. **Not done**: the shot list is outside this play's remit and changing brand facts in shared source material is Mark's call; put to him with the replacement ready. **The standing finding is now narrower and more useful: the recurring product errors are a source-data problem, not an authoring or knowledge one.** ✅ **`Ite-Product` is a third iteration axis** (script and card timing locked, the knife changes), joining `Ite-Script` and `Ite-Reskin`. ✅ **Class 1: a declared verbatim lift** — NK1011/1012/1013 share COLD 7's cards word for word and each says so, so post; but *"nothing needed rewriting"* **bypasses every copy rule written since COLD 7 shipped**, carrying **`WELL BALANCED`** (the NK579 balance ban, flagged on NK645 and NK653) and the on-screen typo **`EVERY OCCASIONS`** into 15 exports. **Mark's NK1021 handled inherited copy the opposite way, with a fix list — that is the approach that works.** ⚠️ **Four different guarantee stacks in one day**, including *"free returns"* and *"FREE SHIPPING"* — both struck once already (NK1021's fix list cut *"Free returns"*; NK1029's callout refused *"free shipping"*). One canonical stack would end it. ⚠️ **Five of the eight went to Umar**, on top of NK1017 and NK1021 earlier today: seven in a day. |
 | 2026-11-25/26 | **12** | — | — | 0 | **The largest run in this file.** The seventh friday signal became three waves, because **the queue refilled twice after the opening query**: 4 of Mark's (NK1028→Renniel, NK1029→Abdul, NK1030→Ali, NK1031→Umar), then 4 of Andy's (NK1010/1011/1012/1013→Umar), then 4 more of Andy's (NK1009→Umar, NK947→Hammad, NK937→Waheed, NK896→Waheed). All twelve gate-clean on all three person-naming tokens; closing query empty. 📌 **The re-query is now load-bearing, not a safety net**: 8 of 12 were invisible to the opening query, two of them sitting since 11-16 and 11-18. ✅ **The source-data finding holds up on a wider sample and sharpens**: four briefs cite `PSH-PROD22` and render it four different ways — NK1012 copies the bad cell whole (*"copper dragon bolster… rosewood handle"*), NK1010 keeps the metal, and **NK1009 and NK947 drop it entirely** (*"dragon bolster"*, the safe NK698 form). Same author, same clip, right twice and wrong twice — **which is what inheriting from a bad source looks like, rather than a belief about the product**. The one-cell fix stands, now on four data points. ⚠️ **"copper" appears in a sharpener clip description too** (NK896, against its own *"solid Sapele hardwood"*) — raised as a question, since the sharpener line is out of scope here and unverifiable from this repo. 🚨 **The stale customer count is back twice** (NK947 *"Over a hundred thousand men"*, NK937 *"Over 100,000 customers"*) and **the 2026-10-27 downgrade of that flag is withdrawn**: Mark's NK1019 states *"147,000 customers"* and NK1020 strips the old caption outright, so the number is settled and both are stale. ⚠️ **NK947 says *"high carbon **stainless** steel"*** — a different material from the brand's high-carbon steel, and it is in spoken VO; same line also carries *"and it stays that way"*. ⚠️ **NK896 has four Visual cells its own author marked `⚠️ No library clip: guy on the phone`**, and the phone call is the concept's spine. **Posted, not held** — it can be cut (the glossary provides for sourcing, and the ⚠️ is visible to Waheed on the page) — but it is the first brief here whose author flagged a footage gap, the annotation reads machine-generated, and it has sat since 11-16. ⚠️ **NK937: *"before the sale ends"*** — the invented deadline banned by name. 📌 **The guarantee stack is now five wordings in one day**, two of them struck once already. ✅ **Two things worth copying from Andy's briefs**: NK947's *"BJORN is pronounced \"Byorn\"… so the VO does not say \"B-John\""*, and NK896's *"Never insult the viewer, only the guy in the story"* — the second directly relevant to the open NK997 profanity flag. ✅ **Correction: `Ite-Product` is not new** — NK896 carries it and dates from 11-16; it was new to this file, not to the naming scheme. ⚠️ **Seven of the twelve went to Umar**, making nine briefs in one day for him. ⚠️ **Worker restarted mid-flip for the fourth time today** — recovery followed; four occurrences in a day makes this the play's most frequent failure mode, and the recorded procedure is the only reason it has never double-posted. |
 | 2026-11-26 | **8** | — | — | 0 | **Run on *"Assign task"*, repeated three times as the queue refilled and a worker restart made the session look stalled** — each repeat was the same signal, and the queue was re-read before each wave. All Mark's, in two waves: NK1032→Hammad, NK1033→Fahad, NK1034→Onyeka, NK1035→Hammad, NK1036/1037→Renniel; then NK1038→Naveed, NK1039→Hasnain. All gate-clean on all three person-naming tokens; **seven different editors** after a day when one took nine. **No due day was named, so nothing was threaded.** 🚨 **Correction to the previous entry, which overstated its own finding.** It said the Santoku error was *traced to* `PSH-PROD22` in Mauro's 11-19 shot list and called that "the complete fix". **This file's own history disproves it**: NK790 said *"copper bolster"* and NK794 *"a rosewood handle"* on **11-09**, and NK894 said copper on **11-16** — all before the shot list existed. The cell is a **live carrier** (it explains NK1010 and NK1012, which cite it by ID) and fixing it closes that route, but the error class is older and has another source. **Lesson, about me rather than the briefs: finding a mechanism that explains the cases in front of you is not finding the cause** — one grep of this file's history was the check that caught it. ✅ **Today does narrow it usefully**: Mark's briefs cite a different library, *"Mark Broll Selection → Bjorn Santoku B-roll"*, and **its clip descriptions say brass** (NK1033 ×2, NK1038 ×1). So **the two source libraries contradict each other** — Mauro's PSH list says copper, Mark's Broll Selection says brass — which is a better target than any brief. ✅ **NK1035 shows the discipline that was missing yesterday**: its inspo callout names and refuses each source claim — *"'up to 70% off' (no percentages, so it is B2G2), the 25-year warranty (ours is lifetime), **the 175,000 figure (ours is 147,000)**"* — catching a stale customer figure **at the point of adaptation**, which is exactly what two briefs failed to do yesterday; it is also the 67% answer, refused up front with its reason. All three Sharpening Ritual cuts cap their own central claim (*"Never say the knife never needs sharpening… no 'years', no 'forever', no 'zero maintenance'"*). 📌 **A cross-product conflict with a guard on one side only**: the knife briefs carry *"Never show or name the Rolling Sharpener"* because the ad argues against whetstones, while **NK937/NK896, assigned yesterday, sell the sharpener on the opposite premise**; both are live to overlapping audiences and only the knife side knows. Positioning question for Mark. ✅ **The offer-placement rule now has a documented exception class**: `Off-First` (NK1036, the billboard *is* the offer), `Off-Mid` at ≈40% (NK1032–1034, offer-led per §C.3.1, with the trade stated — *"Pushing the offer to 60% would mean a 90-second ad"*), `Off-Mid` ≈70%, `Off-Late` ≈72%. The deviation is named, tokenised and argued rather than taken quietly. 🆕 **`Content` = `GTA Ad` is new** (NK1036/1037); both have **empty HOOK/BODY/CTA tables** and were posted per the NK1003/NK1028 precedent, their instructions being complete for a reference recreate. **A limit of my read, not a defect**: NK1037's inspo is an embedded tweet the API returns as `<unknown alt="tweet">` — Renniel sees it, I cannot. ⚠️ **The guarantee stack is now seven wordings in two days, and the variation is inside one concept family**: NK1035/NK1038 say `30-DAY RETURNS`, **NK1039 says `30-DAY FREE RETURNS`**, NK1032 *"30 days to change your mind"*, NK1033 *"Free returns"*. Raised three entries running; it is one sentence. ✅ **Checked rather than assumed**: NK1033 is **not** Fahad's first — he has had NK792, NK873, NK914, NK866, NK967 and NK999. |
+| 2026-11-30 | **18** | — | — | 0 | **Largest run in the play, four days after the last.** All Andy's, all gate-clean on all three person-naming tokens, closing query empty. One Knife Away (NK1040→Hammad, NK1041→Onyeka, NK1042→Anas), Which Knife To Pick (NK1043→Hasnain, NK1044→Anas, NK1045→Naveed), four Sharpener iterations (NK1054–1057→Umar) and **eight AppLovin 60s cuts** (NK1058–1065). No due day named, so nothing threaded. 🆕 **Three schema firsts**: `Content` = **`AI VO Whisper`** and **`AI VO ASMR`**; **`Ite-Voice`** and **`Ite-Length`**, taking the iteration axes to five; and **a platform content rule, a new class** — all eight AppLovin briefs carry *"**NEVER EVER show a clip of the knife not cutting food**… It's not allowed on the platform"* plus a hard under-60s cap. ⚠️ **That rule has a gap**: each says *"re-cut your NK### project"*, i.e. projects cut for Meta before the rule existed, and **NK1058's Visual column is empty throughout** — restriction and script, no shot list. One brief, not eight. 🚨 **Headline: the stale-count flag inverts.** NK1055 and NK1057 carry a new ⚠️ **"Accuracy guards for this brief"** block — the structure this file has been asking for — and it **specifies the stale number**: *"The customer count on screen is 100,000"*, *"The customer count (100,000) is fine"*. **The rule now travels and carries the wrong value.** It is not a position: **NK1061 says "Over 147,000 customers"**, same author, same sweep. So the guard block is itself inherited boilerplate holding a value corrected after it was written — **the mechanism built to stop stale facts is transmitting one**, and the fix is to correct the block at source, not to ask for more blocks. (100,000 in six briefs, 147,000 in one.) 🚨 **And my last two entries are wrong the other way round: the produced archive is accurate, the fresh writing is not.** **NK1063**, a word-for-word re-cut of shipped **NK599**, gets the Santoku entirely right (*"a dragon **sculpted** into the **brass** bolster"*, *"a handle **carved by hand**"*), while **NK1040 and NK1041**, written fresh this week, say **copper** and **rosewood** — and each contains the contradiction internally, their **Visual cells reading "brass dragon"** while the VO says copper. Three entries of mine have each claimed to find the cause; I should report the distribution and stop claiming it. 🚨 **Most actionable item: *"five times sharper than average knives"* is live in a shipped ad.** NK1062 carries it under the instruction *"the NK862 script, **word for word**"* — the invented-multiplier class **Mark ordered fixed on 10-20** — and NK1043/1044/1045 carry *"the finger hole gives you **ten times more control**"*. Fix the source script or every `Ite-Length` re-cut inherits it. ⚠️ Also against explicit rules: **"sixty-seven layers of Damascus steel"** (NK1019's spec-stack ban), **"ten inches of pure steel"** (the Tiger Cleaver size rule NK913/914 retired), **"We invented the finger hole five years ago… everyone started copying it"** (a priority-of-invention claim, new, with legal rather than brand exposure), **Blackout scarcity** (*"sells out every batch"*, banned by name), Santoku scarcity, and *"biggest deal we've ever run"* ×5. ✅ **Recorded at equal length because this file has been one-sided: Andy's production craft is now the strongest in the corpus.** **NK1045 is the best-built brief here, his or Mark's** — locked script, *"5 assets, not one"*, sound design as half the ad, an AI-footage guard, and a **pre-upload checklist** ending *"Put the Frame **folder** URL in Delivery Link… Not an f.io share link"*. All eight AppLovin briefs carry an **ordered length fallback** (*"cut these lines in this order and nothing else… Never add words"*). ✅ **The bleep instruction now exists** (NK1061: *"Bleep it: middle of the word only"*), closing the NK769/NK779 flag open since 11-09. ✅ The `\[customer voice\}` bracket typo is fixed; ✅ Mark's BJORN pronunciation note has propagated into NK1044; ✅ **both sides of the knife/sharpener conflict are guarded now** (*"never one of ours"* for the demo knife), correcting yesterday's flag; ✅ Black Friday and Evergreen are cleanly separated. **The split is clean: craft is excellent and improving, the defect is product facts and claim hygiene, and the one place that could fix both is carrying a stale value.** ⚠️ **Seven of 18 to Umar**, third run running — though six are re-cuts of his own projects. |
