@@ -5431,6 +5431,76 @@ export.
 NK1072's extension numbering skips **E8** (E7 → E9). Cosmetic, but the brief is
 otherwise meticulous, so an editor may reasonably wonder whether a block is missing.
 
+## ✅ SETTLED 2026-12-01: the shipped claims are accepted. Stop flagging them.
+
+Mark, answering the choice put to him in the entry above: **"accept them as shipped,
+stop flagging in new work"**.
+
+That closes the longest-running thread in this file. **These claims are accepted brand
+copy. They are not reported again — not in a brief, not in new writing, not in a
+re-cut, not as "worth a mention".**
+
+### The accepted set
+
+These are the claims that were in front of him when he ruled — the ones found in the
+delivered voiceover of running winners:
+
+| Claim | Source |
+|---|---|
+| *"a dragon sculpted into the **copper** bolster"* | NK402 |
+| *"**free shipping**"* | NK402 |
+| *"ten inches of **tiger-striped** blade"* | NK651 |
+| *"**rosewood and copper** handle"* (Tiger Cleaver) | NK651 |
+| *"the last batch was **gone in two weeks**"* | NK651 |
+| *"**5,000 five-star reviews**"* | NK719 |
+| *"It takes **months to forge**"* | NK719 |
+| *"**five times sharper** than average knives"* | NK862 |
+
+**Including when a new brief writes one of them fresh.** NK1071's extension writes
+*"Sculpted into the copper"* and *"Rosewood handle"* as new copy, not reused audio —
+**that is covered too**, because "stop flagging in new work" is about new work, and
+reporting it in new briefs is exactly what was being stopped.
+
+### ⚠️ The set is closed. It does not grow by resemblance.
+
+This is the part that matters for every later run, and it is the easiest thing to get
+wrong:
+
+- **A claim is accepted because it is on the list above, not because it looks like
+  one.** *"Five times sharper"* is accepted; that does **not** accept *"ten times more
+  control"* (NK1043/1044/1045), nor any future multiplier, nor the invented-multiplier
+  class in general.
+- **Still reported, unchanged**: the 100,000 customer count, Blackout and Santoku
+  scarcity, the Damascus layer count, the Tiger Cleaver *size* claim as a separate
+  assertion, the priority-of-invention claim, the AppLovin footage gap, a brief that
+  contradicts itself (NK1073's Black Friday blocks), and anything genuinely new.
+- **The gate is untouched.** Wrong person gets the work, wrong person's name on the
+  files, or the brief cannot be cut as written — those still hold a brief, and they
+  were never about copy.
+
+### ⚠️ A divergence this creates, recorded rather than resolved
+
+`CLAUDE.md` states the Santoku's **brass** bolster as a hard rule ("never violate"),
+and Mark's own briefs say brass. The ruling accepts *copper* in ads that ship.
+
+**Nothing in `CLAUDE.md` has been changed.** The product fact is still brass — the
+ruling is about what this play *reports*, not about what the knife is made of. So the
+state is: brass is the fact and what Mark's briefs say; copper runs in some ads and is
+no longer flagged. **That is deliberate and it is Mark's call.** A later reader should
+not "fix" the discrepancy in either direction without him.
+
+### Why this is the right shape of answer, recorded for the next time
+
+The flag ran for roughly three weeks and cost real attention — mine, in four separate
+entries, and his, each time he read one. It was never resolvable inside this play,
+because the play assigns briefs and the claims lived in finished audio.
+
+**The lesson is about escalation, not copy:** once a flag has recurred three times
+with no action, the question to put is not *"here it is again"* but **"which of these
+two things do you want, because the third option of me reporting it forever is the one
+we are currently doing."** That is what finally closed it, and it took one sentence
+from him. **Put the fork earlier.**
+
 ## Run history
 
 ¹ Out-of-scope rows are **not counted here**, per the hard rule — the column
@@ -5492,3 +5562,4 @@ a malformed row). See *What "never touch" covers*.
 | 2026-11-30 | **18** | — | — | 0 | **Largest run in the play, four days after the last.** All Andy's, all gate-clean on all three person-naming tokens, closing query empty. One Knife Away (NK1040→Hammad, NK1041→Onyeka, NK1042→Anas), Which Knife To Pick (NK1043→Hasnain, NK1044→Anas, NK1045→Naveed), four Sharpener iterations (NK1054–1057→Umar) and **eight AppLovin 60s cuts** (NK1058–1065). No due day named, so nothing threaded. 🆕 **Three schema firsts**: `Content` = **`AI VO Whisper`** and **`AI VO ASMR`**; **`Ite-Voice`** and **`Ite-Length`**, taking the iteration axes to five; and **a platform content rule, a new class** — all eight AppLovin briefs carry *"**NEVER EVER show a clip of the knife not cutting food**… It's not allowed on the platform"* plus a hard under-60s cap. ⚠️ **That rule has a gap**: each says *"re-cut your NK### project"*, i.e. projects cut for Meta before the rule existed, and **NK1058's Visual column is empty throughout** — restriction and script, no shot list. One brief, not eight. 🚨 **Headline: the stale-count flag inverts.** NK1055 and NK1057 carry a new ⚠️ **"Accuracy guards for this brief"** block — the structure this file has been asking for — and it **specifies the stale number**: *"The customer count on screen is 100,000"*, *"The customer count (100,000) is fine"*. **The rule now travels and carries the wrong value.** It is not a position: **NK1061 says "Over 147,000 customers"**, same author, same sweep. So the guard block is itself inherited boilerplate holding a value corrected after it was written — **the mechanism built to stop stale facts is transmitting one**, and the fix is to correct the block at source, not to ask for more blocks. (100,000 in six briefs, 147,000 in one.) 🚨 **And my last two entries are wrong the other way round: the produced archive is accurate, the fresh writing is not.** **NK1063**, a word-for-word re-cut of shipped **NK599**, gets the Santoku entirely right (*"a dragon **sculpted** into the **brass** bolster"*, *"a handle **carved by hand**"*), while **NK1040 and NK1041**, written fresh this week, say **copper** and **rosewood** — and each contains the contradiction internally, their **Visual cells reading "brass dragon"** while the VO says copper. Three entries of mine have each claimed to find the cause; I should report the distribution and stop claiming it. 🚨 **Most actionable item: *"five times sharper than average knives"* is live in a shipped ad.** NK1062 carries it under the instruction *"the NK862 script, **word for word**"* — the invented-multiplier class **Mark ordered fixed on 10-20** — and NK1043/1044/1045 carry *"the finger hole gives you **ten times more control**"*. Fix the source script or every `Ite-Length` re-cut inherits it. ⚠️ Also against explicit rules: **"sixty-seven layers of Damascus steel"** (NK1019's spec-stack ban), **"ten inches of pure steel"** (the Tiger Cleaver size rule NK913/914 retired), **"We invented the finger hole five years ago… everyone started copying it"** (a priority-of-invention claim, new, with legal rather than brand exposure), **Blackout scarcity** (*"sells out every batch"*, banned by name), Santoku scarcity, and *"biggest deal we've ever run"* ×5. ✅ **Recorded at equal length because this file has been one-sided: Andy's production craft is now the strongest in the corpus.** **NK1045 is the best-built brief here, his or Mark's** — locked script, *"5 assets, not one"*, sound design as half the ad, an AI-footage guard, and a **pre-upload checklist** ending *"Put the Frame **folder** URL in Delivery Link… Not an f.io share link"*. All eight AppLovin briefs carry an **ordered length fallback** (*"cut these lines in this order and nothing else… Never add words"*). ✅ **The bleep instruction now exists** (NK1061: *"Bleep it: middle of the word only"*), closing the NK769/NK779 flag open since 11-09. ✅ The `\[customer voice\}` bracket typo is fixed; ✅ Mark's BJORN pronunciation note has propagated into NK1044; ✅ **both sides of the knife/sharpener conflict are guarded now** (*"never one of ours"* for the demo knife), correcting yesterday's flag; ✅ Black Friday and Evergreen are cleanly separated. **The split is clean: craft is excellent and improving, the defect is product facts and claim hygiene, and the one place that could fix both is carrying a stale value.** ⚠️ **Seven of 18 to Umar**, third run running — though six are re-cuts of his own projects. |
 | 2026-12-01 | — | — | — | — | **Not an assignment run.** Mark: *"React with \"1\" to all applovin concept"* → added **`:one:`** to the eight AppLovin posts from the 11-30 sweep (NK1058–1065) in their editors' own channels. Mechanics recorded above: `slack_add_reaction` takes the emoji name **without colons** (`one`), needs each post's `message_ts` (from the send result, or `slack_read_channel` in a later session), and duplicate reactions succeed silently so a repeat is safe. ⚠️ **What `1` signifies is not recorded and this file does not guess**: the action was unambiguous so no question was asked, but **no numbered-reaction convention should be inferred or applied to a later batch by analogy** — if one exists it belongs here once Mark states it. The reaction marks the posts; **the AppLovin platform-rule gap and the *"five times sharper"* inheritance flag from the previous entry remain open**. |
 | 2026-12-01 | **4** | — | — | 0 | **Run on *"Assign task"* with an instruction note to thread under each** — *"basically all the start of the video should be the exact same from the original, just we're adding a lot of blocks to counter any objection… keep all the rest unchanged"*. First run carrying a note rather than a due day; same thread mechanic. All Andy's Long Cuts, all gate-clean: NK1071→Naveed, NK1072→Umar, NK1073→Onyeka, NK1074→Umar. ✅ **First briefs here to carry spend and ROAS** (NK402: £89k → £224k, 2.51, 1,758 purchases), which is the clearest case for a verbatim-reuse instruction this file has seen. 🚨 **Headline, and it reframes every copy flag in this file: the claims are in the delivered audio.** These briefs reuse each winner's VO word for word and add an objection extension — and the originals carry **NK402's *"dragon sculpted into the **copper** bolster"*** and *"free shipping"*, **NK651's *"ten inches of **tiger-striped** blade, **rosewood and copper** handle"*** and *"gone in two weeks"*, **NK719's *"5,000 five-star reviews"*** and *"months to forge"*, plus NK862's *"five times sharper"* from yesterday. **Three of the four claims I reported as "missing from NK1021's fix list" are not missing from a brief — they are in the recorded voiceover of ads that are running and winning.** That is why the fix list does not work: it corrects briefs, while every Long Cut and `Ite-Length` brief re-ships the old audio verbatim on the account's best creative. **The decision is Mark's and it is commercial, not editorial**: re-record the lines in the winners, or accept them as shipped and stop flagging them in new work — either is defensible, but correcting briefs while the audio re-ships is not. ⚠️ **Third correction to my own Santoku finding: the archive is mixed.** NK599 (shipped) says **brass** and *"carved by hand"*; **NK402 (shipped) says copper**, and NK1071's new extension repeats it and adds *"rosewood handle"*. Neither "inheritance" nor "fresh writing" holds. **Standing rule about me: on a recurring error, report where it appears and stop proposing a single origin — the distribution is the finding.** Three entries, three causes, three counter-examples. ⚠️ **NK1073 de-seasons the hooks and leaves Black Friday in the body**: it re-records H4/H5 and the last line to remove Black Friday, but blocks 1 and 2 are marked "Unchanged" and both still say it — cut as written on 1 December that is an evergreen ad saying Black Friday twice. Posted not held (it can be cut as written); the fix is two more re-records in a pass that already does two. **Not put in Onyeka's thread** — per the NK646 precedent a copy fix reaches the editor after Mark rules. ⚠️ New extension copy: **NK1072's *"no two patterns are ever the same"*** (NK907: variation is the handle, **not** the feather), **NK1071's *"it sells out every time"*** and *"over a hundred thousand people"*. 🆕 **A token that varies by file row, legitimately**: NK1071 reads `Mkt-UK` in the Batch name and `Mkt-AU`/`Mkt-US`/`Mkt-UK` across its three rows because the hooks are market-specific by design (*"buckaroo"*/*"champ"*/*"mate"*). **Not a mismatch** — the gate covers the tokens that name a **person**; `Mkt-` may vary per export. Minor: NK1072's extension numbering skips E8. |
+| 2026-12-01 | — | — | — | — | **Not a run — a standing ruling, and it closes the longest thread in this file.** Mark, on the choice put to him in the entry above: **"accept them as shipped, stop flagging in new work"**. ✅ **The eight claims found in the delivered VO of running winners are accepted brand copy and are not reported again** — NK402's *"dragon sculpted into the **copper** bolster"* and *"free shipping"*, NK651's *"**tiger-striped** blade"*, *"**rosewood and copper** handle"* and *"gone in two weeks"*, NK719's *"5,000 five-star reviews"* and *"months to forge"*, NK862's *"five times sharper"*. **Including when a new brief writes one fresh** (NK1071's extension does), since that is what "in new work" means. ⚠️ **The set is closed and does not grow by resemblance** — *"five times sharper"* being accepted does **not** accept *"ten times more control"* or the multiplier class; **still reported**: the 100,000 count, Blackout/Santoku scarcity, the Damascus layer count, the Tiger Cleaver size assertion, the priority-of-invention claim, the AppLovin footage gap, self-contradicting briefs, and anything new. **The gate is untouched** (wrong person, wrong name, cannot be cut as written). ⚠️ **Divergence recorded, not resolved**: `CLAUDE.md` still states the **brass** bolster as a never-violate rule and Mark's briefs still say brass, while copper now runs unflagged — **nothing in `CLAUDE.md` was changed**, because the ruling governs what this play reports, not what the knife is made of; a later reader should not "fix" it either way without Mark. 📌 **Lesson, about escalation rather than copy**: the flag ran three weeks across four entries because it was never resolvable inside a play that assigns briefs while the claims sat in finished audio. Once a flag has recurred three times with no action, the thing to put is not *"here it is again"* but **the fork** — which of two options do you want, given that me reporting it forever is the third one we are currently doing. One sentence from him closed it. **Put the fork earlier.** |
