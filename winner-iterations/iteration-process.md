@@ -510,6 +510,24 @@ write **one brief per product and nothing else**: no Iteration 1/2 pair.
 
 ---
 
+### 8.5 Creator talking-head winners (Mark, 2026-12-02)
+
+When the winner is a creator speaking to camera (`Voice-Creator-*`, `Face-Talking`, e.g. NK532 Dustin):
+
+- **No Iteration 1.** A new script cannot go over the creator's mouth, and the play does not book reshoots. Write
+  Iteration 2 only, and log the skip in the run history.
+- **Iteration 2 reuses the creator's own audio, untouched, over all-new real footage with nobody on camera** (no talking
+  head, split screen or green screen). Usually hands using the product: `face` = `Face-Hands`; `voice` and `creator` stay
+  the source's (`Voice-Creator-M`, `Cre-Dustin`).
+- **Nothing is re-recorded**, so an event lives in Supers only; fix-list wording that the creator says goes in the report
+  as a flag instead of a `Changed:` line.
+- The Copy column follows the delivered captions, and the page says the audio wins where they differ.
+- Persona: the template callout plus a block for the source's persona when it is not in the template (DANA).
+- An offer stays the source's real offer (NK532: 40% off + 2 free discs, Notion `40% + Free Gifts`).
+
+**"Biggest Sale of the Year"** (Mark, 2026-12-02) has no naming-vocabulary value either: the `event` field takes
+`Evergreen`, and the Supers say `BIGGEST SALE OF THE YEAR`.
+
 ## 9. The run
 
 1. **Parse the command** into IDs, plus an optional winning hook and `again`. No
