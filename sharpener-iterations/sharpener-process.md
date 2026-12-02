@@ -136,6 +136,15 @@ Before writing, check both:
 is no override keyword: two sharpener versions of one winner would compete for
 the same test.
 
+**Mark's tracker.** Mark keeps the winners lined up for this play in
+`Knife to Rolling Knife Sharpener iterations`
+(`collection://42a4ac62-7aac-81af-b131-000b2207832b`, under Mark Iteration
+Log). Its `Iteration status` options are `Not started`, `In progress`,
+`Iterated` (a brief was made: `New creative code` is the new NK ID),
+`Already Used` (skipped because its story is already on the sharpener:
+`New creative code` is the existing version, as NK719 → NK690) and
+`Not Applicable` (Mark ruled it out). Update a row only when Mark says so.
+
 ---
 
 ## 4. Writing the sharpener version
@@ -539,4 +548,5 @@ like a clean one.
 | 2026-12-02 | `NK168` (read as `Sharpener NK168`) | Skipped on Mark's call, nothing created. NK168 "Return Box" passed the ID dedup, but it is the parent of NK651, so its story is already on the sharpener in NK1096 and in Andy's NK264. Dedup now also checks the source's family (§3, check 3), and the ledger lists winners Mark skipped |
 | 2026-12-02 | Mark: "instead of 40% + 2 DISCS FREE make it 40% + FREE DISCS" | The offer Super is now `40% + FREE DISCS` (replaces `40% OFF + 2 DISCS FREE`). The VO still says the offer in full (40% off, the ceramic and jade discs free). NK1096 updated in Notion: the Super row and the instruction bullet |
 | 2026-12-02 | `NKEOFY005` (read as `Sharpener NKEOFY005`; editor Onyeka, persona SARAH, both named by Mark when asked) | NK1097 "Worth it (NKEOFY005) - Sharpener", SARAH, created and fetched back; next-ID re-check found no clash. Gate PASS, 34% of the source's 4-word runs kept, offer at 80% (the winner's was 87%). The source's brief is in the Holiday Brief Database (EOFY); the event wording and B2G1 were dropped for Evergreen. Mark's tracker updated on his say-so: NKEOFY005 set to Iterated with code NK1097, and NK651 given code NK1096 |
-| 2026-12-02 | `NK719` (read as `Sharpener NK719`) | Skipped on Mark's call ("already used"), nothing created. NK719 passed the ID dedup, but its page calls it an iteration of NK300, which Andy put on the sharpener as NK690 (same story, and NK690's H1 is NK719's H1 and H2). The family check (§3, check 3) caught it. Mark's tracker row set to Iterated with code NK690 |
+| 2026-12-02 | `NK719` (read as `Sharpener NK719`) | Skipped on Mark's call ("already used"), nothing created. NK719 passed the ID dedup, but its page calls it an iteration of NK300, which Andy put on the sharpener as NK690 (same story, and NK690's H1 is NK719's H1 and H2). The family check (§3, check 3) caught it. Mark's tracker row set to Already Used with code NK690 |
+| 2026-12-02 | Mark: "create new iteration status with \"Already Used\",\"Not Applicable\"" | Mark's tracker (`Knife to Rolling Knife Sharpener iterations`) gets two new `Iteration status` options: `Already Used` (blue) and `Not Applicable` (red), next to Not started, In progress and Iterated. NK719's row moved from Iterated to Already Used |
