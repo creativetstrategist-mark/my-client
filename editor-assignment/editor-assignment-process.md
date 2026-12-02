@@ -5595,6 +5595,96 @@ delegation. Recorded so the two cases are never conflated again.
    fortnight later. **It is one string in the clip-description boilerplate**, and with
    the VO now being fixed by name, that Visual cell is the last place this error lives.
 
+## ✅ 2026-12-02: `Specialty` is `Generalist`, and two open flags close at source
+
+Three of Mark's, all gate-clean, all to Hammad — the NKEOFY005 *"Worth it ?"* winner
+re-cut across the three focus products:
+
+| Brief | Product | Sibling it re-cuts |
+|---|---|---|
+| NK1083 Worth it Biggest Sale of the Year | Feather | NK862 |
+| NK1084 Worth it Biggest Sale of the Year | SANTOKU | NK864 (Hasnain's Black Friday cut) |
+| NK1085 Worth it Biggest Sale of the Year | LOKI Blackout | NK863 (Naveed's Black Friday cut) |
+
+No due day and no note named, so nothing was threaded.
+
+### 🆕 A property correction, on Mark's instruction — a first for this play
+
+All three arrived carrying a brand-new `Specialty` value, **"Biggest Sale of the Year"**.
+Mark, mid-run: **"specialty must be Generalist"**. Set on all three before posting.
+
+**The rule this gives the play:** the sale or campaign name belongs in the brief's copy
+and callouts — where these three already carry it as a super on every hook and on the
+offer line — **not in `Specialty`, which reads `Generalist` unless Mark says otherwise.**
+
+**And it widens what this play does.** Until now properties were read only to gate
+(`Editor`, `Strategist`, `Status`). This is the first time a run has *corrected* a
+property across a batch on Mark's instruction. That is now part of the sweep when he
+asks for it, and it happens **before** the post, so the editor opens a correct page.
+
+⚠️ **One thing worth his call: `Specialty` is a `text` property, not a `select`.** There
+is no option list, so nothing constrains spelling and nothing merges near-duplicates.
+The database already holds **`Genralist`** — misspelled, on the six briefs of 11-09
+(recorded above). Mark spelled it `Generalist`, which is what was written, so the field
+now holds **both spellings**, and a view or filter keyed on one will miss the other.
+Not fixed here, because correcting historical rows was not what he asked for.
+
+### ✅ Two of my open flags are closed at source, both dated in the briefs
+
+Not argued, not escalated — **written into the rules as Mark's own, dated 2026-12-02:**
+
+1. **The endorsement flag (NK1062) is closed.** All three carry *"**No endorsements:**
+   never 'pro chefs', 'pitmasters' or 'the pros'"*, and the change is recorded in the
+   callout: *"**Body 4: 'pro chefs and pitmasters' is now '147,000 customers'** (Mark,
+   2026-12-02: no endorsement claims). **Same rhythm, our own proof.**"*
+   **The method is the part to copy**: the endorsement is replaced by the brand's own
+   number in the same sentence shape. Expect that pattern for claim fixes.
+2. **The sale-superlative flag is closed by naming.** *"**'Biggest Sale of the Year' is
+   the sale's name** (Mark, 2026-12-02). No other superlative about the sale ('best deal
+   ever'), and never 'discount'."* I raised *"biggest deal we've ever run"* five times;
+   the superlative is now a proper noun and the rest are banned. **Same shape as the
+   11-23 Holiday Sale ruling** — the ban was never on the word *sale*, it is on
+   *discount* and on free-floating superlatives.
+
+### ✅ The 12-01 ruling passed its first live test
+
+All three re-cut NK862 and all three say *"is **5 times sharper** than average knives"*.
+**It was not flagged**, per the ruling. Mark is also standardising its form (*"with '5'
+as a figure"*), which confirms it is deliberate house copy rather than a survival.
+
+### 🎯 I was wrong about `bottle opener tip`. The bulk edit stays stopped.
+
+NK1085's red callout: *"**The opener is at the tip of the handle, the butt end.** Never
+the blade or the spine."* Its B3 VO: *"There's even a bottle opener built into **the tip
+of the handle**."*
+
+**So "tip of the handle" is Mark's own correct phrasing.** The error class was only ever
+*the blade* — *"notched right into the blade"* (NK284's delivered VO, re-recorded by name
+on NK1082). The ~43 Visual cells reading `bottle opener tip` are shorthand for the butt
+of the handle, **not a blade claim**, which is why the NK1032 edit was rejected mid-
+sequence. Five pages were already changed before that (NK1082, NK1021, NK1017, NK1023,
+NK1025); they now read *"bottle opener at the end of the handle"* — correct, but not his
+wording, and left as they are.
+
+**Do not resume that replacement, and do not flag the string again.**
+
+📌 **New rule about my own reporting, and it is the second of this kind in three days:**
+before mass-editing a string across the archive, **find that same string in a brief Mark
+wrote this week.** If he writes it himself, it is house shorthand, not an error. The
+11-17 observation I carried for a fortnight was reading a defect into his own phrasing.
+
+### ✅ Two smaller things, both good
+
+- **Full-Tang is guarded per knife, with two different repairs.** NK1084 replaces the
+  clause (*"'thanks to a full tang construction' is now 'made from high-carbon steel'"*);
+  NK1085 drops it and keeps *"built to last a lifetime"*. Same rule, fitted to each cut,
+  and both briefs say why: *"Full-Tang is a Feather-only claim."*
+- **The offer paragraph deliberately varies across the three**: *"The wording differs
+  slightly from the other 2 cuts."* That is CLAUDE.md's never-reuse-the-identical-offer-
+  paragraph rule being met on purpose — the rule NK800/802/804/805 broke.
+- **The Santoku bolster is brass on NK1084**, with no wood species named. No copper this
+  time, so nothing to add to the distribution recorded on 12-01.
+
 ## Run history
 
 ¹ Out-of-scope rows are **not counted here**, per the hard rule — the column
@@ -5658,3 +5748,4 @@ a malformed row). See *What "never touch" covers*.
 | 2026-12-01 | **4** | — | — | 0 | **Run on *"Assign task"* with an instruction note to thread under each** — *"basically all the start of the video should be the exact same from the original, just we're adding a lot of blocks to counter any objection… keep all the rest unchanged"*. First run carrying a note rather than a due day; same thread mechanic. All Andy's Long Cuts, all gate-clean: NK1071→Naveed, NK1072→Umar, NK1073→Onyeka, NK1074→Umar. ✅ **First briefs here to carry spend and ROAS** (NK402: £89k → £224k, 2.51, 1,758 purchases), which is the clearest case for a verbatim-reuse instruction this file has seen. 🚨 **Headline, and it reframes every copy flag in this file: the claims are in the delivered audio.** These briefs reuse each winner's VO word for word and add an objection extension — and the originals carry **NK402's *"dragon sculpted into the **copper** bolster"*** and *"free shipping"*, **NK651's *"ten inches of **tiger-striped** blade, **rosewood and copper** handle"*** and *"gone in two weeks"*, **NK719's *"5,000 five-star reviews"*** and *"months to forge"*, plus NK862's *"five times sharper"* from yesterday. **Three of the four claims I reported as "missing from NK1021's fix list" are not missing from a brief — they are in the recorded voiceover of ads that are running and winning.** That is why the fix list does not work: it corrects briefs, while every Long Cut and `Ite-Length` brief re-ships the old audio verbatim on the account's best creative. **The decision is Mark's and it is commercial, not editorial**: re-record the lines in the winners, or accept them as shipped and stop flagging them in new work — either is defensible, but correcting briefs while the audio re-ships is not. ⚠️ **Third correction to my own Santoku finding: the archive is mixed.** NK599 (shipped) says **brass** and *"carved by hand"*; **NK402 (shipped) says copper**, and NK1071's new extension repeats it and adds *"rosewood handle"*. Neither "inheritance" nor "fresh writing" holds. **Standing rule about me: on a recurring error, report where it appears and stop proposing a single origin — the distribution is the finding.** Three entries, three causes, three counter-examples. ⚠️ **NK1073 de-seasons the hooks and leaves Black Friday in the body**: it re-records H4/H5 and the last line to remove Black Friday, but blocks 1 and 2 are marked "Unchanged" and both still say it — cut as written on 1 December that is an evergreen ad saying Black Friday twice. Posted not held (it can be cut as written); the fix is two more re-records in a pass that already does two. **Not put in Onyeka's thread** — per the NK646 precedent a copy fix reaches the editor after Mark rules. ⚠️ New extension copy: **NK1072's *"no two patterns are ever the same"*** (NK907: variation is the handle, **not** the feather), **NK1071's *"it sells out every time"*** and *"over a hundred thousand people"*. 🆕 **A token that varies by file row, legitimately**: NK1071 reads `Mkt-UK` in the Batch name and `Mkt-AU`/`Mkt-US`/`Mkt-UK` across its three rows because the hooks are market-specific by design (*"buckaroo"*/*"champ"*/*"mate"*). **Not a mismatch** — the gate covers the tokens that name a **person**; `Mkt-` may vary per export. Minor: NK1072's extension numbering skips E8. |
 | 2026-12-01 | — | — | — | — | **Not a run — a standing ruling, and it closes the longest thread in this file.** Mark, on the choice put to him in the entry above: **"accept them as shipped, stop flagging in new work"**. ✅ **The eight claims found in the delivered VO of running winners are accepted brand copy and are not reported again** — NK402's *"dragon sculpted into the **copper** bolster"* and *"free shipping"*, NK651's *"**tiger-striped** blade"*, *"**rosewood and copper** handle"* and *"gone in two weeks"*, NK719's *"5,000 five-star reviews"* and *"months to forge"*, NK862's *"five times sharper"*. **Including when a new brief writes one fresh** (NK1071's extension does), since that is what "in new work" means. ⚠️ **The set is closed and does not grow by resemblance** — *"five times sharper"* being accepted does **not** accept *"ten times more control"* or the multiplier class; **still reported**: the 100,000 count, Blackout/Santoku scarcity, the Damascus layer count, the Tiger Cleaver size assertion, the priority-of-invention claim, the AppLovin footage gap, self-contradicting briefs, and anything new. **The gate is untouched** (wrong person, wrong name, cannot be cut as written). ⚠️ **Divergence recorded, not resolved**: `CLAUDE.md` still states the **brass** bolster as a never-violate rule and Mark's briefs still say brass, while copper now runs unflagged — **nothing in `CLAUDE.md` was changed**, because the ruling governs what this play reports, not what the knife is made of; a later reader should not "fix" it either way without Mark. 📌 **Lesson, about escalation rather than copy**: the flag ran three weeks across four entries because it was never resolvable inside a play that assigns briefs while the claims sat in finished audio. Once a flag has recurred three times with no action, the thing to put is not *"here it is again"* but **the fork** — which of two options do you want, given that me reporting it forever is the third one we are currently doing. One sentence from him closed it. **Put the fork earlier.** |
 | 2026-12-02 | **4** | — | — | 0 | **Run on *"Assign task"*.** Four of Mark's, gate-clean, queue empty: two concepts × two axes — NK1079/NK1080 (Return Box, NK168) → Hammad, NK1081/NK1082 (Big Brain Return, NK284) → Hasnain. No due day named, nothing threaded. ✅ **The orthogonal-axes reading is confirmed by construction**: each pair runs the same winner on both axes with the token stating which is locked (*"NEW SCRIPT. THE FOOTAGE IS LOCKED"* vs *"SAME SCRIPT. NEW VISUALS"*), so no Class 1 question arises. ✅ **Headline: the method I escalated for yesterday already exists in Mark's Note column.** NK1082 B11: *"Changed: 'a bottle opener **notched right into the blade**' → 'built right into the handle' (**fix list**)… **Re-record this line only, same voice**"* — so NK284, a UK **and** AU winner, is having that one line re-cut while the rest of its track is reused; NK1080 does the same for *"100,000 customers"* → *"147,000"* and cutting *"Free returns"*. **The two decisions fit together**: accept the legacy claims in audio nobody is re-touching (the 12-01 ruling), and re-record by name the lines worth fixing in iterations already being rebuilt. **For later runs: do not flag these at all** — not as claims (ruled on) and not as "the fix list isn't travelling" (it is, where the editor reads it). The only thing worth reporting is a brief that *should* carry such a note and does not. ✅ **The error is also fixed in the footage, not just the words**: NK1081 writes a **conditional clip swap** into a locked-footage brief (*"except the Blackout clip in B11 if it shows the opener in the blade… swap it (spec 3.2)"*), and both NK1079/NK1081 strip the source's burned-in captions (*"no 'notched into the blade', no '100,000 customers', no 'Free returns'"*). Copy, audio, footage and burned-in captions — all four carriers on one page. ✅ **NK1080/NK1082 are the model for Iteration 2**, which is otherwise the vaguest instruction in the system: *"Watch it to know what NOT to repeat"*, *"no clip… in any form: no flips, crops, re-grades or speed changes"*, a prose description of the source look plus a concrete alternative, and the **first footage-level collision guard** (*"NK299, NK313 and NK810 carry the same body on other cuts: use different clips from those too"*). 📌 **And *"No shot list: the Visual column is left open on purpose"* answers the NK1058 flag of 11-30**: an open Visual column is a defect only when the brief does not say it is deliberate; when it does, it is delegation. Never conflate the two again. ⚠️ Two small drifts, both of Mark's own rules: **the Tiger Cleaver's length is back in both Santoku briefs** (*"ten inches"*) against NK913/NK914's *"never its size"* — though everything else on that knife is the corrected form (*"tiger-imagery"*, *"textured brass bolster"*); and **`bottle opener tip` is still in the Visual cell of NK1082 B11**, the very row whose Note fixes the VO — the 11-17 observation holding a fortnight on, and now the last place that error lives. |
+| 2026-12-02 | **3** | — | — | 0 | **Run on *"assign task"*, with *"specialty must be Generalist"*** sent mid-run. Three of Mark's, gate-clean, queue empty: NK1083 (Feather), NK1084 (SANTOKU), NK1085 (LOKI Blackout) → **Hammad**, the NKEOFY005 *"Worth it ?"* winner re-cut across the three focus products. No due day named, nothing threaded. 🆕 **A property correction, a first for this play**: all three arrived with a new `Specialty` of *"Biggest Sale of the Year"* and Mark had it set to **`Generalist`** — so **the sale name belongs in the copy and callouts (where it is already a super on every hook and the offer line), not in `Specialty`**, which reads `Generalist` unless he says otherwise. Until now properties were read only to gate; a property fix on his instruction is now part of the sweep, done **before** the post. ⚠️ **For his call: `Specialty` is a `text` property, not a `select`** — no option list, so nothing constrains spelling or merges duplicates, and the field already held **`Genralist`** (misspelled, the six briefs of 11-09). He spelled it `Generalist`, which is what was written, so **both spellings now exist** and a filter keyed on one misses the other; historical rows were left alone, not being what he asked for. ✅ **Two of my open flags closed at source, dated 2026-12-02 in the briefs themselves.** The **endorsement flag (NK1062)**: *"**No endorsements:** never 'pro chefs', 'pitmasters' or 'the pros'"*, with the repair recorded — *"Body 4: 'pro chefs and pitmasters' is now '147,000 customers'… **Same rhythm, our own proof**"*, which is the pattern to expect for claim fixes. And the **sale-superlative flag**, closed by naming: *"**'Biggest Sale of the Year' is the sale's name**… No other superlative about the sale ('best deal ever'), and never 'discount'"* — I raised *"biggest deal we've ever run"* five times; it is now a proper noun with the rest banned, the same shape as the 11-23 Holiday Sale ruling. ✅ **The 12-01 ruling passed its first live test**: all three say *"is 5 times sharper than average knives"* and **it was not flagged**; Mark is standardising its form (*"with '5' as a figure"*), confirming deliberate house copy. 🎯 **I was wrong about `bottle opener tip`.** NK1085: *"**The opener is at the tip of the handle, the butt end.** Never the blade or the spine"*, and its VO says *"built into the tip of the handle"* — so that is **Mark's own correct phrasing**, the error class was only ever *the blade* (*"notched right into the blade"*), and the ~43 Visual cells are house shorthand, not a blade claim. **That is why the NK1032 edit was rejected.** The five already changed (NK1082, NK1021, NK1017, NK1023, NK1025) read *"at the end of the handle"* — correct but not his wording, left as they are. **The replacement stays stopped and the string is not flagged again.** 📌 **New rule about my own reporting, the second of this kind in three days: before mass-editing a string across the archive, find that same string in a brief Mark wrote this week** — if he writes it himself it is shorthand, not a defect. ✅ Smaller, all good: **Full-Tang guarded per knife with two different repairs** (NK1084 swaps the clause for *"made from high-carbon steel"*, NK1085 drops it), the **offer paragraph deliberately varies across the three** (*"The wording differs slightly from the other 2 cuts"*) — the CLAUDE.md rule NK800/802/804/805 broke, now met on purpose — and **NK1084's bolster is brass** with no wood species, so nothing to add to the 12-01 distribution. |
