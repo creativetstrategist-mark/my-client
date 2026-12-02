@@ -264,7 +264,7 @@ event out:
 - **An event-only line** (the sale is ending, "this weekend", "biggest sale of
   the year") is cut, or becomes the offer beat with no date. Never replace it
   with an invented deadline, countdown or scarcity.
-- **The offer Super** is the evergreen one: `40% OFF + 2 DISCS FREE`.
+- **The offer Super** is the evergreen one: `40% + FREE DISCS`.
 - **Vocabulary** `event` = `Evergreen`; no `Christmas` clips.
 - **Report** every line the event forced to change, old → new.
 
@@ -417,7 +417,7 @@ edited in place) and follow it block for block, as winner-iterations §8.2 does:
      for more than 15 to 20 seconds.
    - The sharpening demo is on a plain kitchen knife. Never show or name one of our knives.
    - The ceramic and jade are separate discs, free in the box. Never show them as part of the roller.
-   - Offer Super: `40% OFF + 2 DISCS FREE`. No prices, codes,
+   - Offer Super: `40% + FREE DISCS`. No prices, codes,
      review counts or star ratings on screen.
    - Music: the source's mood, from Artlist.
    - Do not: generate on Higgsfield; use forging, knife-lineup, B2G2 or
@@ -537,3 +537,4 @@ like a clean one.
 | 2026-12-02 | Mark pointed to northernknife.co.uk/products/rolling-knife-sharpener to settle the "refund the 40%" flag | The page and the store's refund policy have no refund-the-difference or price-adjustment promise (sale and promotional items are excluded from refunds), so NK1096 B7 no longer promises one: the rep sends the sharpener back out with the ceramic and jade discs. Gate PASS again (48% of runs kept). The page's real offer: £59.90 from £96.90, plus 2 grits free (ceramic #6000, jade #10000), a free magnetic angle guide and a free gift box |
 | 2026-12-02 | Mark: "40% OFF · CERAMIC + JADE DISCS FREE -> 40% OFF + 2 DISCS FREE"; "never mention price on script since we market global and prices varies"; "No need to include CTA on the brief" | The offer Super is now `40% OFF + 2 DISCS FREE`. No price in any currency, figures or words (the gate now also catches currency words, ISO codes and bare figures like 59.90). No CTA label: the gate warns if one is set. NK1096 updated in Notion (Super and instruction reworded, CTA line removed; it had no price). Gate PASS |
 | 2026-12-02 | `NK168` (read as `Sharpener NK168`) | Skipped on Mark's call, nothing created. NK168 "Return Box" passed the ID dedup, but it is the parent of NK651, so its story is already on the sharpener in NK1096 and in Andy's NK264. Dedup now also checks the source's family (§3, check 3), and the ledger lists winners Mark skipped |
+| 2026-12-02 | Mark: "instead of 40% + 2 DISCS FREE make it 40% + FREE DISCS" | The offer Super is now `40% + FREE DISCS` (replaces `40% OFF + 2 DISCS FREE`). The VO still says the offer in full (40% off, the ceramic and jade discs free). NK1096 updated in Notion: the Super row and the instruction bullet |

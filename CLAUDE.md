@@ -125,7 +125,7 @@ Things that are easy to get wrong:
   is never B2G2, and nothing else is offered.
 - **No CTA label on the brief** (Mark, 2026-12-02: "No need to include CTA on
   the brief"). Leave the template's bold CTA line out; the close is the
-  BODY's last row. The offer Super reads `40% OFF + 2 DISCS FREE`.
+  BODY's last row. The offer Super reads `40% + FREE DISCS`.
 - **Evergreen only** (Mark, 2026-12-02: no more Black Friday). No event
   versions, no event words, no deadlines. A winner that won as an event ad
   becomes an evergreen brief; if a command names an event, ask.
