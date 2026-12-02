@@ -32,9 +32,9 @@ explicitly asks:
 
 | Product | Hard rules (never violate) |
 |---|---|
-| **Feather Knife** | $99.90. Rosewood handle. Blade pattern is **laser-applied** — never say hand-etched, hand-finished, or engraved. ~500-unit limited drops, ~3-month restock. Persona fit: **JOHN** (collector). |
+| **Feather Knife** | $99.90 (reference only, never in a script). Rosewood handle. Blade pattern is **laser-applied** — never say hand-etched, hand-finished, or engraved. ~500-unit limited drops, ~3-month restock. Persona fit: **JOHN** (collector). |
 | **BJORN Series Santoku** | Norse engravings on blade, dragon-sculpted **brass** bolster, hand-carved wooden handle. **Never reference Japanese origins or use the word "Japanese"** — santoku is a Japanese-origin knife shape but the brand never says so. Persona fit: **JOHN**. |
-| **LOKI Blackout Edition** | $79.90. High-carbon steel, ebony handle, bottle opener built into the **handle** (not the blade/spine). Ships in a black branded box with magnetic closure. All-black remake of the #1-selling LOKI Viking Knife. Persona fit: **MIKE** (BBQ/grill self-buyer), **SARAH** (gift framing), general/deal-led for **VANCE**. |
+| **LOKI Blackout Edition** | $79.90 (reference only, never in a script). High-carbon steel, ebony handle, bottle opener built into the **handle** (not the blade/spine). Ships in a black branded box with magnetic closure. All-black remake of the #1-selling LOKI Viking Knife. Persona fit: **MIKE** (BBQ/grill self-buyer), **SARAH** (gift framing), general/deal-led for **VANCE**. |
 
 Full detail: `brand-pack/01-brand/product-catalog.md`. Persona docs:
 `brand-pack/02-personas/`.
@@ -45,6 +45,11 @@ Full detail: `brand-pack/01-brand/product-catalog.md`. Persona docs:
   "edge retention," "blade geometry," mm/gram specs. Say the plain material
   + the consequence ("hand-forged high-carbon steel… holds that edge").
   Full banned list and substitution table: process doc Section C.1.
+- **Never a price in a script** (Mark, 2026-12-02: "never mention price on
+  script since we market global and prices varies"). No amount in any
+  currency, in figures or in words, and no saving in money, in VO, Super,
+  caption or on screen. Say the offer itself (B2G2, the % off, what's free),
+  never what it costs.
 - **The mechanic transfers, the words never do.** Take the inspo ad's
   structure (hook type, pacing, beat order) — every sentence gets rewritten
   fresh. No verbatim source language, not even for an identical beat.
@@ -115,6 +120,9 @@ Things that are easy to get wrong:
 - **Sharpener facts come only from spec §4.2.** The main offer, on every
   brief, is 40% off + 2 discs free (the ceramic and jade polishing discs). It
   is never B2G2, and nothing else is offered.
+- **No CTA label on the brief** (Mark, 2026-12-02: "No need to include CTA on
+  the brief"). Leave the template's bold CTA line out; the close is the
+  BODY's last row. The offer Super reads `40% OFF + 2 DISCS FREE`.
 - **Evergreen only** (Mark, 2026-12-02: no more Black Friday). No event
   versions, no event words, no deadlines. A winner that won as an event ad
   becomes an evergreen brief; if a command names an event, ask.

@@ -15,8 +15,7 @@ RUN.json holds one brief (or a list of briefs) in this shape:
       },
       "sharpener": {
         "hooks": [{"visual": "...", "copy": "...", "note": "..."}, ...],
-        "body":  [{"visual": "...", "copy": "...", "note": "..."}, ...],
-        "cta":   "CTA: 40% OFF · CERAMIC + JADE DISCS FREE"
+        "body":  [{"visual": "...", "copy": "...", "note": "..."}, ...]
       }
     }
 
@@ -70,8 +69,12 @@ BANNED_COPY = [
      "customer count on the sharpener is 100,000 (Mark, 2026-12-02)"),
     (r"(five|5)[- ]star|\b\d[\d,]* reviews\b|star rating",
      "review count or star rating"),
-    (r"[$£€]\s?\d|\b\d+(\.\d+)?\s?(dollars|bucks|quid|pounds|euros)\b",
-     "price figure (never a price in the copy)"),
+    # Never a price, in any currency, in figures or in words (Mark, 2026-12-02:
+    # "never mention price on script since we market global and prices varies").
+    (r"[$£€¥]|\b(dollars?|bucks|quid|euros?|cents|pence)\b|\b(usd|gbp|eur|aud|cad|nzd)\b"
+     r"|\b(\d+|ten|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\s?pounds?\b"
+     r"|\b\d{1,4}[.,]\d{2}\b|\bpriced at\b|\bprice tag\b",
+     "a price (never in a script: we market globally and prices vary by market)"),
     (r"\bhrc\b|rockwell|edge retention|blade geometry|\bmm\b|millimet|\bgrams?\b|micron",
      "spec-sheet jargon (grits and the 15/20 angles are the only numbers allowed)"),
     (r"personali[sz]\w*|\bengrav(e|ed|ing)\b (your|his|her) (name|initials)",
@@ -225,8 +228,9 @@ def check(brief):
                          % (100 * pos, where))
         else:
             info.append("Offer lands %.0f%% through the body." % (100 * pos))
-    if not OFFER_PCT.search(cta or ""):
-        warns.append("CTA label does not carry the offer (expected 'CTA: 40% OFF · CERAMIC + JADE DISCS FREE').")
+    if cta:
+        warns.append("A CTA label is set. Sharpener briefs carry no CTA label (Mark, 2026-12-02: "
+                     "\"No need to include CTA on the brief\"); the close is the BODY's last row.")
 
     # 5. Visual cells: filled, 1-2 library clips, no repeats, no banned clips.
     seen = {}

@@ -226,7 +226,11 @@ hype. A deal-led VANCE winner keeps its deal-first register for DANA.
 - **Never grilling or BBQ.**
 - **Never a knife offer:** no B2G2, no "four knives", no "price of two".
   Only the main offer: 40% off + 2 discs free. Never invent another offer.
-- **No price figure, no promo code, no review count or star rating**, in copy
+- **Never a price** (Mark, 2026-12-02: "never mention price on script since we
+  market global and prices varies"): no amount in any currency, in figures or
+  in words, and no saving in money ("save £37"), in VO, Super, caption or on
+  screen. The offer is said as the offer: 40% off, 2 discs free.
+- **No promo code, no review count or star rating**, in copy
   or on screen. No "Free returns" (cut from the proof stack, 2026-11-09).
 - **"Japanese" only in Andy's angle line.** "Fifteen degrees for Japanese
   knives, twenty for Western" is correct on the sharpener (Mark, 2026-12-02):
@@ -254,7 +258,7 @@ event out:
 - **An event-only line** (the sale is ending, "this weekend", "biggest sale of
   the year") is cut, or becomes the offer beat with no date. Never replace it
   with an invented deadline, countdown or scarcity.
-- **The offer Super** is the evergreen one: `40% OFF · CERAMIC + JADE DISCS FREE`.
+- **The offer Super** is the evergreen one: `40% OFF + 2 DISCS FREE`.
 - **Vocabulary** `event` = `Evergreen`; no `Christmas` clips.
 - **Report** every line the event forced to change, old → new.
 
@@ -407,7 +411,7 @@ edited in place) and follow it block for block, as winner-iterations §8.2 does:
      for more than 15 to 20 seconds.
    - The sharpening demo is on a plain kitchen knife. Never show or name one of our knives.
    - The ceramic and jade are separate discs, free in the box. Never show them as part of the roller.
-   - Offer Super: `40% OFF · CERAMIC + JADE DISCS FREE`. No prices, codes,
+   - Offer Super: `40% OFF + 2 DISCS FREE`. No prices, codes,
      review counts or star ratings on screen.
    - Music: the source's mood, from Artlist.
    - Do not: generate on Higgsfield; use forging, knife-lineup, B2G2 or
@@ -420,8 +424,9 @@ edited in place) and follow it block for block, as winner-iterations §8.2 does:
 9. **`BODY`**: three columns, orange header, no `Block` column. Every beat, the
    close as the last row. The first row's Note:
    `Messaging from <ID> (<source product>), product swapped to the Rolling Knife Sharpener`.
-10. **`CTA`**: the template's bold label, filled: `CTA: 40% OFF · CERAMIC + JADE DISCS FREE`.
-    Then an empty line.
+10. **No `CTA` label** (Mark, 2026-12-02: "No need to include CTA on the brief").
+    Leave the template's bold CTA line out: the close is the BODY's last row.
+    End the page with an empty line.
 
 Supers go in the copy cell as `SUPER: <text><br /><br />VO: <line>`.
 
@@ -524,3 +529,4 @@ like a clean one.
 | 2026-12-02 | Mark: "No more black friday so we'll focus on evergreen ad"; "40% discount + 2 disc free as main offer" | Event versions retired: every brief is Evergreen, an event winner becomes evergreen (§4.6), event words always fail the gate and deadlines warn. The main offer on every brief is 40% off + 2 discs free (ceramic and jade) |
 | 2026-12-02 | `Sharpener NK651` (editor Waheed, named by Mark when asked) | NK1096 "Return Dummy (NK651) - Sharpener", DANA, created and fetched back. Gate PASS, 49% of the source's 4-word runs kept. Next-ID lookup hit Notion's shared SQL quota: the max came from the In Progress view (NK1095), Mark confirmed NK1096, and the re-check found no clash |
 | 2026-12-02 | Mark pointed to northernknife.co.uk/products/rolling-knife-sharpener to settle the "refund the 40%" flag | The page and the store's refund policy have no refund-the-difference or price-adjustment promise (sale and promotional items are excluded from refunds), so NK1096 B7 no longer promises one: the rep sends the sharpener back out with the ceramic and jade discs. Gate PASS again (48% of runs kept). The page's real offer: £59.90 from £96.90, plus 2 grits free (ceramic #6000, jade #10000), a free magnetic angle guide and a free gift box |
+| 2026-12-02 | Mark: "40% OFF · CERAMIC + JADE DISCS FREE -> 40% OFF + 2 DISCS FREE"; "never mention price on script since we market global and prices varies"; "No need to include CTA on the brief" | The offer Super is now `40% OFF + 2 DISCS FREE`. No price in any currency, figures or words (the gate now also catches currency words, ISO codes and bare figures like 59.90). No CTA label: the gate warns if one is set. NK1096 updated in Notion (Super and instruction reworded, CTA line removed; it had no price). Gate PASS |
