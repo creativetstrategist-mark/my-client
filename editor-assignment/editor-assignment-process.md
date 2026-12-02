@@ -5501,6 +5501,100 @@ two things do you want, because the third option of me reporting it forever is t
 we are currently doing."** That is what finally closed it, and it took one sentence
 from him. **Put the fork earlier.**
 
+## ✅ The surgical re-record: Mark had already solved it (2026-12-02)
+
+Four of Mark's, all gate-clean, queue empty. Two concepts × two iteration axes:
+
+| Brief | Axis | Editor |
+|---|---|---|
+| NK1079 Return Box Iteration 1 (NK168) | `Ite-Script` — new script, footage locked | Hammad |
+| NK1080 Return Box Iteration 2 (NK168) | `Ite-Reskin` — same script, new visuals | Hammad |
+| NK1081 Big Brain Return Iteration 1 (NK284) | `Ite-Script` | Hasnain |
+| NK1082 Big Brain Return Iteration 2 (NK284) | `Ite-Reskin` | Hasnain |
+
+✅ **The orthogonal-axes reading is now confirmed by construction, not inference.**
+Each pair carries the same source winner on both axes, with the token stating which
+is locked: Iteration 1 says *"NEW SCRIPT. THE FOOTAGE IS LOCKED"*, Iteration 2 says
+*"SAME SCRIPT. NEW VISUALS"*. No Class 1 question arises.
+
+### ✅ The method I was asking for already exists, in the Note column
+
+Yesterday's entry said the fix list fails because it corrects briefs while delivered
+audio re-ships. **Mark's own iteration briefs do it the other way, line by line:**
+
+> NK1082 B11: *"Changed: 'a bottle opener **notched right into the blade**' → 'a bottle
+> opener **built right into the handle**' (**fix list**: the opener is in the handle,
+> never the blade). **Re-record this line only, same voice.**"*
+>
+> NK1080 B9: *"Changed: '100,000 customers' → '147,000 customers' (**fix list**:
+> 147,000 customers). Changed: 'Free returns, free shipping.' → 'Free shipping.'
+> (**fix list**: 'Free returns' is cut). Re-record this line only, same voice."*
+
+So NK284 — a UK **and** AU winner — has *"notched right into the blade"* in its
+delivered VO, and Mark is **re-recording that one line** while reusing the rest of the
+track. NK1080 does the same for the customer count and "Free returns", naming the fix
+list each time.
+
+**That is the answer to what I escalated, and he had it before I asked.** The two
+decisions fit together and are not in tension:
+
+> **Accept the legacy claims in audio nobody is re-touching** (the 12-01 ruling), and
+> **re-record, by name, the specific lines worth fixing in iterations he is already
+> rebuilding.** Three marked lines per brief, same voice, rest of the track reused.
+
+**What this means for later runs: do not flag these at all.** Not as a claim (ruled
+on), and not as "the fix list isn't travelling" (it is, in the Note column, where the
+editor reads it). The mechanism is: **name the old line, name the new line, say
+"re-record this line only".** If anything is worth reporting in future it is a brief
+that *should* carry such a note and does not — never one that does.
+
+### ✅ Also worth copying: the error fixed in the footage, not just the words
+
+NK1081 writes a **conditional clip swap** into a locked-footage brief:
+
+> *"Do not: add, swap or reorder clips, **except the Blackout clip in B11 if it shows
+> the opener in the blade**."* — and on that row: *"Check the clip shows the opener at
+> the end of the handle; if it shows the blade, swap it (spec 3.2)."*
+
+Plus, on both NK1081 and NK1079: *"No NK284/NK168 caption left on screen: no 'notched
+into the blade', no '100,000 customers', no 'Free returns'."* So the burned-in captions
+of the source exports are being stripped by instruction too. **Copy, audio, footage and
+burned-in captions — all four carriers addressed on one page.**
+
+### ✅ NK1080/NK1082 are the model for Iteration 2
+
+Worth naming because "new visuals" is the vaguest instruction in the system, and these
+make it precise:
+
+- *"**Watch it to know what NOT to repeat.**"*
+- *"No clip from the NK168 cut **in any form: no flips, crops, re-grades or speed changes**."*
+- A full prose description of the source look, then *"Pick footage that looks different
+  from it: other settings, other framing, a different grade"* — and a concrete
+  alternative (*"indoors and evening works: gift wrap, tree lights, a fireplace, a set
+  table, warm low-light grade, locked-off tabletop instead of handheld"*).
+- **A footage-level collision guard**: *"NK299, NK313 and NK810 carry the same body on
+  other cuts: use different clips from those too."* The collision guards until now have
+  been about copy; this is the first about **footage**.
+- *"**No shot list: the Visual column is left open on purpose.**"*
+
+That last line answers the NK1058 flag from 11-30 directly. **An open Visual column is
+a defect only when the brief does not say it is deliberate.** When it does, it is a
+delegation. Recorded so the two cases are never conflated again.
+
+### ⚠️ Two small things, both Mark's own rules drifting
+
+1. **The Tiger Cleaver's length is back, in both Santoku briefs.** NK1081: *"tiger on
+   its face, **ten inches long**"*; NK1082: *"**Ten inches** of tiger-imagery blade"*.
+   NK913/NK914 — his own — retired the Tiger Cleaver's size by rule (*"never its
+   size"*). Everything else on that knife is the corrected form (*"tiger-imagery"* not
+   "tiger-striped", *"textured brass bolster"*, per the NK844 corrections), so this is
+   one token drifting, not a lapse.
+2. **`bottle opener tip` is still in the Visual cell** — in NK1082 B11, the exact row
+   whose Note re-records the VO to *"built right into the handle"*. The rule, the fixed
+   VO and the wrong Visual string in one row, which is the 11-17 observation holding a
+   fortnight later. **It is one string in the clip-description boilerplate**, and with
+   the VO now being fixed by name, that Visual cell is the last place this error lives.
+
 ## Run history
 
 ¹ Out-of-scope rows are **not counted here**, per the hard rule — the column
@@ -5563,3 +5657,4 @@ a malformed row). See *What "never touch" covers*.
 | 2026-12-01 | — | — | — | — | **Not an assignment run.** Mark: *"React with \"1\" to all applovin concept"* → added **`:one:`** to the eight AppLovin posts from the 11-30 sweep (NK1058–1065) in their editors' own channels. Mechanics recorded above: `slack_add_reaction` takes the emoji name **without colons** (`one`), needs each post's `message_ts` (from the send result, or `slack_read_channel` in a later session), and duplicate reactions succeed silently so a repeat is safe. ⚠️ **What `1` signifies is not recorded and this file does not guess**: the action was unambiguous so no question was asked, but **no numbered-reaction convention should be inferred or applied to a later batch by analogy** — if one exists it belongs here once Mark states it. The reaction marks the posts; **the AppLovin platform-rule gap and the *"five times sharper"* inheritance flag from the previous entry remain open**. |
 | 2026-12-01 | **4** | — | — | 0 | **Run on *"Assign task"* with an instruction note to thread under each** — *"basically all the start of the video should be the exact same from the original, just we're adding a lot of blocks to counter any objection… keep all the rest unchanged"*. First run carrying a note rather than a due day; same thread mechanic. All Andy's Long Cuts, all gate-clean: NK1071→Naveed, NK1072→Umar, NK1073→Onyeka, NK1074→Umar. ✅ **First briefs here to carry spend and ROAS** (NK402: £89k → £224k, 2.51, 1,758 purchases), which is the clearest case for a verbatim-reuse instruction this file has seen. 🚨 **Headline, and it reframes every copy flag in this file: the claims are in the delivered audio.** These briefs reuse each winner's VO word for word and add an objection extension — and the originals carry **NK402's *"dragon sculpted into the **copper** bolster"*** and *"free shipping"*, **NK651's *"ten inches of **tiger-striped** blade, **rosewood and copper** handle"*** and *"gone in two weeks"*, **NK719's *"5,000 five-star reviews"*** and *"months to forge"*, plus NK862's *"five times sharper"* from yesterday. **Three of the four claims I reported as "missing from NK1021's fix list" are not missing from a brief — they are in the recorded voiceover of ads that are running and winning.** That is why the fix list does not work: it corrects briefs, while every Long Cut and `Ite-Length` brief re-ships the old audio verbatim on the account's best creative. **The decision is Mark's and it is commercial, not editorial**: re-record the lines in the winners, or accept them as shipped and stop flagging them in new work — either is defensible, but correcting briefs while the audio re-ships is not. ⚠️ **Third correction to my own Santoku finding: the archive is mixed.** NK599 (shipped) says **brass** and *"carved by hand"*; **NK402 (shipped) says copper**, and NK1071's new extension repeats it and adds *"rosewood handle"*. Neither "inheritance" nor "fresh writing" holds. **Standing rule about me: on a recurring error, report where it appears and stop proposing a single origin — the distribution is the finding.** Three entries, three causes, three counter-examples. ⚠️ **NK1073 de-seasons the hooks and leaves Black Friday in the body**: it re-records H4/H5 and the last line to remove Black Friday, but blocks 1 and 2 are marked "Unchanged" and both still say it — cut as written on 1 December that is an evergreen ad saying Black Friday twice. Posted not held (it can be cut as written); the fix is two more re-records in a pass that already does two. **Not put in Onyeka's thread** — per the NK646 precedent a copy fix reaches the editor after Mark rules. ⚠️ New extension copy: **NK1072's *"no two patterns are ever the same"*** (NK907: variation is the handle, **not** the feather), **NK1071's *"it sells out every time"*** and *"over a hundred thousand people"*. 🆕 **A token that varies by file row, legitimately**: NK1071 reads `Mkt-UK` in the Batch name and `Mkt-AU`/`Mkt-US`/`Mkt-UK` across its three rows because the hooks are market-specific by design (*"buckaroo"*/*"champ"*/*"mate"*). **Not a mismatch** — the gate covers the tokens that name a **person**; `Mkt-` may vary per export. Minor: NK1072's extension numbering skips E8. |
 | 2026-12-01 | — | — | — | — | **Not a run — a standing ruling, and it closes the longest thread in this file.** Mark, on the choice put to him in the entry above: **"accept them as shipped, stop flagging in new work"**. ✅ **The eight claims found in the delivered VO of running winners are accepted brand copy and are not reported again** — NK402's *"dragon sculpted into the **copper** bolster"* and *"free shipping"*, NK651's *"**tiger-striped** blade"*, *"**rosewood and copper** handle"* and *"gone in two weeks"*, NK719's *"5,000 five-star reviews"* and *"months to forge"*, NK862's *"five times sharper"*. **Including when a new brief writes one fresh** (NK1071's extension does), since that is what "in new work" means. ⚠️ **The set is closed and does not grow by resemblance** — *"five times sharper"* being accepted does **not** accept *"ten times more control"* or the multiplier class; **still reported**: the 100,000 count, Blackout/Santoku scarcity, the Damascus layer count, the Tiger Cleaver size assertion, the priority-of-invention claim, the AppLovin footage gap, self-contradicting briefs, and anything new. **The gate is untouched** (wrong person, wrong name, cannot be cut as written). ⚠️ **Divergence recorded, not resolved**: `CLAUDE.md` still states the **brass** bolster as a never-violate rule and Mark's briefs still say brass, while copper now runs unflagged — **nothing in `CLAUDE.md` was changed**, because the ruling governs what this play reports, not what the knife is made of; a later reader should not "fix" it either way without Mark. 📌 **Lesson, about escalation rather than copy**: the flag ran three weeks across four entries because it was never resolvable inside a play that assigns briefs while the claims sat in finished audio. Once a flag has recurred three times with no action, the thing to put is not *"here it is again"* but **the fork** — which of two options do you want, given that me reporting it forever is the third one we are currently doing. One sentence from him closed it. **Put the fork earlier.** |
+| 2026-12-02 | **4** | — | — | 0 | **Run on *"Assign task"*.** Four of Mark's, gate-clean, queue empty: two concepts × two axes — NK1079/NK1080 (Return Box, NK168) → Hammad, NK1081/NK1082 (Big Brain Return, NK284) → Hasnain. No due day named, nothing threaded. ✅ **The orthogonal-axes reading is confirmed by construction**: each pair runs the same winner on both axes with the token stating which is locked (*"NEW SCRIPT. THE FOOTAGE IS LOCKED"* vs *"SAME SCRIPT. NEW VISUALS"*), so no Class 1 question arises. ✅ **Headline: the method I escalated for yesterday already exists in Mark's Note column.** NK1082 B11: *"Changed: 'a bottle opener **notched right into the blade**' → 'built right into the handle' (**fix list**)… **Re-record this line only, same voice**"* — so NK284, a UK **and** AU winner, is having that one line re-cut while the rest of its track is reused; NK1080 does the same for *"100,000 customers"* → *"147,000"* and cutting *"Free returns"*. **The two decisions fit together**: accept the legacy claims in audio nobody is re-touching (the 12-01 ruling), and re-record by name the lines worth fixing in iterations already being rebuilt. **For later runs: do not flag these at all** — not as claims (ruled on) and not as "the fix list isn't travelling" (it is, where the editor reads it). The only thing worth reporting is a brief that *should* carry such a note and does not. ✅ **The error is also fixed in the footage, not just the words**: NK1081 writes a **conditional clip swap** into a locked-footage brief (*"except the Blackout clip in B11 if it shows the opener in the blade… swap it (spec 3.2)"*), and both NK1079/NK1081 strip the source's burned-in captions (*"no 'notched into the blade', no '100,000 customers', no 'Free returns'"*). Copy, audio, footage and burned-in captions — all four carriers on one page. ✅ **NK1080/NK1082 are the model for Iteration 2**, which is otherwise the vaguest instruction in the system: *"Watch it to know what NOT to repeat"*, *"no clip… in any form: no flips, crops, re-grades or speed changes"*, a prose description of the source look plus a concrete alternative, and the **first footage-level collision guard** (*"NK299, NK313 and NK810 carry the same body on other cuts: use different clips from those too"*). 📌 **And *"No shot list: the Visual column is left open on purpose"* answers the NK1058 flag of 11-30**: an open Visual column is a defect only when the brief does not say it is deliberate; when it does, it is delegation. Never conflate the two again. ⚠️ Two small drifts, both of Mark's own rules: **the Tiger Cleaver's length is back in both Santoku briefs** (*"ten inches"*) against NK913/NK914's *"never its size"* — though everything else on that knife is the corrected form (*"tiger-imagery"*, *"textured brass bolster"*); and **`bottle opener tip` is still in the Visual cell of NK1082 B11**, the very row whose Note fixes the VO — the 11-17 observation holding a fortnight on, and now the last place that error lives. |
