@@ -1,0 +1,137 @@
+{
+  "source_id": "NK284",
+  "event": null,
+  "note": "Fixture: Andy's own sharpener version of NK284 (NK896, 2026-11-16), copied from Notion on 2026-12-02. It predates this play, so the gate is expected to FAIL it. Use it as the JSON shape reference.",
+  "source": {
+    "hooks": [
+      "Alright, this big brain tried to return his BJORN Santoku this week. And when I called him, I had to hear his logic myself.",
+      "Alright, this dummy returned his BJORN Santoku because he was convinced we scammed him. Let me tell you what actually happened.",
+      "Alright, this muppet tried to return his BJORN Santoku because he thought we scammed him. Watch this.",
+      "Alright, this menace shipped back a BJORN Santoku he waited three months for. And when I called him, I understood exactly why.",
+      "Alright, this drongo tried to return his BJORN Santoku because he reckoned we'd done him dirty. Watch what happened."
+    ],
+    "body": [
+      "Guy bought the BJORN like everyone else. Loved it like everyone else.",
+      "He'd actually waited months for it. Because — as you probably know — the BJORN sold out in three days last time we restocked. When his order finally shipped, he told us it was the most beautiful piece of steel he'd ever put on his counter.",
+      "He loved the craftsmanship. The uniqueness. The fact that every one is hand-forged by a real blacksmith in our workshop instead of being mass-produced on a factory line. He loved that it came with a lifetime warranty.",
+      "Then a month after he bought it, he opens his email and sees our deal. Buy 2 Get 2 Free. Live storewide. Which means anyone shopping today can grab the BJORN that's still in stock, add one more knife to their cart, and walk away with two additional knives — absolutely free.",
+      "He'd paid full price a month ago. For one knife. He was furious. Felt completely blindsided. Filed a return that night. That's when I called him.",
+      "I told him — sir, I hear you. I understand why you're upset. But I have to be honest — this isn't something we can retroactively apply. The way our deal works, you click the link on our site, choose your four knives, and the two of them come free at checkout. There's no promo code. No workaround. No secret backdoor. That's how it's built.",
+      "I could hear him getting quiet. Then I told him — but here's the thing. You've been buying from us since our first year. You own three of our knives already. You waited months for this BJORN because you actually care about the craft, not the deal. So this once, I'm going to make it right for you.",
+      "I told him don't send it back. When the box hits our warehouse, we'll redirect it right back to his address. Meanwhile, he places a fresh order for one more knife of his choice, and I flag it internally so the two free ones ship out with it. Same result as if he'd been shopping today. He went from a refund and no knives to four hand-forged blades on the way. Alright — let's pack his order.",
+      "The BJORN Santoku. The one he waited months for. Hand-forged with Norse designs running the full length of the blade. Dragon-sculpted bolster. Carved wooden handle, no two the same. Belongs in a museum. Works in your kitchen.",
+      "The Feather Knife. Long sweeping curved blade with the feather design running the length of the steel. Rosewood handle, hand-fitted. Hand-forged carbon steel that holds its edge for months.",
+      "The LOKI Blackout Edition. Matte black finish, ebony handle, curved tip, finger loop grip. And a bottle opener notched right into the blade — cook, slice, and crack a beer without dropping a sweat.",
+      "And the RAGNAR Tiger Cleaver. Ten inches of tiger-imagery blade, textured brass bolster, carved wooden handle with a brass pommel. The one that stops a conversation when someone walks into the kitchen. Four hand-forged blades. Price of two.",
+      "If you're watching this and you're still thinking about grabbing one — the deal is live right now, storewide. Buy 2 Get 2 Free. Every knife hand-forged by real blacksmiths. Every one covered for life. 30-day money back. Free returns.",
+      "Link's below. Add two. Two more come free. Don't wait and grab yours before the deal runs out."
+    ]
+  },
+  "sharpener": {
+    "hooks": [
+      {
+        "visual": "Broll clip of hands pull a disc off a rolling sharpener, N logo",
+        "copy": "SUPER + VO: Alright, this big brain tried to return his rolling sharpener this week. And when I called him, I had to hear his logic myself.",
+        "note": ""
+      },
+      {
+        "visual": "Broll clip of hands put discs back onto a rolling sharpener body<br /><br />Broll clip of flat-lay of a sharpener kit, box and discs",
+        "copy": "SUPER + VO: Alright, this dummy returned his rolling sharpener because he was convinced we scammed him. Let me tell you what actually happened.",
+        "note": ""
+      },
+      {
+        "visual": "Broll clip of a sharpener box is pulled from a kitchen counter drawer",
+        "copy": "SUPER + VO: Alright, this muppet tried to return his rolling sharpener because he thought we scammed him. Watch this.",
+        "note": ""
+      }
+    ],
+    "body": [
+      {
+        "visual": "Broll clip of sharpener box on a speckled counter, living room behind",
+        "copy": "So this guy orders the rolling sharpener. Normal order, nothing weird.",
+        "note": ""
+      },
+      {
+        "visual": "Broll clip of sharpener box on a shelf beside a disco ball, records<br /><br />Broll clip of hands unbox a sharpener and hold up a disc",
+        "copy": "Actually, he'd been trying to get one for months. Every time he went to buy it, sold out. Gone. So when it finally came back in stock, he jumped on it straight away.",
+        "note": ""
+      },
+      {
+        "visual": "Broll clip of hands roll a sharpener along a chef knife<br /><br />Broll clip of rolling sharpener and knife beside a full knife block",
+        "copy": "And he loved it. First night, he messages us. Every knife in his kitchen is sharper than the day he bought it. Happy customer, happy us.",
+        "note": ""
+      },
+      {
+        "visual": "Broll clip of hands show a #10000 Jade rolling sharpener disc<br /><br />Broll clip of rolling sharpener, four discs and angle block, laid out",
+        "copy": "Then last week he opens his email, and there's our Black Friday deal. 40% off the rolling sharpener, plus the ceramic and jade polishing discs free in the box.",
+        "note": ""
+      },
+      {
+        "visual": "Broll clip of hands turn a rolling sharpener to test the mechanism",
+        "copy": "And this is where the big brain kicks in.",
+        "note": ""
+      },
+      {
+        "visual": "Broll clip of hands lift a 15° angle block from a sharpener box<br /><br />Broll clip of hands remove a disc from a rolling sharpener body",
+        "copy": "He goes and looks in his box. Roller, yep. Magnetic support, yep. Ceramic disc? No. Jade disc? No. So in his head, we robbed him. He paid full price, and on top of that we kept two of his discs. Scam. He puts in a return that same night.",
+        "note": ""
+      },
+      {
+        "visual": "⚠️ No library clip: guy on the phone (brief: phone-call beats)",
+        "copy": "So I called him.",
+        "note": ""
+      },
+      {
+        "visual": "⚠️ No library clip: guy on the phone (brief: phone-call beats)<br /><br />Broll clip of hands unbox a rolling sharpener, discs and angle block",
+        "copy": "I said, mate, I get it, I'd be annoyed too. But those two discs were never in your order. Nobody got them before. We've never given them away until this Black Friday deal. Your box was complete. Nothing was taken out of it.",
+        "note": ""
+      },
+      {
+        "visual": "⚠️ No library clip: guy on the phone (brief: phone-call beats)",
+        "copy": "And he just went quiet.",
+        "note": ""
+      },
+      {
+        "visual": "⚠️ No library clip: guy on the phone (brief: phone-call beats)<br /><br />Broll clip of hand holds up a clear-capped sharpener, knife behind",
+        "copy": "Then I said, look, here's the thing. You've been with us since the start. You waited months for this sharpener, you weren't waiting for a discount. So this once, I'm going to sort it.",
+        "note": ""
+      },
+      {
+        "visual": "Broll clip of hand places the last white disc in a sharpener layout<br /><br />Broll clip of hands attach discs to a rolling sharpener body",
+        "copy": "Keep your sharpener. Don't send anything back. I'm putting the ceramic and the jade in the post today, on us, and I'm refunding you the 40%. Exactly as if you'd ordered this morning.",
+        "note": ""
+      },
+      {
+        "visual": "Broll clip of hands struggle cutting a red fruit with a dull knife<br /><br />Broll clip of a kitchen drawer opens to a boxed rolling sharpener",
+        "copy": "So he's gone from a refund and a drawer full of dull knives, to the full set on its way to him.",
+        "note": ""
+      },
+      {
+        "visual": "Broll clip of hand shows a #1000 diamond disc, angle block behind<br /><br />Broll clip of hands sharpen a knife on both sides, then wipe it",
+        "copy": "And here's what he's actually got now. The roller is solid Sapele hardwood with real lab-grown diamond on both sides. The #400 side brings a dull edge back to life. Flip the roller over, and the #1000 side gets it sharp. You roll one side of the knife, flip the knife to the other side, roll again.",
+        "note": ""
+      },
+      {
+        "visual": "Broll clip of hands turn an angle block to show 15° and 20°<br /><br />Broll clip of hand snaps a knife onto a magnetic angle block",
+        "copy": "The magnetic support holds the angle for you. Fifteen degrees for Japanese knives, twenty for Western. Snap the blade on, and all you do is roll.",
+        "note": ""
+      },
+      {
+        "visual": "Broll clip of hands swap discs on a copper rolling sharpener<br /><br />Broll clip of hand slices a tomato cleanly with a sharpened knife",
+        "copy": "And the two discs he thought we nicked. The ceramic refines the edge, the jade polishes it. That's the bit that takes a knife from sharp to slicing through everything like butter.",
+        "note": ""
+      },
+      {
+        "visual": "Broll clip of rolling sharpener, diamond disc, knife and knife block<br /><br />Broll clip of hand arranges four discs beside a rolling sharpener",
+        "copy": "So if you've been sitting on this one, the deal is live right now. 40% off, both polishing discs in the box for free. Lifetime warranty. Thirty days to try it risk free.",
+        "note": ""
+      },
+      {
+        "visual": "Broll clip of sharpener box side reading Lock the Angle<br /><br />Broll clip of hand holds a thin cucumber slice over the knife blade",
+        "copy": "Link's below. And if your box hasn't got the ceramic and the jade in it, you weren't scammed. You just ordered before Black Friday.",
+        "note": ""
+      }
+    ],
+    "cta": ""
+  }
+}

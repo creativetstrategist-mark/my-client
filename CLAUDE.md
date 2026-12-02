@@ -84,3 +84,42 @@ A scheduled Routine fires daily (see the trigger created for this repo) and:
 
 If the Notion connector isn't available in a given run, the routine should
 say so explicitly rather than silently skipping delivery.
+
+## Sharpener iterations (on demand, on Mark's command)
+
+A separate play takes one of **our own winning knife ads** and writes its
+**Rolling Knife Sharpener** version: the same messaging, with the product
+swapped. **It runs on demand, not as an automation.** Mark names the winner
+(`Sharpener NK284`, `Sharpener NK284, NK222`, `Sharpener NK284 Waheed`,
+`Sharpener NK222 Black Friday`) or pastes a script. The play never picks a
+winner; with no ID or script, ask.
+
+This is the explicit request that takes the sharpener out of the "3 focus
+products only" rule above, for this play only.
+
+Each winner gets **one** brief, created in Evergreen Video with every Visual
+cell filled from **Knife Sharpener B-roll** in Mark Broll Selection, Status
+`Ready for visuals`, Strategist `Mark`.
+
+Full spec: `sharpener-iterations/sharpener-process.md`. Read it before running
+or changing this play. Paste-in version for other sessions:
+`sharpener-iterations/run-instruction.md`. Dedup ledger:
+`sharpener-iterations/sharpener-log.md`. Mechanical gate:
+`python3 -I sharpener-iterations/sharpener_gate.py RUN.json`.
+
+Things that are easy to get wrong:
+
+- **Keep the winner's words where they are still true;** change only what the
+  product forces. The hooks keep their mechanic and usually their words, with
+  the product swapped.
+- **Sharpener facts come only from spec §4.2.** The offer is 40% off plus the
+  ceramic and jade polishing discs free. It is never B2G2.
+- **The sharpener line never names or shows our knives.** The demo is on a
+  plain kitchen knife. There are no forging, steel, Viking or bottle-opener
+  claims, and no grilling or BBQ.
+- **No "Japanese" and no 100,000 customers.** Use "15 or 20 degrees,
+  depending on the knife" and 147,000. Both are flagged for Mark.
+- **Persona:** SARAH for a gift-story winner, DANA for everything else.
+- **Visual cells** are written as `Broll clip of <Proper Name>`, 1–2 per row,
+  with no links and no repeats. The sharpener is on screen in each hook's first
+  frame. Never use a clip that names one of our knives.
