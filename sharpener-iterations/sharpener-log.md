@@ -19,6 +19,7 @@ Winners Mark chose not to put on the sharpener. Skip them without asking again.
 |---|---|---|---|
 | 2026-12-02 | NK168 | Return Box, LOKI Blackout, MIKE (Andy) | Mark: skip. NK168 is the parent of NK651, so its return story is already on the sharpener in [NK1096](https://app.notion.com/p/42a4ac627aac81b48560c99b190ed908) (made the same day) and in Andy's [NK264](https://app.notion.com/p/3b84ac627aac803cb0b8d330595ff78f) "Return his Rolling Sharpener", which has no source ID in its name |
 | 2026-12-02 | NK719 | We're Sorry 2.0, Feather, JOHN (Andy, Onyeka's cut) | Mark: skip, already used. NK719 is an iteration of NK300 "We're sorry - ASMR" (same story and whisper, tighter script), and NK300 is already on the sharpener as Andy's [NK690](https://app.notion.com/p/4034ac627aac81cdba6be2ea301c9d2f), whose H1 is NK719's H1 and H2. Only NK719's H3 to H5 were new. Tracker row set to Already Used, code NK690 |
+| 2026-12-02 | NKFD046 | Worth it ?, LOKI, SARAH (Andy, Hammad, Father's Day Sale) | Mark: skip, already used. NKFD046 is the original of NKEOFY005 (the same script with the Father's Day wording taken out), which this play turned into [NK1097](https://app.notion.com/p/42a4ac627aac81678963f7d83dd91526) the same day. Made evergreen it would be NK1097 almost word for word; only its H2 ("a Father's Day gift your husband won't fake-smile at") was new. Tracker row set to Already Used, code NK1097 |
 
 ## Made by hand before this play existed
 
