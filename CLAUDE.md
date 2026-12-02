@@ -37,9 +37,9 @@ explicitly asks. (Names below are the readable names; the exact Notion
 
 | Product | Hard rules (never violate) |
 |---|---|
-| **Feather Knife** | $99.90. Rosewood handle. Blade pattern is **laser-applied** — never say hand-etched, hand-finished, or engraved. ~500-unit limited drops, ~3-month restock. Avatar: **JOHN - KNIFE COLLECTOR**. |
+| **Feather Knife** | $99.90 (reference only, never in a script). Rosewood handle. Blade pattern is **laser-applied** — never say hand-etched, hand-finished, or engraved. ~500-unit limited drops, ~3-month restock. Avatar: **JOHN - KNIFE COLLECTOR**. |
 | **BJORN Series Santoku** | Norse engravings on blade, dragon-sculpted **brass** bolster, hand-carved wooden handle. **Never reference Japanese origins or use the word "Japanese"** — santoku is a Japanese-origin knife shape but the brand never says so. Avatar: **JOHN - KNIFE COLLECTOR**. |
-| **LOKI Blackout Edition** | $79.90. High-carbon steel, ebony handle, bottle opener built into the **handle** (not the blade/spine). Ships in a black branded box with magnetic closure. All-black remake of the #1-selling LOKI Viking Knife. Avatar: **MIKE- BBQ KING**. |
+| **LOKI Blackout Edition** | $79.90 (reference only, never in a script). High-carbon steel, ebony handle, bottle opener built into the **handle** (not the blade/spine). Ships in a black branded box with magnetic closure. All-black remake of the #1-selling LOKI Viking Knife. Avatar: **MIKE- BBQ KING**. |
 
 Full detail: `brand-pack/01-brand/product-catalog.md`. Persona docs:
 `brand-pack/02-personas/`.
@@ -50,6 +50,15 @@ Full detail: `brand-pack/01-brand/product-catalog.md`. Persona docs:
   "edge retention," "blade geometry," mm/gram specs. Say the plain material
   + the consequence ("hand-forged high-carbon steel… holds that edge").
   Full banned list and substitution table: process doc Section C.1.
+- **Never a price in a script** (Mark, 2026-12-02: "never mention price on
+  script since we market global and prices varies"). No amount in any
+  currency, in figures or in words, and no saving in money, in VO, Super,
+  caption or on screen. Say the offer itself (B2G2, the % off, what's free),
+  never what it costs.
+- **No CTA label on the brief** (Mark, 2026-12-02: "Remove CTA on daily
+  routine too"). The page ends with the BODY table. If the live Notion
+  template or an example page has a bold `CTA` line after the BODY table,
+  leave it out. The spoken close stays as the BODY's last row.
 - **The mechanic transfers, the words never do.** Take the inspo ad's
   structure (hook type, pacing, beat order) — every sentence gets rewritten
   fresh. No verbatim source language, not even for an identical beat.
@@ -181,7 +190,7 @@ A scheduled Routine fires daily and:
    TrendTrack shareable link (`create_ad_share_link`), and rewrites it
    for **all 3 focus products**, following the copy rules above and the
    exact video-brief format in `brand-pack/05-process/creative-brief-process.md`
-   Section D.
+   Section D, with no CTA label and no price anywhere in the script.
 4. Creates **one separate Notion page per product per inspo ad** (3 pages ×
    5 ads = **15 pages per run**) directly in the "Evergreen Video" data
    source under Video Brief Database, using the exact property values and

@@ -11,6 +11,7 @@ Every real batch in the live database (e.g. "Why We Are Taking Over" = NK379/380
 - Its own **Concept Name** (identical root name across the 3 pages of a batch, e.g. "Why We Are Taking Over" for all 3 — suffix it per product, e.g. "Back On The Shelf - Feather" / "Back On The Shelf - Santoku", when the plain name alone would be ambiguous across three otherwise-identical pages).
 - Its own **sequential Creative ID** (3 consecutive numbers per batch, e.g. NK379/NK380/NK381).
 - Its own full page body: Batch name table, File naming table, AD INSPO, persona-notice callout, GENERAL INSTRUCTION, GLOSSARY, Creative Brief Instruction, HOOK table, BODY table — all repeated per page, not shared.
+- **No CTA label** (Mark, 2026-12-02: "Remove CTA on daily routine too"). The page body ends with the BODY table. The live Notion template has a bold `CTA` line after the BODY table: leave it out. The spoken close stays as the BODY's last row.
 
 **This routine creates 3 pages per inspo ad (one per product) → 15 pages per daily run (5 inspo ads × 3 products).**
 
