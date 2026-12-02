@@ -382,7 +382,7 @@ Before writing, check both:
 | Property | Value |
 |---|---|
 | `Concept Name` | Per §0 |
-| `Creative ID` | The next free `NK###`. Take the highest numeric `NK` code, ignoring `NKFD`, `NKMD` and `NKEOFY`, and **re-query right before each page**, because others add rows during the day |
+| `Creative ID` | The next free `NK###`. Take the highest numeric `NK` code, ignoring `NKFD`, `NKMD` and `NKEOFY`, and **re-query right before each page**, because others add rows during the day. **Query once more after creating:** a page made by someone else in the same minute can take the same number (NK1084, 2026-12-02: theirs landed 37 s before ours). When two pages share an ID, the later one moves to the next free ID, with every name on it rebuilt |
 | `Format` | `VID` |
 | `Product`, `Avatar`, `Landing Page`, `Content` | The source's values |
 | `Offer` | The offer the new script states. Usually the source's value; Iteration 1 uses `B2G2` |
@@ -481,6 +481,11 @@ are written for it:
   is rebuilt the same way (§3.2).
 - **Holiday Sale** (Mark, 2026-11-25) has no value in the naming vocabulary: the
   `event` field takes `Christmas`, and the screen says `HOLIDAY SALE · BUY 2 GET 2 FREE`.
+- **A source with no deal line** (offer `NA`, e.g. NK146; Mark, 2026-12-02). Iteration 2 has
+  nowhere else to put the event, so the event and B2G2 open the close, ahead of its own
+  beats (`It's our Biggest Sale of the Year: buy two, get two free. Full tang. Hand-forged.
+  …`). That line is marked `Changed:`, and the offer Super runs from it to the end.
+  Iteration 1 lands the deal on the row nearest 60–80%, after the hook's subject is paid off.
 - **No old event end cards.** A seasonal CTA card says its season (every card
   in the `EOFY CTA` folder reads End of Financial Year). End on the event Super
   instead.
@@ -524,6 +529,15 @@ When the winner is a creator speaking to camera (`Voice-Creator-*`, `Face-Talkin
 - The Copy column follows the delivered captions, and the page says the audio wins where they differ.
 - Persona: the template callout plus a block for the source's persona when it is not in the template (DANA).
 - An offer stays the source's real offer (NK532: 40% off + 2 free discs, Notion `40% + Free Gifts`).
+
+**Green-screen presenter winners** (NK272; Mark, 2026-12-02: "Iteration 2 only, new presenter"). In these winners, an
+AI VO is read by a presenter keyed in over b-roll.
+- **Iteration 2 only.** The source's VO track stays, with fix-list and event lines re-recorded as usual.
+- **A different presenter**, real footage of a real person, keyed where the source had one and synced to the VO.
+- **The green-screen device stays**, because Mark asked for a presenter. The new presenter, the b-roll, the setting and
+  the grade carry the difference instead.
+- **Naming:** `face` = `Face-Talking`; `creator` = `Cre-Other`.
+- **The presenter clip:** the page tells the editor to ask Mark for one if none comes with the brief. Never Higgsfield.
 
 **"Biggest Sale of the Year"** (Mark, 2026-12-02) has no naming-vocabulary value either: the `event` field takes
 `Evergreen`, and the Supers say `BIGGEST SALE OF THE YEAR`.
