@@ -80,7 +80,10 @@ A scheduled Routine fires daily (see the trigger created for this repo) and:
 1. Searches the TrendTrack "inspo" favorites folder for ad inspiration.
 2. Picks 5 ads not already in `daily-ad-rewrites/processed-inspo-log.md`.
 3. Rewrites each of the 5 for **all 3 focus products** (15 briefs/day),
-   following the exact Notion video-brief template in the process doc.
+   following the exact Notion video-brief template in the process doc,
+   **without the CTA label**: the page ends with the BODY table, even where
+   the live template has a bold CTA line after it (Mark, 2026-12-02: "Remove
+   CTA on daily routine too"). The spoken close stays as the BODY's last row.
 4. Creates one new page per brief directly in the Notion "Video Brief
    Database" (Andy also calls it the "Evergreen Video" database), matching
    the existing page structure/properties exactly.
