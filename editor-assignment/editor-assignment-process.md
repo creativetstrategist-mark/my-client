@@ -674,7 +674,31 @@ keyword, not exact-phrase, and it matches stop words, so a sweep for a wording
 returns mostly noise and cannot confirm a clean corpus. Same limit as the copper
 sweep. Say what was checked, not that nothing remains.
 
-**⚠️ "Japanese" is all over the sharpener line, and CLAUDE.md bans the word.**
+**✅ Ruled 2026-12-02 (Mark): Andy's line is correct. Stop flagging it.**
+On **Rolling Knife Sharpener** briefs, *"fifteen degrees for Japanese knives,
+twenty for Western"* is approved copy. It describes the customer's own knives as a
+sharpening-angle convention, so it is not covered by the ban. The ban is scoped
+to **our** knives: it still applies in full on knife briefs, above all the
+Santoku, where Andy writes *"Never say 'etched', 'Japanese' or 'Japan'"* into the
+brief itself. In practice:
+
+- **Sharpener brief carrying the angle line, or NK692's "Japanese, Western, …"
+  list of the customer's knives:** assign as normal. No copy flag, no count, no
+  sweep. The 13 instances tallied below need no rewrite.
+- **Sharpener brief that calls the sharpener, or any NorthernKnife product,
+  Japanese:** still flag it. The ruling covers the customer's knives only.
+- **Knife brief using the word** (e.g. NK650's *"those $300 Japanese knives"* on a
+  Santoku): still a flag, unchanged.
+- **"Samurai" imagery** (NK693, NK695) was never part of the question and is not
+  ruled on. Andy steers brand storytelling away from it (see the run-history
+  notes), so mention it only if it appears on a knife brief.
+
+The sharpener-iteration play on `claude/sharp-dijkstra-40yww9` records the same
+ruling (`sharpener-iterations/sharpener-process.md` §4.5; its gate only warns on
+the word, and passes Andy's line). The history below is kept for the record.
+
+**⚠️ (History, superseded by the ruling above.) "Japanese" is all over the
+sharpener line, and CLAUDE.md bans the word.**
 On 2026-10-27 six Rolling Knife Sharpener briefs came through and **four of them
 use it**: NK691, NK692 (twice), NK694 and NK695, always in the same beat —
 *"fifteen degrees for Japanese knives, twenty for Western"* — plus NK692's
@@ -699,7 +723,8 @@ Why this is a question and not a clean finding:
   That asymmetry is the argument for fixing it — the house already has a neutral
   form.
 
-**This needs Mark's ruling, not a unilateral fix.** Either the ban is
+**This needed Mark's ruling, not a unilateral fix. He ruled product-scoped on
+2026-12-02 (see the top of this section).** Either the ban is
 product-scoped (then the sharpener copy is fine as written and this stops being
 raised every run), or it is literal (then 5 lines across 4 briefs need NK688's
 wording before filming, and the shipped sharpener corpus should be swept). Do
@@ -1807,6 +1832,7 @@ routine instead, delete its row from this table and set its `Status` back to
 | Callum's work | **Never touch it.** See the hard rule at the top. |
 | Editor verification | **Blocking pre-send gate**: the editor in the Batch name / File naming rows must match the `Editor` property, or the brief is skipped and reported. Neither side is assumed correct. |
 | Scheduling | **None.** No cron, no trigger. Mark gives a go signal and the sweep runs then. The trigger built on 2026-10-13 was deleted. |
+| "Japanese" on sharpener briefs (ruled 2026-12-02) | **Product-scoped.** Andy's *"fifteen degrees for Japanese knives, twenty for Western"* is correct on Rolling Knife Sharpener briefs; do not flag it. The ban still holds on our knives (Santoku above all). Detail in the "Japanese" section under the copy check. |
 | Editor access to briefs | **Public share on the `Evergreen Video` database**, enabled by Mark 2026-10-13. None of the 7 editors was a Notion user. Inherits to all brief rows, so no per-brief work. Two things still unconfirmed: whether "Allow editing" is on (required for `Delivery Link`), and whether it works from a logged-out browser — neither is checkable by any API. Free Notion guests remain the recommended alternative. |
 
 ## Appendix: environment facts worth keeping
