@@ -42,13 +42,15 @@ a second product.
 |---|---|
 | `Sharpener NK284` | One sharpener brief from NK284 |
 | `Sharpener NK284, NK222` | One per ID |
-| `Sharpener NK284 Waheed` | Same, with that editor (§7). An editor name after an ID applies to that ID |
+| `Sharpener NK284 Waheed` | Same, with that editor. An editor name after an ID applies to that ID. **Every brief needs an editor from Mark** (§7.1) |
 | `Sharpener NK284 Black Friday` | An event version (§4.6) |
 | `Sharpener NK284 H3` | Treat hook 3 as the winning hook: it becomes H1 and gets the strongest opening clip |
-| `… again` | Allowed even though that winner already has a sharpener version (§3) |
 | A pasted script + "make a sharpener version" | Use the pasted script as the source (§2.3) |
 
 - **No ID and no script → stop and ask.** Never choose a winner.
+- **No editor named → ask Mark before writing anything to Notion** (Mark,
+  2026-12-02: "Always ask"). Ask once per run, covering every ID that lacks
+  one. Never default to anyone.
 - **Any knife product is a valid source**, any persona, any strategist's page.
   A sharpener winner (NK532, NK531…) is not: that is an ordinary iteration, so
   point Mark to the winner-iterations play.
@@ -118,9 +120,10 @@ Before writing, check both:
 2. **Notion.** Rolling Knife Sharpener pages whose Concept Name contains the
    source ID: `(<ID>) - Sharpener` or `| Sharpener (<ID>)`.
 
-**A winner that already has a sharpener version is skipped**, unless the
-command says `again`. Tell Mark, with the link. Two sharpener versions of one
-winner would compete for the same test.
+**A winner that already has a sharpener version is skipped** (Mark,
+2026-12-02: "Skip it once already applied"). Tell Mark, with the link. There
+is no override keyword: two sharpener versions of one winner would compete for
+the same test.
 
 ---
 
@@ -164,10 +167,10 @@ From the product page, Andy's live sharpener briefs and the creator programme
 | The roller | Solid **Sapele hardwood**, real **lab-grown diamond** on both sides |
 | The two diamond sides | **#400** brings a wrecked or dull edge back · **#1000** sharpens it (already razor sharp here) |
 | The two free polishing discs | **#6000 ceramic** refines the edge · **#10000 jade** polishes it to a mirror. Separate discs, free in the box with the deal. Other sharpeners stop at 1000 |
-| The angle | **15 or 20 degrees**, depending on the knife (see §4.5 on "Japanese") |
+| The angle | **"Fifteen degrees for Japanese knives, twenty for Western"**: Andy's line, confirmed correct by Mark on 2026-12-02 (§4.5) |
 | Time | About a minute for a touch-up, a few minutes for a full session |
 | The method | Roll one side, flip the knife, roll the other; move through the discs; wipe the blade between discs |
-| Proof | Lifetime warranty · 30-day money back ("thirty days to try it risk free") · **147,000 customers** |
+| Proof | Lifetime warranty · 30-day money back ("thirty days to try it risk free") · **over 100,000 customers** |
 | Offer | **40% off + the ceramic and jade polishing discs free.** Notion `40% + Free Gifts` |
 
 Grit numbers and the 15 and 20 degree angles are the **only** numbers the
@@ -190,15 +193,17 @@ millimetres, no microns, no "edge retention", no "blade geometry".
 | Grilling, BBQ, steak by the fire (MIKE) | The kitchen: tomatoes, onions, the paper test. Never grilling or BBQ |
 | Collector, heirloom, display (JOHN) | Looking after the knives you already love: they stay sharp for good |
 | Scarcity (drops, sold out, restock) | Only the "back in stock" form Andy has shipped (NK268, NK763, NK896), and **flag it** in the report. Never a unit count or a restock cadence |
-| Proof stack | Lifetime warranty, thirty days to try it risk free, 147,000 customers |
+| Proof stack | Lifetime warranty, thirty days to try it risk free, over 100,000 customers |
 | Close: CTA, proof, jab, `Link's below` | The same close, with the sharpener's proof and offer, ending `Link's below` |
 
 ### 4.4 Persona
 
+**Mostly DANA** (Mark, 2026-12-02: "SARAH or DANA but mostly DANA").
+
 | Winner's persona | Sharpener persona |
 |---|---|
-| SARAH, gift story | **SARAH - THE WIFE** (NK1055, NK1057) |
-| Anyone else (MIKE, JOHN, VANCE, STEVE…) | **DANA - KNIFE SHARPENER** |
+| SARAH, and the winner is a gift story from start to finish | **SARAH - THE WIFE** (NK1055, NK1057) |
+| Everything else, and any doubt (MIKE, JOHN, VANCE, STEVE, a SARAH winner that is not a gift story) | **DANA - KNIFE SHARPENER** |
 
 DANA buys for herself to fix a problem, not as a gift and not for the look. She
 arrives thinking this is a gimmick, and the ad earns her with the demo, not with
@@ -217,15 +222,13 @@ hype. A deal-led VANCE winner keeps its deal-first register for DANA.
   Only the sharpener's 40% + free discs. Never invent another offer.
 - **No price figure, no promo code, no review count or star rating**, in copy
   or on screen. No "Free returns" (cut from the proof stack, 2026-11-09).
-- **"Japanese" is not used.** Andy's sharpener briefs say "fifteen degrees for
-  Japanese knives, twenty for Western" (13 lines across 12 briefs). The
-  editor-assignment log has had this waiting for Mark's ruling since 2026-10-27.
-  Until he rules, write the neutral form the house already ships (NK688, NK765):
-  "fifteen or twenty degrees, depending on the knife". Flag every source line
-  that needed it.
-- **Customer count is 147,000.** Mark's winner-iterations fix list settled it on
-  2026-11-09. Andy's NK1057 still says 100,000; flag it if the source had
-  100,000.
+- **"Japanese" only in Andy's angle line.** "Fifteen degrees for Japanese
+  knives, twenty for Western" is correct on the sharpener (Mark, 2026-12-02):
+  it describes the customer's knives. Never call the sharpener, or anything of
+  ours, Japanese. The Santoku ban still holds on knife briefs.
+- **Customer count is 100,000** ("over 100,000 customers"; Mark, 2026-12-02),
+  as on Andy's NK1057 and the creator programme. A source line with 147,000
+  says 100,000 on the sharpener.
 - **Never personalise** (no engraved names or initials).
 - **No event words** (Black Friday, Christmas, Holiday Sale…) unless Mark named
   the event (§4.6). NK896 carries "Black Friday" in an Evergreen brief.
@@ -289,7 +292,8 @@ cells on someone else's brief. These pages are new, so every cell is ours.
   | Story beats with no literal clip (a phone call, an email, the warehouse) | a sharpener clip that fits the mood. **No gap notes** for abstract beats (clip-match step 5.8) |
 
 - **Never use** a clip whose name names a NorthernKnife knife (`Valhalla`,
-  `Tiger Cleaver`…): the demo is on a plain kitchen knife. Never use a clip whose name
+  `Tiger Cleaver`…): the demo is on a plain kitchen knife (Andy's rule on
+  NK1057, applied by Mark on 2026-12-02). Never use a clip whose name
   states a wrong fact (`#6000 Diamond`: the 6000 is ceramic), because the name
   lands in the brief as text.
 - **None of the knife-line fixed visuals** (forging clip, montages, the 12-tile
@@ -354,7 +358,7 @@ NK1057). With an event: `<Short concept> <Event> (<ID>) - Sharpener`.
 | `Strategist` | `Mark` |
 | `Specialty` | `Generalist` |
 | `Date` | Today |
-| `Editor` | The editor Mark names; otherwise **Waheed**, the sharpener line's regular editor. Never Huzaifa; never anyone off the roster |
+| `Editor` | **The editor Mark names. There is no default: if the command names none, ask before creating** (Mark, 2026-12-02). Never Huzaifa; never anyone off the roster |
 | `Test Results`, `Claude WR`, `Delivery Link` | Empty |
 
 Icon 📽️.
@@ -418,18 +422,18 @@ python3 -I sharpener-iterations/sharpener_gate.py RUN.json
 ```
 
 Exit 0 = pass. It fails on: a NorthernKnife knife name, a knife-only claim,
-grilling or BBQ, a knife offer, a price, "Free returns", "Japanese", 100,000,
-review counts, spec jargon, event words in an Evergreen brief, fewer than 3
+grilling or BBQ, a knife offer, a price, "Free returns", 147,000 (the
+sharpener says 100,000), review counts, spec jargon, event words in an Evergreen brief, fewer than 3
 hooks, no 40% line or no free discs, the word "sharpener" nowhere, an empty
 Visual cell, a repeated clip, or a clip that names our knives or states a wrong fact.
 It warns on: hook count different from the source, offer placement outside
 the window unless it matches the winner's, more than 2 clips in a cell, gap
-notes, links in Visual cells, steel words, and a length outside 70 to 140% of the
+notes, links in Visual cells, steel words, "Japanese" outside the angle line, and a length outside 70 to 140% of the
 source. It reports how many of the source's 4-word runs survived.
 
-The fixture is Andy's NK896 against NK284. It **fails** (three "Black Friday"
-lines in an Evergreen brief, one "Japanese", four phone-call gap notes), which
-is the point: it shows what the gate catches.
+The fixture is Andy's NK896 against NK284. It **fails** on three "Black Friday"
+lines in an Evergreen brief and warns on four phone-call gap notes, which is the
+point: it shows what the gate catches.
 
 **Judgement (manual):**
 - Every line is true of the sharpener (§4.2). Nothing is invented: no fact, no
@@ -443,8 +447,9 @@ is the point: it shows what the gate catches.
 
 ## 9. The run
 
-1. **Parse** the command: IDs, editors, event, winning hook, `again`. No ID and
-   no script → ask.
+1. **Parse** the command: IDs, editors, event, winning hook. No ID and no
+   script → ask. Any ID without an editor → ask Mark for it now, in one
+   question for all of them, before any work goes to Notion.
 2. **Read:** this file; on `claude/vibrant-hopper-xg9l5l`,
    `brand-pack/05-process/creative-brief-process.md` (§C, §D, §E) and
    `.claude/skills/nk-ad-naming/`; on `claude/eloquent-keller-2plrdx`, the
@@ -482,8 +487,7 @@ Per ID:
 - the brief created: Creative ID, Concept Name, persona, editor, Notion link;
 - the gate result, and how many of the source's 4-word runs survived;
 - every line where the product forced a real change of meaning, old → new, in one line each;
-- **flags for Mark:** a "Japanese" line neutralised, a 100,000 → 147,000 change,
-  a scarcity beat kept, an offer outside 60 to 80%, a hook count changed, a
+- **flags for Mark:** a 147,000 → 100,000 change, a scarcity beat kept, an offer outside 60 to 80%, a hook count changed, a
   creator source turned into AI VO, and any claim you could not verify;
 - anything skipped and why (dedup, no brief, not a knife winner).
 
@@ -497,3 +501,4 @@ like a clean one.
 | Date | Command | Result |
 |---|---|---|
 | 2026-12-02 | Play created (Mark: "I will give winning concept from knives product then you will use the same messaging and tailor it to the Rolling Knife Sharpener"; "for visual column you can pull clips from notion (Mark's Broll)") | Spec, gate and ledger. Gate tested on Andy's NK896 vs NK284 (fails as expected) and on a corrected copy (passes). No brief created yet: waiting for Mark's first winner |
+| 2026-12-02 | Mark's rulings on the defaults | Editor: always ask, no default. Persona: SARAH or DANA, mostly DANA. Andy's angle line ("fifteen degrees for Japanese knives, twenty for Western") is correct on the sharpener. Customers: 100,000. A winner already applied is skipped, with no override. Andy's rule stands: no clip or line names or shows one of our knives |

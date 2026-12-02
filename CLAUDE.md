@@ -90,9 +90,10 @@ say so explicitly rather than silently skipping delivery.
 A separate play takes one of **our own winning knife ads** and writes its
 **Rolling Knife Sharpener** version: the same messaging, with the product
 swapped. **It runs on demand, not as an automation.** Mark names the winner
-(`Sharpener NK284`, `Sharpener NK284, NK222`, `Sharpener NK284 Waheed`,
+(`Sharpener NK284 Waheed`, `Sharpener NK284, NK222`,
 `Sharpener NK222 Black Friday`) or pastes a script. The play never picks a
-winner; with no ID or script, ask.
+winner; with no ID or script, ask. **With no editor named, ask: there is no
+default editor.** A winner that already has a sharpener version is skipped.
 
 This is the explicit request that takes the sharpener out of the "3 focus
 products only" rule above, for this play only.
@@ -117,9 +118,10 @@ Things that are easy to get wrong:
 - **The sharpener line never names or shows our knives.** The demo is on a
   plain kitchen knife. There are no forging, steel, Viking or bottle-opener
   claims, and no grilling or BBQ.
-- **No "Japanese" and no 100,000 customers.** Use "15 or 20 degrees,
-  depending on the knife" and 147,000. Both are flagged for Mark.
-- **Persona:** SARAH for a gift-story winner, DANA for everything else.
+- **Andy's angle line is correct here:** "fifteen degrees for Japanese knives,
+  twenty for Western". The customer count is **100,000** on the sharpener.
+- **Persona:** mostly DANA; SARAH only for a winner that is a gift story start
+  to finish.
 - **Visual cells** are written as `Broll clip of <Proper Name>`, 1–2 per row,
   with no links and no repeats. The sharpener is on screen in each hook's first
   frame. Never use a clip that names one of our knives.

@@ -63,10 +63,11 @@ BANNED_COPY = [
      "knife offer (the sharpener offer is 40% off + 2 free discs)"),
     # Standing copy rules.
     (r"free returns?", "'Free returns' was cut from the proof stack (2026-11-09)"),
-    (r"\bjapan(ese)?\b",
-     "'Japanese'/'Japan': use the neutral angle line ('15 or 20 degrees') until Mark rules"),
-    (r"100,?000|hundred thousand",
-     "customer count: use 147,000 (settled 2026-11-09)"),
+    (r"\bjapan(ese)?\b(?!\s+(knives|knife|blades?))",
+     "WARN:'Japanese' outside Andy's angle line ('fifteen degrees for Japanese knives'); "
+     "never call the sharpener or anything of ours Japanese"),
+    (r"147,?000|hundred and forty[- ]seven thousand",
+     "customer count on the sharpener is 100,000 (Mark, 2026-12-02)"),
     (r"(five|5)[- ]star|\b\d[\d,]* reviews\b|star rating",
      "review count or star rating"),
     (r"[$£€]\s?\d|\b\d+(\.\d+)?\s?(dollars|bucks|quid|pounds|euros)\b",

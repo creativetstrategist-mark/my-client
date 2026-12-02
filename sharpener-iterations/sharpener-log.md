@@ -1,7 +1,8 @@
 # Sharpener iterations: the ledger
 
 One row per sharpener brief this play creates. Check it before writing (spec §3):
-a winner that already has a sharpener version is skipped unless Mark says `again`.
+a winner that already has a sharpener version is skipped (Mark, 2026-12-02:
+"Skip it once already applied").
 
 ## Made by this play
 
@@ -12,7 +13,7 @@ a winner that already has a sharpener version is skipped unless Mark says `again
 
 Rolling Knife Sharpener pages in Evergreen Video whose Concept Name carries a
 source ID, as of 2026-12-02. These winners already have a sharpener version, so
-they are skipped unless Mark says `again`. Notion is still checked every run,
+they are skipped. Notion is still checked every run,
 because new ones keep appearing.
 
 | Source ID | Sharpener ID | Concept Name | Strategist | Editor |
