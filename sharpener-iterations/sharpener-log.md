@@ -18,6 +18,7 @@ Winners Mark chose not to put on the sharpener. Skip them without asking again.
 | Date | Source ID | Source (product, persona) | Why |
 |---|---|---|---|
 | 2026-12-02 | NK168 | Return Box, LOKI Blackout, MIKE (Andy) | Mark: skip. NK168 is the parent of NK651, so its return story is already on the sharpener in [NK1096](https://app.notion.com/p/42a4ac627aac81b48560c99b190ed908) (made the same day) and in Andy's [NK264](https://app.notion.com/p/3b84ac627aac803cb0b8d330595ff78f) "Return his Rolling Sharpener", which has no source ID in its name |
+| 2026-12-02 | NK719 | We're Sorry 2.0, Feather, JOHN (Andy, Onyeka's cut) | Mark: skip, already used. NK719 is an iteration of NK300 "We're sorry - ASMR" (same story and whisper, tighter script), and NK300 is already on the sharpener as Andy's [NK690](https://app.notion.com/p/4034ac627aac81cdba6be2ea301c9d2f), whose H1 is NK719's H1 and H2. Only NK719's H3 to H5 were new. Tracker row set to Iterated, code NK690 |
 
 ## Made by hand before this play existed
 
