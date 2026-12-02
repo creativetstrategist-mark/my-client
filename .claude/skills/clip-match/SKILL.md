@@ -123,7 +123,8 @@ ads that show a knife cutting food. When the concept name contains "Applovin":
   - selfies
   - unboxing, box, gift, holding, turning or "catching the light" shots
   - knives planted in, or lying beside, food
-  - every montage line, `Hand forging clip` and the 12-tile collage
+  - every montage line, `Hand forging clip`, the 12-tile collage,
+    `Buy 2 get 2 clip` and `Four knives laid out clip`
   - cutting anything that isn't food (paper, bottles, cardboard, watch
     bands, foam, cord)
 - Prefer `Hands only` or `No person` cutting clips. A `Solo` or `Couple`
@@ -154,6 +155,17 @@ text exactly as shown, as a plain line (no link):
 | features the RAGNAR Butcher | `Montage clip ragnar butcher` |
 | features the RAGNAROK Rising Butcher | `Montage clip of ragnarok butcher` |
 | features the LOKI Viking (the original LOKI) | `Montage clip of Loki showing the blade, the handle, and the finger hole` |
+| features any other knife outside the four core libraries (ODIN, VALHALLA, Gunnar, Dragon, LOKI Reaper or Berserker, BJORN Utility…) | `Montage clip of <knife>`, e.g. `Montage clip of ODIN` |
+| names the Buy 2 Get 2 offer or spells it out ("Buy 2 Get 2 Free", "B2G2", "two in the cart, two more in the box") | `Buy 2 get 2 clip` |
+| needs the four knives laid out (the brief asks for it, or the line shows the four together) | `Four knives laid out clip` |
+
+- **The editor's call** (the user's note, 2 Dec 2026): the editors already
+  know which footage to use for other-knife montages, the four knives laid
+  out and Buy 2 Get 2 clips. Write the plain line from the table and move on:
+  no library pick, no gap note, no question to the user. Don't use library
+  clips whose name shows a B2G2 note or B2G2 box on any line either; B2G2
+  footage comes in only through `Buy 2 get 2 clip`. A line that only says
+  "the sale" or "the deal" doesn't fire it.
 
 - **"Features"** means the knife is the line's subject (named and described:
   "The RAGNAR Tiger Cleaver. Ten inches of tiger-striped blade…"). A passing
@@ -171,15 +183,10 @@ text exactly as shown, as a plain line (no link):
   NK1019).
 - **The brief's own product** never gets a montage. Its lines use library
   shots, plus `Hand forging clip` and the collage where the rules above fire.
-- **Featured knife not in the table** (ODIN, VALHALLA, Gunnar, Dragon, LOKI
-  Reaper or Berserker, BJORN Utility…): write a gap note and ask the user for
-  the montage line,
-  `⚠️ No fixed visual: <knife> montage`.
 - **`Product` = Multi** (confirmed by the user on NK1004/NK996/NK947): each
   knife's own line gets 1–2 clips from **that knife's library** plus its
   montage line, with the fixed visuals on top (forging, collage, cutting).
-  A knife with no library (ODIN, LOKI Viking…) gets its montage or the
-  `⚠️ No fixed visual` note. Beats that aren't about one knife (the story,
+  A knife with no library (ODIN, LOKI Viking…) gets its montage line. Beats that aren't about one knife (the story,
   the offer, the close) mix clips from the libraries of the knives the brief
   names.
 - **PSH-only briefs** (the brief says to use ONLY Mauro's Nov 2026 product
@@ -238,8 +245,9 @@ everything in the order it plays.
    brief's own knife from the library (`Broll clip of Feather chopping…`) or a
    montage line instead. Gap notes (`⚠️ No library clip: <the shot needed>`)
    are only for a specific shot the brief itself demands that the library
-   can't supply, like "four knives laid out" or "a fast lineup of the
-   collection".
+   can't supply, like "a fast lineup of the collection". (The four knives
+   laid out, other-knife montages and B2G2 shots are fixed visuals, never
+   gap notes.)
 
 ### 6. Write the cells
 

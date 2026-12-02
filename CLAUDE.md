@@ -93,11 +93,12 @@ Video Brief Database, fill only its **empty** HOOK/BODY Visual cells with
 clips from the Notion "Mark Broll Selection" libraries (Feather, LOKI Blackout,
 Bjorn Santoku, Tiger Cleaver, Knife Sharpener), written as "Broll clip of <scene name>"
 (no links), plus the house fixed visuals (hand forging clip, social-proof collage,
-other-knife montages), and leave
+other-knife montages, "Buy 2 get 2 clip", "Four knives laid out clip"; the
+editors pick the footage for the last three), and leave
 every filled cell, property and Status untouched. Don't run it on a brief the
 user hasn't named.
 
 **AppLovin hard rule:** if the concept name contains "Applovin", every clip
 must be b-roll of a knife cutting food (meat or veggies): no talking heads,
-no montages, no forging clip, no collage, no unboxing or holding shots, no
-paper or bottle cuts. See the skill's step 5.
+no montages, no forging clip, no collage, no Buy 2 get 2 clip, no unboxing or
+holding shots, no paper or bottle cuts. See the skill's step 5.
