@@ -1426,6 +1426,13 @@ approved-copy). It lifts the ban for **this one name, used as the sale's name**,
 and nothing else: still no "best deal ever", no "lowest price of the year", no
 "discount", no percentage, no invented deadline, and no delivery promise.
 
+**First cuts: NK1083-1085**, *Worth it Biggest Sale of the Year (NKEOFY005)* on the
+Feather, Santoku and Blackout (SARAH, all three cut by Hammad from his NK862
+project). They follow NK862-864's reskin pattern: the winning script word for
+word except the marked lines. On the Santoku and Blackout the parent's *"thanks
+to a full tang construction"* was dropped, which NK863-864 had kept: **Full-Tang
+stays a Feather-only claim even inside a reskin of our own winner.**
+
 **Briefs already written stay as they are.** NK963-1082 keep "Holiday Sale";
 NK907-916 keep "Black Friday". The 🎄 CHRISTMAS SUBTITLES callout rule is
 unchanged (optional, at most one brief per batch). It lasts until the
