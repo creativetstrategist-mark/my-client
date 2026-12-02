@@ -5881,6 +5881,123 @@ the general one; a season, a campaign, a sale, a theme — none of them go in th
    and a filter keyed on the correct spelling misses them. Raised once, unanswered,
    **left alone**. It belongs to the archive pass above, not to this rule.
 
+## 🎯 2026-12-02 (third run): one error in three words, and the fix list's limit
+
+Four of Mark's, all gate-clean (`Mark\_Hammad` in the Batch name and all three File
+naming rows on each), all to Hammad. **All four already carried `Specialty` =
+`Generalist`**, so the new step had nothing to correct on its first run.
+
+| Brief | Source | Axis |
+|---|---|---|
+| NK1092 What If Iteration 1 — Feather | NK146 (no Winner tag) | `Ite-Script` |
+| NK1093 What If Iteration 2 — Feather | NK146 | `Ite-Reskin` |
+| NK1094 Green Screen Iteration 2 — Blackout | NK272 (**AU Winner**, 3B) | `Ite-Reskin` |
+| NK1095 I Hate This Thing Iteration 2 — Sharpener | NK532, Dustin's UGC | `Ite-Reskin` |
+
+All four are Biggest Sale of the Year versions. No due day named, nothing threaded.
+
+**NK1095 is the Rolling Knife Sharpener**, which `CLAUDE.md` places outside the three
+focus products. That scope governs the **daily rewriting routine** — which products get
+written — not this play, which assigns whatever is in `Ready to edit`. Assigned normally;
+recorded so a later reader does not "fix" it.
+
+### 🎯 The Feather's pattern-origin error appears in three different words in one batch, and one was caught
+
+`CLAUDE.md`: the feather pattern is **laser-applied** — never hand-etched, hand-finished
+or engraved. Across three briefs going to one editor on one day:
+
+| Brief | What it says | Caught? |
+|---|---|---|
+| NK1092 | Bans *"etched", "engraved", "hand-finished"*, and strips *"etched"* from the inherited captions | ✅ rule + caption strip |
+| NK1093 | *"a full feather **etched** from tip to handle"* → *"a full feather from tip to handle"*, **re-record this line only** | ✅ fixed by name |
+| NK1093 | *"A finish so distinctive that no two are ever exactly the same — because **no two hands hammer the same way**"* | ❌ left in the locked script, on the page that bans *"hand-finished"* |
+| NK1094 | *"the Feather Knife, our **sculpted**, hand-forged blade that went viral this year"* | ❌ left, and this brief carries no pattern-origin ban at all |
+
+**Reported as a distribution, not as an origin**, per the standing rule about my own
+reporting: one word is banned by rule and fixed by name, two synonyms for the same claim
+ride through in locked scripts, and the ban is on two of the three briefs rather than all
+three. The fix list catches the word it names and nothing adjacent to it.
+
+### ⚠️ *"No shot list: the Visual column is left open on purpose"* — over three populated columns
+
+All three Iteration-2 briefs carry that sentence. **On all three, every Visual cell is
+filled** with a specific shot (*"Broll clip of hand rotates Feather from face-on to
+edge-on"*, *"Broll clip of hands hone a Valhalla chef knife, spare discs"*, and so on).
+
+This is the **inverse of the NK1058 flag closed this morning**. There, the sentence
+matched a genuinely empty column and the lesson recorded was that an open column is a
+defect only when the brief does not say it is deliberate. Here the brief says it is
+deliberate and the column is not open. **Hammad cannot tell whether those cells are
+requirements or suggestions**, and the two readings produce different cuts. One word from
+Mark settles all three.
+
+### ⚠️ *"The most viral knife of 2026"*: banned on one brief, re-shipped on its sibling
+
+NK1092: *"No NK146 caption left on screen: no 'etched', no '**most viral knife of
+2026**', no 'What if'."*
+NK1093, same source, same editor, same day, B7 of its locked script: *"**The most viral
+knife of 2026.** Not because of a marketing campaign. Because people saw it and couldn't
+look away."* — reused VO, not flagged, not re-recorded.
+
+So the claim is stripped from the screen on one cut and carried in the audio on the
+other. It is **not** in the closed accepted set.
+
+### ✅ NK1094 closes the *"biggest deal ever"* flag by name
+
+> B2: *"Changed: '**we launched our biggest deal ever**' → 'we launched our **Biggest Sale
+> of the Year**'" (Biggest Sale of the Year). **Re-record this line only, same voice.**"*
+
+**That is the flag I raised five times, fixed at source in a re-record note** — the same
+method as this morning's endorsement fix. B9 does the customer count and *"Free returns"*
+the same way. The method and the naming rule now visibly travel together.
+
+### ✅ NK1095 is the limit case of the fix-list method, and worth knowing as a class
+
+> *"Audio is NK532's: reuse **Dustin's voice track as the VO, untouched**, and the music.
+> **Nothing is re-recorded.**"* — and *"the offer… **lives in the Supers only**; Dustin's
+> audio stays exactly as delivered."*
+
+Plus *"**No Dustin on screen**: no talking head, no split screen, no green screen. His
+voice carries it over the new footage"* — a reskin that removes a creator's face and keeps
+his voice.
+
+📌 **The consequence is the finding: this is the one brief class the fix list cannot
+reach.** Where the VO is a real creator's recorded voice, no line can be named and
+re-recorded, so every claim in that audio ships again as delivered and the event can only
+be added in supers. **The structure is inherited too**: the offer sits at about 92% with
+one beat after it, and nothing can move it. Mark's method needs an AI VO to work; on
+creator audio the only lever is the supers.
+
+### ⚠️ Smaller, in order of how much they matter
+
+1. **NK1094 B9 keeps *"30-day money-back trial"* in the same line that cuts *"Free
+   returns"***: *"Lifetime warranty on every knife. **30-day money-back trial.** Free
+   shipping."* If *"Free returns"* came off the fix list as inaccurate, the sentence next
+   to it asserting a 30-day money-back trial wants the same check.
+2. **Offer placement is inherited on reskins and cannot be corrected.** NK1094 is
+   `Off-First` with the offer in block 2 of 9 (~22%) on a locked AU Winner; NK1095 lands
+   at ~92% with one beat after. `CLAUDE.md` asks for ~60–80% with 2–4 beats after.
+   **NK1092 is the compliant one** — ~76%, two beats after, and the brief states the
+   figure itself. Worth recording that `Ite-Reskin` on a locked script inherits its offer
+   position by definition, so the rule can only be met by the briefs that rewrite.
+3. **The stale persona mega-paste, again, and now varying between briefs.** Six personas
+   on single-avatar briefs; NK1094 drops JOHN, NK1095 appends DANA. **The duplicate `DON`
+   is still unresolved** (*"DON - OPPORTUNIST"* and *"DON | The Hunter"* are different
+   people, and the schema's avatars are `VANCE- The Opportunist` and `DON -
+   THE HUNTER/BUSHCRAFT`), and the paste still carries *"Ïf you're wife didn't get you
+   this gift, you need a new wife"* — insult guidance, typo included, on a JOHN brief
+   whose own line says *"never salesy"*.
+4. ✅ **NK1094 writes the never-guess rule into the brief**: *"If no new presenter clip
+   comes with this brief, **ask Mark for one before you cut**."* A named escalation
+   instead of a guess, which is exactly what the gate wants editors to do.
+5. ✅ **The collision guards keep widening.** NK1093 names **fifteen** creative IDs whose
+   footage is off-limits (NK184, NK326, NK404, NK405, NK411, NK431, NK432, NK654, NK782,
+   NK808, NK809, NK847, NK848, NK860, NK861); NK1094 names NK168, NK299, NK313, NK810 and
+   **NK1079 and NK1080, assigned by this play yesterday**. The guard is live and tracks
+   this play's own output.
+6. 🆕 **`Cre-Other` is a new creator token** (NK1094), for a real presenter who is not
+   a named creator. Earlier briefs used `Cre-None`.
+
 ## Run history
 
 ¹ Out-of-scope rows are **not counted here**, per the hard rule — the column
@@ -5947,3 +6064,4 @@ a malformed row). See *What "never touch" covers*.
 | 2026-12-02 | **3** | — | — | 0 | **Run on *"assign task"*, with *"specialty must be Generalist"*** sent mid-run. Three of Mark's, gate-clean, queue empty: NK1083 (Feather), NK1084 (SANTOKU), NK1085 (LOKI Blackout) → **Hammad**, the NKEOFY005 *"Worth it ?"* winner re-cut across the three focus products. No due day named, nothing threaded. 🆕 **A property correction, a first for this play**: all three arrived with a new `Specialty` of *"Biggest Sale of the Year"* and Mark had it set to **`Generalist`** — so **the sale name belongs in the copy and callouts (where it is already a super on every hook and the offer line), not in `Specialty`**, which reads `Generalist` unless he says otherwise. Until now properties were read only to gate; a property fix on his instruction is now part of the sweep, done **before** the post. ⚠️ **For his call: `Specialty` is a `text` property, not a `select`** — no option list, so nothing constrains spelling or merges duplicates, and the field already held **`Genralist`** (misspelled, the six briefs of 11-09). He spelled it `Generalist`, which is what was written, so **both spellings now exist** and a filter keyed on one misses the other; historical rows were left alone, not being what he asked for. ✅ **Two of my open flags closed at source, dated 2026-12-02 in the briefs themselves.** The **endorsement flag (NK1062)**: *"**No endorsements:** never 'pro chefs', 'pitmasters' or 'the pros'"*, with the repair recorded — *"Body 4: 'pro chefs and pitmasters' is now '147,000 customers'… **Same rhythm, our own proof**"*, which is the pattern to expect for claim fixes. And the **sale-superlative flag**, closed by naming: *"**'Biggest Sale of the Year' is the sale's name**… No other superlative about the sale ('best deal ever'), and never 'discount'"* — I raised *"biggest deal we've ever run"* five times; it is now a proper noun with the rest banned, the same shape as the 11-23 Holiday Sale ruling. ✅ **The 12-01 ruling passed its first live test**: all three say *"is 5 times sharper than average knives"* and **it was not flagged**; Mark is standardising its form (*"with '5' as a figure"*), confirming deliberate house copy. 🎯 **I was wrong about `bottle opener tip`.** NK1085: *"**The opener is at the tip of the handle, the butt end.** Never the blade or the spine"*, and its VO says *"built into the tip of the handle"* — so that is **Mark's own correct phrasing**, the error class was only ever *the blade* (*"notched right into the blade"*), and the ~43 Visual cells are house shorthand, not a blade claim. **That is why the NK1032 edit was rejected.** The five already changed (NK1082, NK1021, NK1017, NK1023, NK1025) read *"at the end of the handle"* — correct but not his wording, left as they are. **The replacement stays stopped and the string is not flagged again.** 📌 **New rule about my own reporting, the second of this kind in three days: before mass-editing a string across the archive, find that same string in a brief Mark wrote this week** — if he writes it himself it is shorthand, not a defect. ✅ Smaller, all good: **Full-Tang guarded per knife with two different repairs** (NK1084 swaps the clause for *"made from high-carbon steel"*, NK1085 drops it), the **offer paragraph deliberately varies across the three** (*"The wording differs slightly from the other 2 cuts"*) — the CLAUDE.md rule NK800/802/804/805 broke, now met on purpose — and **NK1084's bolster is brass** with no wood species, so nothing to add to the 12-01 distribution. |
 | 2026-12-02 | **3** | — | — | 0 | **Second run of the day, on *"assign task"*.** Three of Andy's, gate-clean, queue empty: NK1086 (Feather), NK1087 (Multi), NK1088 (Feather) → **Hammad**, the NK300 *"We're sorry — ASMR"* winner (US, UK, AU **and** CA) rebuilt three ways. No due day named, nothing threaded. 🚨 **Headline, and it needs Mark's call: NK1088's spine is the exact phrase he banned this morning.** H3 *"Some of you missed **the best deal we've ever run** by a couple of days"* and B4 *"we said this is the best deal we have ever run, **and we won't run a better one**. True"*, against his 2026-12-02 rule *"No other superlative about the sale (**'best deal ever'**)"*. **Not a word swap** — the apology's premise is that the deal was the best ever and people missed it by days, so the fix is structural: cheap now, a re-record of H3 and B4 once Hammad has cut it. **Posted and flipped per the NK1073 precedent** (the gate covers the wrong person, the wrong name on files, and a brief that cannot be cut — **not copy**; a copy fix reaches the editor after Mark rules), nothing threaded. 📌 **First same-day rule collision in this log, and the general lesson: new rules land in the brief that introduces them, so work already in flight does not inherit them** — Mark set this one on his morning cuts, Andy's went in after and he could not have seen it. This play is where such collisions surface. ⚠️ **NK1086 breaks the other half of the same rule** — *"they grabbed theirs at that **discount**"*, one word — **and contradicts its own offer**: it apologises because buyers *"stocked up, two, three, four Feathers in a single order"* and says *"**We should have capped it at one Feather per order**"*, then makes its remedy *"add the Feather to our Buy 2 Get 2 Free deal"*, which needs two in the cart. Andy fixed the **visual** side (*"never show four Feathers in one box"*), so only the copy is left. ⚠️ **Batch-level: the `Block` column is empty on every row of all three briefs while all three instruct by block number** (*"blocks 1 to 5"*, *"On block 5 the best sellers"*, *"**Block 5 is the one that matters**"*, *"The ad ends on block 5"*) — and each has **six** body rows, so "block 5" and the last row cannot both be the CTA; on NK1088 *"Block 5"* plainly describes the **sixth**. Filling in that column fixes all three at once. ⚠️ **NK1087: four hook rows against *"Ship all three hooks, H1 to H3"*** and three File naming rows (rows 3 and 4 are near-duplicates, so it reads as a leftover alternate — resolvable, hence flagged not held); and **"apologies" as the verb, twice** (*"to publicly **apologies** for our mistake"*), in the VO script, so it ships as a caption typo if captions come from the script. ⚠️ **NK1087 asserts company finances**: *"Last year we **put the whole company on the line**"*, *"**Took out loans**"*, *"**thousands of you** landed on a sold-out page"*, plus *"the sale is running **even harder than last year**"* — new, and a different class from copy superlatives. The NK300 superlatives it also carries (*"the sharpest knife you've ever held"*, *"the best gift a man can get"*) get **one line, not four**, per the 12-01 lesson; they are not in the closed accepted set. ✅ **The best statement of a winner's mechanic in the corpus**, NK1088's callout: *"the hook says sorry, then we say true things one after the other… **The mess-up only comes AFTER that, then the offer. Never open on the mess-up**"*, plus *"nothing is their fault"* — CLAUDE.md's *"the offer resolves the subject"* rule written as structure by the person explaining why their own ad won. Copy it into future iteration briefs. ✅ **Andy's four-knife accuracy block carries the corrected Blackout phrasing unprompted** (*"opener at the end of the handle, never the blade"*), with the Feather, Tiger Cleaver and LOKI guards beside it, *"never 'in time for Christmas'"* and *"The Feather ships separately"*. 🆕 **`Ite-Body` is a sixth iteration axis** — hook and mechanic locked, body new; all three keep NK300's hook word for word as H1. Joins `Ite-Script`, `Ite-Reskin`, `Ite-Product`, `Ite-Voice`, `Ite-Length`. Also new: `Content` reads **`AI VO ASMR`**, not `AI VO`. ⚠️ **One question for Mark: does `Generalist` mean always?** NK1087 carries `Specialty` = **`Christmas`** (NK1086/NK1088 are `Generalist`), mirroring Andy's own `Mkt-US_Christmas` token, so it reads deliberate. **Not changed** — this morning's instruction came on briefs carrying a sale *name*, and the rule recorded was that the **sale name** belongs in the copy; a season Andy's naming already tracks is not that. |
 | 2026-12-02 | — | — | — | — | **Not a run — a standing ruling.** Mark, on the question put to him in the entry above: **"Generalist always"**. ✅ **`Specialty` is `Generalist` on every brief this play touches**, unconditionally — not "instead of a sale name", which was the narrow rule recorded this morning from an instruction that arrived on three briefs carrying one. A season, a campaign, a sale, a theme: none of them go in that field. **NK1087 corrected from `Christmas` to `Generalist`** after it had been posted and flipped, which is harmless because `Specialty` is not something the editor acts on and both the post and the status were already right. 🆕 **The sweep gains a step**: gate the editor tokens, then **set `Specialty` to `Generalist` if it is anything else**, then post, then flip. It **does not hold a brief** — a wrong `Specialty` is corrected and the brief goes out in the same sweep; only the editor gate stops a post. 📌 **Worth noting that asking was right and is now done**: Andy's `Christmas` mirrored his own `Mkt-US_Christmas` token, so it did not obviously fall under the narrow reading, and one line settled the general case instead of guessing it. ⚠️ **Two things deliberately not assumed**: **the archive was not normalised** (this governs what the play touches from here; rewriting hundreds of historical rows was not asked for — exactly the mistake the bottle-opener sweep made, now a rule in this file), and **the `Genralist` misspelling stays open** (the field is `text`, not `select`, so the six briefs of 11-09 keep the typo and a filter on the correct spelling misses them). Both belong to a separate archive pass if Mark wants one. |
+| 2026-12-02 | **4** | — | — | 0 | **Third run of the day, on *"assign task"*.** Four of Mark's, gate-clean, queue empty: NK1092/NK1093 (What If, NK146 — Feather), NK1094 (Green Screen, NK272 **AU Winner** — Blackout), NK1095 (I Hate This Thing, NK532 Dustin UGC — Rolling Sharpener) → **Hammad**, all Biggest Sale of the Year versions. **All four already carried `Specialty` = `Generalist`**, so the new step had nothing to correct on its first run. No due day named, nothing threaded. **NK1095 is the Rolling Sharpener**, outside `CLAUDE.md`'s three focus products — that scope governs the rewriting routine, not this play, so it was assigned normally; recorded so nobody "fixes" it later. 🎯 **Headline: the Feather's pattern-origin error appears in three different words in one batch and one was caught.** The pattern is **laser-applied**; NK1092 bans *"etched/engraved/hand-finished"* and strips *"etched"* from inherited captions ✅, NK1093 fixes *"a full feather **etched** from tip to handle"* by name with *"re-record this line only"* ✅ — but NK1093's locked script still says *"no two are ever exactly the same — because **no two hands hammer the same way**"* ❌ on the very page that bans *"hand-finished"*, and NK1094's says *"our **sculpted**, hand-forged blade"* ❌ with no pattern-origin ban on that brief at all. **Reported as a distribution, not an origin**, per the standing rule: the fix list catches the word it names and nothing adjacent. ⚠️ ***"No shot list: the Visual column is left open on purpose"* appears on all three Iteration-2 briefs — over fully populated Visual columns.** This is the **inverse of the NK1058 flag closed this morning**, where the sentence matched a genuinely empty column; Hammad cannot tell whether those cells are requirements or suggestions, and the two readings produce different cuts. One word from Mark settles all three. ⚠️ ***"The most viral knife of 2026"* is banned on one brief and re-shipped on its sibling**: NK1092 *"No NK146 caption left on screen: no 'most viral knife of 2026'"*, while NK1093's reused VO says it in B7, unflagged. Same source, same editor, same day; not in the closed accepted set. ✅ **NK1094 closes the *"biggest deal ever"* flag by name** — *"Changed: 'we launched our **biggest deal ever**' → 'we launched our **Biggest Sale of the Year**'… Re-record this line only, same voice"*, the flag I raised five times, fixed at source by the same method as this morning's endorsement fix; B9 does the customer count and *"Free returns"* the same way, so the method and the naming rule now travel together. ✅ 📌 **NK1095 is the limit case of that method, and a class worth knowing**: *"reuse **Dustin's voice track as the VO, untouched**… **Nothing is re-recorded**"*, with the offer *"**in the Supers only**"* and *"**No Dustin on screen**"* — so **this is the one brief class the fix list cannot reach**. Real creator audio means no line can be named and re-recorded, every claim in it ships again as delivered, and **the structure is inherited too** (the offer sits at ~92% with one beat after and cannot be moved). Mark's method needs an AI VO; on creator audio the only lever is the supers. ⚠️ Smaller: **NK1094 B9 keeps *"30-day money-back trial"* in the same line that cuts *"Free returns"*** — if one came off the fix list as inaccurate the other wants the same check; **offer placement is inherited on reskins and cannot be corrected** (NK1094 is `Off-First`, offer in block 2 of 9 on a locked AU Winner; NK1095 at ~92%), while **NK1092 is the compliant one** at ~76% with two beats after and the figure stated in the brief — so the offer rule can only be met by briefs that rewrite; and **the stale persona mega-paste is back and now varies between briefs** (six personas on single-avatar briefs, NK1094 drops JOHN, NK1095 appends DANA, **the duplicate `DON` is still unresolved**, and it still carries *"Ïf you're wife didn't get you this gift, you need a new wife"* on a JOHN brief whose own line says *"never salesy"*). ✅ **NK1094 writes the never-guess rule into the brief**: *"If no new presenter clip comes with this brief, **ask Mark for one before you cut**."* ✅ **The collision guards keep widening**: NK1093 names **fifteen** off-limits creative IDs, and NK1094 names **NK1079 and NK1080, assigned by this play yesterday** — the guard now tracks this play's own output. 🆕 **`Cre-Other` is a new creator token** (NK1094), for a real presenter who is not a named creator. |
