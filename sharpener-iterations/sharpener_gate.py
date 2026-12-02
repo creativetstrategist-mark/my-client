@@ -8,7 +8,7 @@ RUN.json holds one brief (or a list of briefs) in this shape:
 
     {
       "source_id": "NK284",
-      "event": null,                       # or "Black Friday", "Holiday Sale", ...
+      "event": null,                       # always null: Evergreen only (Mark, 2026-12-02)
       "source": {
         "hooks": ["<hook copy>", ...],
         "body":  ["<body copy>", ...]
@@ -78,9 +78,17 @@ BANNED_COPY = [
      "personalisation (none on NorthernKnife)"),
 ]
 
-EVENT_WORDS = (r"black friday|cyber monday|christmas|holiday sale|biggest sale"
+# Every sharpener brief is Evergreen (Mark, 2026-12-02: "No more black friday
+# so we'll focus on evergreen ad"). Event wording is always an error.
+EVENT_WORDS = (r"black friday|cyber monday|\bbfcm\b|christmas|holiday sale|biggest sale"
                r"|end of (the )?financial year|\beofy\b|father'?s day|mother'?s day"
                r"|boxing day|new year sale")
+
+# An evergreen offer has no end date. A deadline is a warning to look at:
+# keep it only if the winner's line is not a date, and never invent one.
+DEADLINE_WORDS = (r"ends (tonight|today|tomorrow|sunday|monday|this week(end)?|soon|at midnight)"
+                  r"|today only|this weekend only|last chance|final hours?|countdown"
+                  r"|before (it|the sale|the deal) ends|while the sale lasts")
 
 # Clip names that must never land in a Visual cell of a sharpener brief.
 BANNED_CLIP_NAMES = [
@@ -136,7 +144,9 @@ def ngrams(seq, n):
 def check(brief):
     errors, warns, info = [], [], []
     sid = brief.get("source_id", "?")
-    event = brief.get("event")
+    if brief.get("event"):
+        errors.append("\"event\": %r - event versions are retired; every sharpener "
+                      "brief is Evergreen (Mark, 2026-12-02)" % brief.get("event"))
     src = brief.get("source", {})
     sh = brief.get("sharpener", {})
     hooks = sh.get("hooks", [])
@@ -156,12 +166,14 @@ def check(brief):
                     warns.append("%s: \"%s\" - %s" % (label, m.group(0), reason[5:]))
                 else:
                     errors.append("%s: \"%s\" - %s" % (label, m.group(0), reason))
-        if not event:
-            m = re.search(EVENT_WORDS, text, re.I)
-            if m:
-                errors.append("%s: \"%s\" - event wording in an Evergreen brief "
-                              "(name the event in the command to make an event version)"
-                              % (label, m.group(0)))
+        m = re.search(EVENT_WORDS, text, re.I)
+        if m:
+            errors.append("%s: \"%s\" - event wording; every sharpener brief is "
+                          "Evergreen (Mark, 2026-12-02)" % (label, m.group(0)))
+        m = re.search(DEADLINE_WORDS, text, re.I)
+        if m:
+            warns.append("%s: \"%s\" - a deadline; the evergreen offer has no end "
+                         "date. Never invent one" % (label, m.group(0)))
 
     # 2. Hooks: as many as the source, never fewer than 3, sharpener on screen.
     n_src_hooks = len(src.get("hooks", []))

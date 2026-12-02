@@ -90,8 +90,7 @@ say so explicitly rather than silently skipping delivery.
 A separate play takes one of **our own winning knife ads** and writes its
 **Rolling Knife Sharpener** version: the same messaging, with the product
 swapped. **It runs on demand, not as an automation.** Mark names the winner
-(`Sharpener NK284 Waheed`, `Sharpener NK284, NK222`,
-`Sharpener NK222 Black Friday`) or pastes a script. The play never picks a
+(`Sharpener NK284 Waheed`, `Sharpener NK284, NK222`) or pastes a script. The play never picks a
 winner; with no ID or script, ask. **With no editor named, ask: there is no
 default editor.** A winner that already has a sharpener version is skipped.
 
@@ -113,8 +112,12 @@ Things that are easy to get wrong:
 - **Keep the winner's words where they are still true;** change only what the
   product forces. The hooks keep their mechanic and usually their words, with
   the product swapped.
-- **Sharpener facts come only from spec §4.2.** The offer is 40% off plus the
-  ceramic and jade polishing discs free. It is never B2G2.
+- **Sharpener facts come only from spec §4.2.** The main offer, on every
+  brief, is 40% off + 2 discs free (the ceramic and jade polishing discs). It
+  is never B2G2, and nothing else is offered.
+- **Evergreen only** (Mark, 2026-12-02: no more Black Friday). No event
+  versions, no event words, no deadlines. A winner that won as an event ad
+  becomes an evergreen brief; if a command names an event, ask.
 - **The sharpener line never names or shows our knives.** The demo is on a
   plain kitchen knife. There are no forging, steel, Viking or bottle-opener
   claims, and no grilling or BBQ.

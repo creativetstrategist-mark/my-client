@@ -25,6 +25,8 @@ where the two differ.
 | **Out** | **One** brief per winner, in Evergreen Video, for the Rolling Knife Sharpener |
 | **Stays the winner's** | The messaging: the angle, the hook mechanics, the beats and their order, the story, the register and the voice treatment, and where the offer lands |
 | **Changes** | Every product fact (now true of the sharpener), the offer (the sharpener's own), the persona (§4.4), every visual (sharpener library clips) |
+| **Offer** | **40% off + 2 polishing discs free** (the #6000 ceramic and #10000 jade), the main offer on every brief (Mark, 2026-12-02). Nothing else is offered |
+| **Season** | **Evergreen, always.** No event versions: no Black Friday, Christmas or any other sale event (Mark, 2026-12-02: "No more black friday so we'll focus on evergreen ad") |
 | **Words** | Keep the winner's own words wherever they are still true of the sharpener. Change only what the product forces |
 | **Visual column** | Filled, row by row, from **Knife Sharpener B-roll** in Mark Broll Selection (§5) |
 | **Status** | `Ready for visuals`. Mark or Andy moves it on; this play never messages an editor |
@@ -43,7 +45,6 @@ a second product.
 | `Sharpener NK284` | One sharpener brief from NK284 |
 | `Sharpener NK284, NK222` | One per ID |
 | `Sharpener NK284 Waheed` | Same, with that editor. An editor name after an ID applies to that ID. **Every brief needs an editor from Mark** (§7.1) |
-| `Sharpener NK284 Black Friday` | An event version (§4.6) |
 | `Sharpener NK284 H3` | Treat hook 3 as the winning hook: it becomes H1 and gets the strongest opening clip |
 | A pasted script + "make a sharpener version" | Use the pasted script as the source (§2.3) |
 
@@ -51,6 +52,10 @@ a second product.
 - **No editor named → ask Mark before writing anything to Notion** (Mark,
   2026-12-02: "Always ask"). Ask once per run, covering every ID that lacks
   one. Never default to anyone.
+- **Evergreen only.** A command that names an event (`Black Friday`,
+  `Christmas`…) contradicts the standing ruling: ask Mark before writing. There
+  are no event versions. A winner that won as an event ad is still a valid
+  source: it becomes an evergreen brief (§4.6).
 - **Any knife product is a valid source**, any persona, any strategist's page.
   A sharpener winner (NK532, NK531…) is not: that is an ordinary iteration, so
   point Mark to the winner-iterations play.
@@ -171,7 +176,7 @@ From the product page, Andy's live sharpener briefs and the creator programme
 | Time | About a minute for a touch-up, a few minutes for a full session |
 | The method | Roll one side, flip the knife, roll the other; move through the discs; wipe the blade between discs |
 | Proof | Lifetime warranty · 30-day money back ("thirty days to try it risk free") · **over 100,000 customers** |
-| Offer | **40% off + the ceramic and jade polishing discs free.** Notion `40% + Free Gifts` |
+| Offer | **40% off + 2 discs free**: the #6000 ceramic and #10000 jade polishing discs, free in the box. The main offer on every brief (Mark, 2026-12-02: "40% discount + 2 disc free as main offer"). No other offer, no extra % for an occasion, no end date. Notion `40% + Free Gifts` |
 
 Grit numbers and the 15 and 20 degree angles are the **only** numbers the
 sharpener copy may use: Andy's live briefs use them throughout, and they are how
@@ -188,7 +193,8 @@ millimetres, no microns, no "edge retention", no "blade geometry".
 | Steel, handle wood, bolster, design | Sapele roller, lab-grown diamond on both sides |
 | The signature feature (bottle opener, feather pattern, dragon bolster) | The two free polishing discs, 6000 ceramic and 10000 jade: the mirror edge other sharpeners never reach |
 | A lineup of four knives | The four discs, one beat each: 400 restores, 1000 sharpens, 6000 refines, 10000 polishes |
-| Buy 2 Get 2 Free, four for the price of two | 40% off, the ceramic and jade discs free in the box |
+| Buy 2 Get 2 Free, four for the price of two | 40% off, and the 2 polishing discs (ceramic and jade) free in the box |
+| Event framing (Black Friday, Christmas, "biggest sale", a sale deadline) | Dropped (§4.6). The same beat carries the evergreen offer: 40% off, 2 discs free. No date, no countdown, no "this weekend" |
 | Gift for him (SARAH) | The one gift he actually uses: every knife in the house sharp (NK1057) |
 | Grilling, BBQ, steak by the fire (MIKE) | The kitchen: tomatoes, onions, the paper test. Never grilling or BBQ |
 | Collector, heirloom, display (JOHN) | Looking after the knives you already love: they stay sharp for good |
@@ -219,7 +225,7 @@ hype. A deal-led VANCE winner keeps its deal-first register for DANA.
   bottle opener.
 - **Never grilling or BBQ.**
 - **Never a knife offer:** no B2G2, no "four knives", no "price of two".
-  Only the sharpener's 40% + free discs. Never invent another offer.
+  Only the main offer: 40% off + 2 discs free. Never invent another offer.
 - **No price figure, no promo code, no review count or star rating**, in copy
   or on screen. No "Free returns" (cut from the proof stack, 2026-11-09).
 - **"Japanese" only in Andy's angle line.** "Fifteen degrees for Japanese
@@ -230,16 +236,27 @@ hype. A deal-led VANCE winner keeps its deal-first register for DANA.
   as on Andy's NK1057 and the creator programme. A source line with 147,000
   says 100,000 on the sharpener.
 - **Never personalise** (no engraved names or initials).
-- **No event words** (Black Friday, Christmas, Holiday Sale…) unless Mark named
-  the event (§4.6). NK896 carries "Black Friday" in an Evergreen brief.
+- **No event words, ever** (Black Friday, Cyber Monday, Christmas, Holiday Sale,
+  "biggest sale of the year"…), and no deadline or countdown: every brief is
+  Evergreen (Mark, 2026-12-02). NK896 carries "Black Friday" three times; this
+  play would not.
 
-### 4.6 Event versions
+### 4.6 Evergreen only: an event winner becomes evergreen
 
-`Sharpener NK222 Black Friday`: the hooks, the deal line and the close carry the
-event, and the offer Super reads `BLACK FRIDAY · 40% OFF · CERAMIC + JADE DISCS
-FREE`. Vocabulary values follow winner-iterations §8.3 (Holiday Sale →
-`Christmas`; Biggest Sale of the Year → `Evergreen` with the Super). No end dates,
-no countdowns, no extra % off.
+There are no event versions (Mark, 2026-12-02: "No more black friday so we'll
+focus on evergreen ad"). A knife winner that won as a Black Friday or holiday ad
+is still a valid source. Keep its angle, hook mechanics and beats; take the
+event out:
+
+- **An event hook** keeps its mechanic and lands on the evergreen offer instead.
+  A deal-announcement hook announces 40% off and the 2 free discs; a "you missed
+  it" hook is about the deal, not the date.
+- **An event-only line** (the sale is ending, "this weekend", "biggest sale of
+  the year") is cut, or becomes the offer beat with no date. Never replace it
+  with an invented deadline, countdown or scarcity.
+- **The offer Super** is the evergreen one: `40% OFF · CERAMIC + JADE DISCS FREE`.
+- **Vocabulary** `event` = `Evergreen`; no `Christmas` clips.
+- **Report** every line the event forced to change, old → new.
 
 ### 4.7 Creator talking-head winners
 
@@ -299,8 +316,8 @@ cells on someone else's brief. These pages are new, so every cell is ours.
 - **None of the knife-line fixed visuals** (forging clip, montages, the 12-tile
   collage of men holding our knives, `Buy 2 get 2 clip`, four knives laid out).
   If one of them would fire, the copy is wrong: fix the copy.
-- **Season:** an Evergreen brief never uses `Christmas` clips. An event version
-  may, for lifestyle and gift beats.
+- **Season:** Evergreen, always: never a `Christmas` clip or any other event
+  clip, even on a SARAH gift beat (Mark, 2026-12-02).
 - **Person:** SARAH → gift and reaction clips where the library has them; DANA →
   hands-only demo clips and the solo "before and after" clips.
 
@@ -325,7 +342,7 @@ Build every name with the `nk-ad-naming` skill (`SKILL.md` and
 | `type` | From the new `Content` (`AI-VO` almost always) |
 | `concept` | The source's short concept, at most 30 characters, without "Sharpener" (the product field carries it), e.g. `One Gift Every Man Wants` |
 | `market` | The market the source won (`UK Winner` → `Mkt-UK`); several or none → `Mkt-All` |
-| `event` | `Evergreen`, or the named event's vocabulary value |
+| `event` | `Evergreen`, always (Mark, 2026-12-02) |
 | `hook`, `body` | `H1`… one per hook row; body `A` |
 | `date` | Today, `MM.DD.YY` |
 | `length` | `Len-TBD` |
@@ -334,7 +351,7 @@ Build every name with the `nk-ad-naming` skill (`SKILL.md` and
 Every file name plus `.mp4` stays within 255 characters.
 
 **Concept Name:** `<Short concept> (<ID>) - Sharpener` (Andy's current form,
-NK1057). With an event: `<Short concept> <Event> (<ID>) - Sharpener`.
+NK1057). Never an event word in it, even when the source's Concept Name has one.
 
 ---
 
@@ -403,8 +420,8 @@ edited in place) and follow it block for block, as winner-iterations §8.2 does:
 9. **`BODY`**: three columns, orange header, no `Block` column. Every beat, the
    close as the last row. The first row's Note:
    `Messaging from <ID> (<source product>), product swapped to the Rolling Knife Sharpener`.
-10. **`CTA`**: the template's bold label, filled: `CTA: 40% OFF · CERAMIC + JADE DISCS FREE`
-    (with the event in front for an event version). Then an empty line.
+10. **`CTA`**: the template's bold label, filled: `CTA: 40% OFF · CERAMIC + JADE DISCS FREE`.
+    Then an empty line.
 
 Supers go in the copy cell as `SUPER: <text><br /><br />VO: <line>`.
 
@@ -423,16 +440,16 @@ python3 -I sharpener-iterations/sharpener_gate.py RUN.json
 
 Exit 0 = pass. It fails on: a NorthernKnife knife name, a knife-only claim,
 grilling or BBQ, a knife offer, a price, "Free returns", 147,000 (the
-sharpener says 100,000), review counts, spec jargon, event words in an Evergreen brief, fewer than 3
+sharpener says 100,000), review counts, spec jargon, any event word or an `event` set in the run file (Evergreen only), fewer than 3
 hooks, no 40% line or no free discs, the word "sharpener" nowhere, an empty
 Visual cell, a repeated clip, or a clip that names our knives or states a wrong fact.
 It warns on: hook count different from the source, offer placement outside
 the window unless it matches the winner's, more than 2 clips in a cell, gap
-notes, links in Visual cells, steel words, "Japanese" outside the angle line, and a length outside 70 to 140% of the
+notes, links in Visual cells, steel words, "Japanese" outside the angle line, a deadline ("ends tonight", "last chance"), and a length outside 70 to 140% of the
 source. It reports how many of the source's 4-word runs survived.
 
 The fixture is Andy's NK896 against NK284. It **fails** on three "Black Friday"
-lines in an Evergreen brief and warns on four phone-call gap notes, which is the
+lines (every brief is Evergreen) and warns on four phone-call gap notes, which is the
 point: it shows what the gate catches.
 
 **Judgement (manual):**
@@ -447,8 +464,8 @@ point: it shows what the gate catches.
 
 ## 9. The run
 
-1. **Parse** the command: IDs, editors, event, winning hook. No ID and no
-   script → ask. Any ID without an editor → ask Mark for it now, in one
+1. **Parse** the command: IDs, editors, winning hook. No ID and no
+   script → ask. An event named → ask (Evergreen only, §4.6). Any ID without an editor → ask Mark for it now, in one
    question for all of them, before any work goes to Notion.
 2. **Read:** this file; on `claude/vibrant-hopper-xg9l5l`,
    `brand-pack/05-process/creative-brief-process.md` (§C, §D, §E) and
@@ -475,6 +492,8 @@ point: it shows what the gate catches.
 - Name or show a NorthernKnife knife in a sharpener brief.
 - Invent a sharpener fact, an offer, scarcity, or a customer story.
 - Use a knife-line claim, a knife offer, grilling or BBQ.
+- Write an event version, or put an event word, a deadline or a countdown in a brief.
+- Offer anything but 40% off + 2 discs free.
 - Instruct generating on Higgsfield, or invent a clip name or a Frame.io link.
 - Move `Status` past `Ready for visuals`, or message an editor.
 
@@ -488,7 +507,7 @@ Per ID:
 - the gate result, and how many of the source's 4-word runs survived;
 - every line where the product forced a real change of meaning, old → new, in one line each;
 - **flags for Mark:** a 147,000 → 100,000 change, a scarcity beat kept, an offer outside 60 to 80%, a hook count changed, a
-  creator source turned into AI VO, and any claim you could not verify;
+  creator source turned into AI VO, an event winner made evergreen (which lines changed), and any claim you could not verify;
 - anything skipped and why (dedup, no brief, not a knife winner).
 
 If the Notion connector is unavailable, say so plainly. A silent empty run reads
@@ -502,3 +521,4 @@ like a clean one.
 |---|---|---|
 | 2026-12-02 | Play created (Mark: "I will give winning concept from knives product then you will use the same messaging and tailor it to the Rolling Knife Sharpener"; "for visual column you can pull clips from notion (Mark's Broll)") | Spec, gate and ledger. Gate tested on Andy's NK896 vs NK284 (fails as expected) and on a corrected copy (passes). No brief created yet: waiting for Mark's first winner |
 | 2026-12-02 | Mark's rulings on the defaults | Editor: always ask, no default. Persona: SARAH or DANA, mostly DANA. Andy's angle line ("fifteen degrees for Japanese knives, twenty for Western") is correct on the sharpener. Customers: 100,000. A winner already applied is skipped, with no override. Andy's rule stands: no clip or line names or shows one of our knives |
+| 2026-12-02 | Mark: "No more black friday so we'll focus on evergreen ad"; "40% discount + 2 disc free as main offer" | Event versions retired: every brief is Evergreen, an event winner becomes evergreen (§4.6), event words always fail the gate and deadlines warn. The main offer on every brief is 40% off + 2 discs free (ceramic and jade) |
