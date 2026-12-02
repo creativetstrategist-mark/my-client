@@ -68,6 +68,11 @@ copy.
 > **no delivery promise** ("in time for Christmas"). See process doc §C.8.1.
 > **Every new brief is a Holiday Sale brief until the strategist says we are back
 > to evergreen**, and only then does the ban on "sale" return in full.
+>
+> 📌 **Renamed 2026-12-02 (strategist): "Biggest Sale of the Year"** replaces
+> "Holiday Sale" in every new brief, under the same limits. It is an override
+> of the superlative ban for **that one name only**: no "best deal ever", no
+> "lowest price of the year". See process doc §C.8.2.
 
 
 > "Instead of hiking prices like everyone else — we made a better call."

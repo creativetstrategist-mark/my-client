@@ -41,12 +41,14 @@ Full detail: `brand-pack/01-brand/product-catalog.md`. Persona docs:
 
 ## Universal copy rules (apply to every rewrite, every product)
 
-- **Current season: Holiday Sale** (since 2026-11-23, until the strategist says
-  we are back to evergreen). Every new brief is themed "Holiday Sale" from the
-  first hook to the close: Specialty `Holiday Sale`, naming event `Christmas`,
-  same B2G2 offer, no delivery promise. The 🎄 CHRISTMAS SUBTITLES
-  callout (from NK958) is optional: only once in a while, at most one brief
-  per batch. Full rules: process doc §C.8.1.
+- **Current season: Biggest Sale of the Year** (since 2026-12-02, replacing
+  "Holiday Sale"; until the strategist says we are back to evergreen). Every
+  new brief is themed "Biggest Sale of the Year" from the first hook to the
+  close: Specialty `Biggest Sale of the Year`, supers `BIGGEST SALE OF THE
+  YEAR`, naming event `Christmas`, same B2G2 offer, no delivery promise, and no
+  other sale superlative. The 🎄 CHRISTMAS SUBTITLES callout (from NK958) is
+  optional: only once in a while, at most one brief per batch. Full rules:
+  process doc §C.8.2 (on top of §C.8.1).
 
 - **No spec-sheet jargon, ever**: no alloy codes, HRC/Rockwell numbers,
   "edge retention," "blade geometry," mm/gram specs. Say the plain material

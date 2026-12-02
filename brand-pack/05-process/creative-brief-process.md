@@ -272,6 +272,13 @@ brand's own** — "the last knife you'll ever need" is house language and is a b
 enough claim to carry a doubt. Volume proof is the only authority we have, and
 it is **147,000 customers, never inflated.**
 
+**This holds on reskins of our own winners too.** Ruled by the strategist
+2026-12-02, on NK1083 (the Biggest Sale of the Year Feather cut of NKEOFY005
+"Worth it"): the parent's *"There's a reason pro chefs and pitmasters use these
+knives"* became *"There's a reason 147,000 customers use these knives"*, the
+same rhythm with our own proof. NK862-864 (Black Friday) and NK1062 (AppLovin)
+predate the ruling and keep the old line; do not copy it from them.
+
 **Never name a cut of meat — "meat" is the word.** No brisket, no roast, no
 joint, no steak, in copy or in a visual direction. Cut names are market-coded
 and we run in the US, UK and AU: brisket reads American, joint reads British,
@@ -502,7 +509,7 @@ Set on creation. `Concept Name` is the title property.
 | `Category` | select | `Net New` · `Iteration` · `Adaptation`. A TrendTrack rewrite is `Adaptation`. |
 | `Status` | status | Start at `Not started`. |
 | `Strategist` | select | `Claude` when the routine authors it. |
-| `Specialty` | text | Free text. `Generalist` is the common value. **Holiday Sale briefs take `Holiday Sale`** — the strategist's call, 2026-11-23, on NK963-964 (§C.8.1). |
+| `Specialty` | text | Free text. `Generalist` is the common value. **Holiday Sale briefs take `Holiday Sale`** — the strategist's call, 2026-11-23, on NK963-964 (§C.8.1). **From 2026-12-02, new briefs take `Biggest Sale of the Year`** (§C.8.2). |
 | `Content` | text | **Always `AI VO`.** See D.1.2 — this is the default for every brief this routine writes. |
 | `Landing Page` | select | `PDP` · `Offer Page` · `6 Reasons - General` · `6 Reasons - Outdoor` · `6 Reasons - Sharpener` · `6 Reasons - Santoku` |
 | `Date` | date | Brief date. |
@@ -1397,6 +1404,33 @@ evergreen."* So:
   ended. When he says so, everything reverts: approved-copy's ban on "sale"
   returns in full, `Specialty` goes back to `Generalist`, `event` back to
   `Evergreen`, and the concept name drops "Holiday Sale".
+
+### C.8.2 Biggest Sale of the Year — the season moved on 2026-12-02
+
+Ruled by the strategist on 2026-12-02, handing over NKEOFY005 "Worth it" to be
+tailored to *"Biggest Sale of the year"*, and confirmed the same day when asked
+whether it was the new name for all new briefs or that concept only: **all new
+briefs.** Everything in §C.8.1 holds, with **"Biggest Sale of the Year"** in
+place of "Holiday Sale":
+
+| | |
+|---|---|
+| `Concept Name` | `<Concept> Biggest Sale of the Year - <Product>`; for an iteration, `<Concept> Biggest Sale of the Year (<parent>) - <Product>`, e.g. *Worth it Biggest Sale of the Year (NKEOFY005) - Feather* (NK1083) |
+| `Specialty` | **`Biggest Sale of the Year`** |
+| Supers | **`BIGGEST SALE OF THE YEAR`** on every hook, `BIGGEST SALE OF THE YEAR · BUY 2, GET 2 FREE` on the offer line |
+| `event` in the name | **`Christmas`** — the vocabulary has no "Biggest Sale" value; never invent one |
+| `Offer` | unchanged — B2G2 |
+
+**This is a strategist override of the sale-superlative ban** (§C.8 point 1,
+approved-copy). It lifts the ban for **this one name, used as the sale's name**,
+and nothing else: still no "best deal ever", no "lowest price of the year", no
+"discount", no percentage, no invented deadline, and no delivery promise.
+
+**Briefs already written stay as they are.** NK963-1082 keep "Holiday Sale";
+NK907-916 keep "Black Friday". The 🎄 CHRISTMAS SUBTITLES callout rule is
+unchanged (optional, at most one brief per batch). It lasts until the
+strategist says evergreen; then everything reverts as listed at the end of
+§C.8.1.
 
 ---
 
