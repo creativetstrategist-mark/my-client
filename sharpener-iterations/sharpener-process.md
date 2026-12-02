@@ -124,6 +124,12 @@ Before writing, check both:
    this play made, plus the ones Andy made by hand before it existed.
 2. **Notion.** Rolling Knife Sharpener pages whose Concept Name contains the
    source ID: `(<ID>) - Sharpener` or `| Sharpener (<ID>)`.
+3. **The source's family.** Look up the source's iterations and its parent
+   (Concept Names containing `(<ID>)`, and the ID the source's own name
+   carries). If one of them already has a sharpener version, or a sharpener
+   page tells the same story without an ID in its name (NK264), ask Mark
+   before writing. He skipped NK168 this way on 2026-12-02 (its child NK651
+   was already NK1096). Winners Mark skipped are listed in the ledger.
 
 **A winner that already has a sharpener version is skipped** (Mark,
 2026-12-02: "Skip it once already applied"). Tell Mark, with the link. There
@@ -530,3 +536,4 @@ like a clean one.
 | 2026-12-02 | `Sharpener NK651` (editor Waheed, named by Mark when asked) | NK1096 "Return Dummy (NK651) - Sharpener", DANA, created and fetched back. Gate PASS, 49% of the source's 4-word runs kept. Next-ID lookup hit Notion's shared SQL quota: the max came from the In Progress view (NK1095), Mark confirmed NK1096, and the re-check found no clash |
 | 2026-12-02 | Mark pointed to northernknife.co.uk/products/rolling-knife-sharpener to settle the "refund the 40%" flag | The page and the store's refund policy have no refund-the-difference or price-adjustment promise (sale and promotional items are excluded from refunds), so NK1096 B7 no longer promises one: the rep sends the sharpener back out with the ceramic and jade discs. Gate PASS again (48% of runs kept). The page's real offer: £59.90 from £96.90, plus 2 grits free (ceramic #6000, jade #10000), a free magnetic angle guide and a free gift box |
 | 2026-12-02 | Mark: "40% OFF · CERAMIC + JADE DISCS FREE -> 40% OFF + 2 DISCS FREE"; "never mention price on script since we market global and prices varies"; "No need to include CTA on the brief" | The offer Super is now `40% OFF + 2 DISCS FREE`. No price in any currency, figures or words (the gate now also catches currency words, ISO codes and bare figures like 59.90). No CTA label: the gate warns if one is set. NK1096 updated in Notion (Super and instruction reworded, CTA line removed; it had no price). Gate PASS |
+| 2026-12-02 | `NK168` (read as `Sharpener NK168`) | Skipped on Mark's call, nothing created. NK168 "Return Box" passed the ID dedup, but it is the parent of NK651, so its story is already on the sharpener in NK1096 and in Andy's NK264. Dedup now also checks the source's family (§3, check 3), and the ledger lists winners Mark skipped |

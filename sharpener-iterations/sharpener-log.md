@@ -10,6 +10,14 @@ a winner that already has a sharpener version is skipped (Mark, 2026-12-02:
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-02 | NK651 | Feather, MIKE (Andy) | NK1096 | Return Dummy (NK651) - Sharpener | DANA | Waheed | [NK1096](https://app.notion.com/p/42a4ac627aac81b48560c99b190ed908) | Return story, 5 hooks and 15 body rows kept 1:1. The B2G2 deal becomes 40% off + ceramic and jade discs free; the four-knife lineup becomes the four grits; the rep's fix sends the sharpener back out with the ceramic and jade discs (the "refund the 40%" line was cut: the UK store page and refund policy offer no refund of the difference). Dropped: Feather scarcity, storewide, 5,000 reviews, Free returns. Concept shortened and H4 tagged Story for the 255-character cap. Super reworded to 40% OFF + 2 DISCS FREE and the CTA line removed (Mark, 2026-12-02) |
 
+## Skipped by Mark
+
+Winners Mark chose not to put on the sharpener. Skip them without asking again.
+
+| Date | Source ID | Source (product, persona) | Why |
+|---|---|---|---|
+| 2026-12-02 | NK168 | Return Box, LOKI Blackout, MIKE (Andy) | Mark: skip. NK168 is the parent of NK651, so its return story is already on the sharpener in [NK1096](https://app.notion.com/p/42a4ac627aac81b48560c99b190ed908) (made the same day) and in Andy's [NK264](https://app.notion.com/p/3b84ac627aac803cb0b8d330595ff78f) "Return his Rolling Sharpener", which has no source ID in its name |
+
 ## Made by hand before this play existed
 
 Rolling Knife Sharpener pages in Evergreen Video whose Concept Name carries a
