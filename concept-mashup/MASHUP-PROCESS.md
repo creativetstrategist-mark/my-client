@@ -108,8 +108,12 @@ Do the same breakdown for A and B, side by side:
     missing shot under "Not in the bank" in the Creative Brief Instruction.
   - Check the clip name shows the right product: the databases hold some
     strays (the Blackout one has Feather clips).
-  - The banks have no 4-knife offer layout. Use the B2G2 sticky-note box clip
-    with the "BUY 2 GET 2 FREE" super, and say so in the brief.
+  - The banks have no 4-knife offer layout. Only the Blackout bank has B2G2
+    sticky-note box clips. For the Blackout, use one of those with the
+    "BUY 2 GET 2 FREE" super. For the Feather or Santoku, use a box shot of
+    that product with the super. Say so in the brief either way.
+  - Before publishing, check every Frame.io link's ID against the bank's
+    record for that clip name. Similar-looking IDs are easy to garble.
 
 ## Step 5 — Self-check before delivering
 
@@ -174,7 +178,7 @@ Never invoke any skill during this process unless the user says so.
 | Status | `Not started` (the team moves it to "Assigned to Editor"). |
 | Editor | **Ask the user every time.** Set the property and use the name in the naming slot. |
 | Date | Today. |
-| Landing Page | From the source pages; Blackout and Feather use `6 Reasons - General`. |
+| Landing Page | From the source pages; Blackout and Feather use `6 Reasons - General`, Santoku uses `6 Reasons - Santoku` (naming slot `6r-Santoku`). |
 | Offer | `B2G2` unless the user names a seasonal offer. |
 
 **Batch name / file names** (one file-name row per hook, then the line
