@@ -12,7 +12,7 @@ apply here.
 |---|---|
 | Source of the 2 concepts | **NK's own winners.** Proven NK lines and hooks may be kept word for word when they serve the new concept. |
 | Target product | **User names it each time.** If they don't, ask before writing. Don't guess. |
-| Volume | **1 fused concept per request**: 3 hooks (H1–H3) + body + CTA. |
+| Volume | **1 fused concept per request**: 3 hooks (H1–H3) + body, with the CTA as the body's last row. |
 | Delivery | **Notion + chat**: a new page in the Evergreen Video database, plus the same brief in chat for review. |
 
 ## Step 1 — Intake
@@ -83,7 +83,9 @@ Do the same breakdown for A and B, side by side:
   The body must pay off the hook **before** any offer appears.
 - **Offer** at ~60–80% through, followed by 2–4 more beats. Only real offers:
   B2G2, B1G1, B2G1, the % tiers in the database's Offer list. Never invent one.
-- **CTA**: short, matches the offer and landing page.
+- **CTA: always the last row of the BODY table**, never a separate CTA
+  section (even though the default template has one). Short, matches the
+  offer and landing page.
 - Visual codes from the template glossary: "Broll Clip…" (in creative bank),
   "Clip of…" (source on Envato/YT), "Generate on Higgsfield" (check the
   Frame.io clip folder first). Change visuals every 3–4 seconds.
@@ -118,15 +120,17 @@ Do the same breakdown for A and B, side by side:
 
 ## Step 6 — Deliver
 
-1. **Chat**: Step 2 table, Step 3 fusion plan, then the brief (hooks, body, CTA)
-   as markdown tables.
+1. **Chat**: Step 2 table, Step 3 fusion plan, then the brief (hooks, then body with the CTA
+   as its last row) as markdown tables.
 2. **Notion**: create one page in Evergreen Video
    (`collection://2cf4ac62-7aac-81a8-86bf-000b96778943`). At run time, fetch the
    database's default page template
    (`https://app.notion.com/p/2d64ac627aac808e8149d1026291f47c`) and one recent
    filled page, and mirror that structure exactly: batch/folder name tables,
    persona callout, General Instruction, Glossary, Creative Brief Instruction,
-   HOOK table, BODY table, CTA. The live template beats this doc if they differ.
+   HOOK table, BODY table (CTA as its last row; drop the template's separate
+   CTA label). The live template beats this doc if they differ, except for
+   the CTA rule, which comes from the user.
    - In **AD INSPO**, link both source pages instead of a video.
    - In **Creative Brief Instruction**, say it is a mashup of A + B, with links
      or Creative IDs for both sources, and add the accuracy guards.

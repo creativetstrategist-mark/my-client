@@ -104,6 +104,8 @@ say so explicitly rather than silently skipping delivery.
   on-demand brief, and fill the Editor property and file names with it. The
   daily routine can't ask, so it leaves Editor empty and writes `TBD` in the
   file names.
+- **The CTA is always the last row of the BODY table**, never a separate
+  CTA section.
 - **Offer: Buy 2 Get 2 Free (B2G2) by default.** Another offer only when the
   user names one for a seasonal promotion.
 - **Creative ID**: the next number after the highest `NK` ID in Evergreen
