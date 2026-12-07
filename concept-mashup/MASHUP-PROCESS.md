@@ -26,6 +26,9 @@ if the user only sends IDs. The answer changes the offer, the copy's
 framing and the campaign slot in the file names (`Evergreen` vs. the
 season, as NK1115 used `Christmas`).
 
+**Always ask which editor will take the task.** Put their name in the
+Editor property and in the editor slot of the batch and file names.
+
 **Offer: Buy 2 Get 2 Free (B2G2) by default.** Use another offer only if the
 user names one for a seasonal promotion.
 
@@ -144,7 +147,7 @@ Never invoke any skill during this process unless the user says so.
 | Specialty | `Generalist` |
 | Content | `AI VO` (or `AI VO Whisper`, `AI VO Texan`, `Text Over` as the brief needs) |
 | Status | `Not started` (the team moves it to "Assigned to Editor"). |
-| Editor | Leave empty unless the user names one. Use `TBD` in the naming slot. |
+| Editor | **Ask the user every time.** Set the property and use the name in the naming slot. |
 | Date | Today. |
 | Landing Page | From the source pages; Blackout and Feather use `6 Reasons - General`. |
 | Offer | `B2G2` unless the user names a seasonal offer. |

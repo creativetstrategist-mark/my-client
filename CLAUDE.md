@@ -100,6 +100,10 @@ say so explicitly rather than silently skipping delivery.
 - **Always ask whether the concept is Evergreen or a seasonal promotion**
   before writing an on-demand brief (mashups, rewrites the user asks for).
   The unattended daily routine can't ask, so it writes Evergreen.
+- **Always ask which editor will take the task** before creating an
+  on-demand brief, and fill the Editor property and file names with it. The
+  daily routine can't ask, so it leaves Editor empty and writes `TBD` in the
+  file names.
 - **Offer: Buy 2 Get 2 Free (B2G2) by default.** Another offer only when the
   user names one for a seasonal promotion.
 - **Creative ID**: the next number after the highest `NK` ID in Evergreen
