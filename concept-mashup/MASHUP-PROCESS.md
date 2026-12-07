@@ -89,6 +89,27 @@ Do the same breakdown for A and B, side by side:
 - Visual codes from the template glossary: "Broll Clip…" (in creative bank),
   "Clip of…" (source on Envato/YT), "Generate on Higgsfield" (check the
   Frame.io clip folder first). Change visuals every 3–4 seconds.
+- **Visuals come from Mark Broll Selection first** (Notion page
+  `41b4ac627aac80009438cdfebfccf002`). Query the target product's b-roll
+  database for Proper Name, Frame.io link, Person and Seasonality. Use
+  Evergreen clips for an Evergreen brief and the season's clips for a promo.
+  Put the clip name and its Frame.io link in the Visual cell.
+
+  | Product | B-roll data source |
+  |---|---|
+  | Feather | `collection://41b4ac62-7aac-8157-84ed-000b6c3702b2` |
+  | LOKI Blackout | `collection://41b4ac62-7aac-81fd-93fd-000bfcecf716` |
+  | BJORN Santoku | `collection://41b4ac62-7aac-8158-a3b5-000b741fdfc4` |
+
+  - Write "Broll Clip" only for a clip found there or linked on a source page.
+    Never label an invented shot "Broll Clip".
+  - A shot the bank doesn't have is "Clip of…" (Envato/YT, only for cutaways
+    without the knife). Otherwise pick the nearest real clip and list the
+    missing shot under "Not in the bank" in the Creative Brief Instruction.
+  - Check the clip name shows the right product: the databases hold some
+    strays (the Blackout one has Feather clips).
+  - The banks have no 4-knife offer layout. Use the B2G2 sticky-note box clip
+    with the "BUY 2 GET 2 FREE" super, and say so in the brief.
 
 ## Step 5 — Self-check before delivering
 
