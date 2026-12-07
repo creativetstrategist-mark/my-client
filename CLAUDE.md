@@ -7,6 +7,12 @@ publish the results as production-ready briefs in Notion.
 Brand: NorthernKnife (https://northernknife.com/) — hand-forged,
 Viking-inspired knives.
 
+## Skills: hands off
+
+**Never invoke, open or use any skill unless the user explicitly tells you
+to** (this includes the anthropic-skills like Marky, Zoro, Jimbei, Sanji,
+etc.). Work from this repo and the Notion pages instead.
+
 ## Read this first
 
 `brand-pack/START-HERE.md` is the entry point to the full creative reference

@@ -84,9 +84,12 @@ Do the same breakdown for A and B, side by side:
 - [ ] Kept lines from a source about a *different* product still make true
       claims about the target product.
 - [ ] Kept lines from older winners still pass **today's** product rules.
-      Older pages can break them (e.g. NK133 says the feather is "etched"
-      across the steel, but the Feather pattern is laser-applied). Fix the line,
-      don't copy the slip.
+      Older pages can break them (e.g. NK222 says the LOKI Blackout's bottle
+      opener is "notched into the blade", but it's built into the handle).
+      Fix the line, don't copy the slip.
+- [ ] Product-specific facts stay with their product. The ~500-unit drops and
+      ~3-month restock in `CLAUDE.md` are Feather facts: don't carry a
+      "3 months to make" or "sold out in weeks" beat onto another product.
 - [ ] No spec-sheet jargon (alloy codes, HRC, "edge retention", "blade
       geometry", mm or gram specs).
 - [ ] Hook is paid off before the offer. Offer lands at 60–80%, with 2–4 beats after.
@@ -107,9 +110,14 @@ Do the same breakdown for A and B, side by side:
      or Creative IDs for both sources.
    - Properties: Concept Name, Product, Avatar, Offer, Format `VID`,
      Category `Net New` (until the user says otherwise), Strategist `Claude`,
-     Status `Not started`, Date = today. Leave Creative ID, Editor and Delivery
-     Link empty; the team assigns those. Put `TBD` where the batch name needs
-     the Creative ID.
+     Status `Not started`, Date = today, Content and Landing Page copied from
+     the source pages when they agree. Leave Creative ID, Editor and Delivery
+     Link empty; the team assigns those. Leave the Batch / Folder / File naming
+     cells as `TBD`: the naming string needs the Creative ID and editor, and a
+     guessed one is worse than none.
+   - In **AD INSPO**, link both source pages instead of a video.
+
+Never invoke any skill during this process unless the user says so.
 3. Reply with the Notion link.
 
 If the Notion connector isn't available, say so plainly and deliver in chat only.
