@@ -93,3 +93,11 @@ A scheduled Routine fires daily (see the trigger created for this repo) and:
 
 If the Notion connector isn't available in a given run, the routine should
 say so explicitly rather than silently skipping delivery.
+
+## Notion page fields (every brief, daily routine and mashups)
+
+- **Strategist is always `Mark`.**
+- **Creative ID**: the next number after the highest `NK` ID in Evergreen
+  Video; confirm it's unused before writing it.
+- Concept Name, naming tables and the other fields follow the conventions in
+  `concept-mashup/MASHUP-PROCESS.md` → "Notion fields".

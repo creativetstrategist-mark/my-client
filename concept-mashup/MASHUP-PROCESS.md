@@ -94,6 +94,15 @@ Do the same breakdown for A and B, side by side:
       geometry", mm or gram specs).
 - [ ] Hook is paid off before the offer. Offer lands at 60–80%, with 2–4 beats after.
 - [ ] The concept reads as one idea, not A's first half stapled to B's second half.
+- [ ] The **accuracy guards** in the newest Evergreen Video briefs. Read the
+      "Accuracy guards" callout on the 2–3 most recent pages each run, since
+      the team updates them. As of 2026-12-03 they say: every cutting shot is
+      steak; never say "etched" or "Japanese"; LOKI Blackout has no sold-out
+      line and never a bottle opener in the blade (that's the LOKI Reaper);
+      no review counts, no "free returns", no countdown timer; offer visual is
+      4 knives with "BUY 2 GET 2 FREE", never Buy 1 Get 1 footage; no new AI
+      footage without asking Mark or Andy.
+- [ ] Each hook's first frame has the knife on screen.
 
 ## Step 6 — Deliver
 
@@ -106,21 +115,42 @@ Do the same breakdown for A and B, side by side:
    filled page, and mirror that structure exactly: batch/folder name tables,
    persona callout, General Instruction, Glossary, Creative Brief Instruction,
    HOOK table, BODY table, CTA. The live template beats this doc if they differ.
-   - In **Creative Brief Instruction**, say it is a mashup of A + B, with links
-     or Creative IDs for both sources.
-   - Properties: Concept Name, Product, Avatar, Offer, Format `VID`,
-     Category `Net New` (until the user says otherwise), Strategist `Claude`,
-     Status `Not started`, Date = today, Content and Landing Page copied from
-     the source pages when they agree. Leave Creative ID, Editor and Delivery
-     Link empty; the team assigns those. Leave the Batch / Folder / File naming
-     cells as `TBD`: the naming string needs the Creative ID and editor, and a
-     guessed one is worse than none.
    - In **AD INSPO**, link both source pages instead of a video.
-
-Never invoke any skill during this process unless the user says so.
+   - In **Creative Brief Instruction**, say it is a mashup of A + B, with links
+     or Creative IDs for both sources, and add the accuracy guards.
 3. Reply with the Notion link.
 
 If the Notion connector isn't available, say so plainly and deliver in chat only.
+
+Never invoke any skill during this process unless the user says so.
+
+## Notion fields (how the team fills them, from NK1115–NK1138)
+
+| Field | Value |
+|---|---|
+| Creative ID | Next number after the highest `NK` ID in Evergreen Video. Query it (`ORDER BY CAST(SUBSTR("Creative ID", 3) AS INTEGER) DESC`), then search Notion for the new ID to make sure it's unused. |
+| Concept Name | `<Concept> (<source IDs>) - <Product>`, e.g. `Cookout Return Lunatic (NK133 + NK222) - Blackout`. Short product names: Feather, Santoku, Blackout. |
+| Strategist | **Always `Mark`.** |
+| Category / Iteration checkbox | `Net New` / unchecked for a mashup. |
+| Specialty | `Generalist` |
+| Content | `AI VO` (or `AI VO Whisper`, `AI VO Texan`, `Text Over` as the brief needs) |
+| Status | `Not started` (the team moves it to "Assigned to Editor"). |
+| Editor | Leave empty unless the user names one. Use `TBD` in the naming slot. |
+| Date | Today. |
+| Landing Page | From the source pages; Blackout and Feather use `6 Reasons - General`. |
+
+**Batch name / file names** (one file-name row per hook, then the line
+"Use these file names exactly."):
+
+`<ID>_VID_AI-VO_<Concept>_H<n>_A_<Product>_<PERSONA>_<Offer>_<New|Ite>_Mark_<Editor|TBD>_6r-General_<MM.DD.YY>_Mkt-US_Evergreen_Fun-TOF_Src-None_Ite-None_Cre-None_<Angle>_<HookType>_Str-Story_Tone-<Tone>_Prf-<Proof>_Off-<Early|Mid|Late>_Rev-<Early|Mid|Late>_Voice-AI-M_Face-<None|Hands>_Len-TBD`
+
+- Product is the full Product property (`LOKI Blackout`); persona is the first
+  word of the Avatar (`MIKE`).
+- Angle values seen: `Brand Story`, `Gifting`. Hook types seen: `Story`,
+  `Question`, `Secret`, `Confession`. Tones seen: `Funny`, `Blunt`.
+- `Off-` is where the offer lands (60–80% = `Late`); `Rev-` is when the
+  product is first named.
+- Folder name: `<ID>_<Concept>_AI-VO_<Product>`.
 
 ## Known gap
 
