@@ -20,6 +20,15 @@ apply here.
 The user sends **2 Creative IDs** (e.g. `NK133`, `NK284`) and the target
 product. Persona, offer, or why each one won are optional extras.
 
+**Always ask before writing: is this concept Evergreen or for a seasonal
+promotion?** (e.g. Christmas, Black Friday, Father's Day). Don't assume, even
+if the user only sends IDs. The answer changes the offer, the copy's
+framing and the campaign slot in the file names (`Evergreen` vs. the
+season, as NK1115 used `Christmas`).
+
+**Offer: Buy 2 Get 2 Free (B2G2) by default.** Use another offer only if the
+user names one for a seasonal promotion.
+
 Look each ID up in Evergreen Video
 (`collection://2cf4ac62-7aac-81a8-86bf-000b96778943`): query in rows mode
 with `Creative ID` `string_is` the ID, then fetch the page. The script is in
@@ -138,11 +147,12 @@ Never invoke any skill during this process unless the user says so.
 | Editor | Leave empty unless the user names one. Use `TBD` in the naming slot. |
 | Date | Today. |
 | Landing Page | From the source pages; Blackout and Feather use `6 Reasons - General`. |
+| Offer | `B2G2` unless the user names a seasonal offer. |
 
 **Batch name / file names** (one file-name row per hook, then the line
 "Use these file names exactly."):
 
-`<ID>_VID_AI-VO_<Concept>_H<n>_A_<Product>_<PERSONA>_<Offer>_<New|Ite>_Mark_<Editor|TBD>_6r-General_<MM.DD.YY>_Mkt-US_Evergreen_Fun-TOF_Src-None_Ite-None_Cre-None_<Angle>_<HookType>_Str-Story_Tone-<Tone>_Prf-<Proof>_Off-<Early|Mid|Late>_Rev-<Early|Mid|Late>_Voice-AI-M_Face-<None|Hands>_Len-TBD`
+`<ID>_VID_AI-VO_<Concept>_H<n>_A_<Product>_<PERSONA>_<Offer>_<New|Ite>_Mark_<Editor|TBD>_6r-General_<MM.DD.YY>_Mkt-US_<Evergreen|Season>_Fun-TOF_Src-None_Ite-None_Cre-None_<Angle>_<HookType>_Str-Story_Tone-<Tone>_Prf-<Proof>_Off-<Early|Mid|Late>_Rev-<Early|Mid|Late>_Voice-AI-M_Face-<None|Hands>_Len-TBD`
 
 - Product is the full Product property (`LOKI Blackout`); persona is the first
   word of the Avatar (`MIKE`).

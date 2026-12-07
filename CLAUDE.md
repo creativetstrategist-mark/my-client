@@ -97,6 +97,11 @@ say so explicitly rather than silently skipping delivery.
 ## Notion page fields (every brief, daily routine and mashups)
 
 - **Strategist is always `Mark`.**
+- **Always ask whether the concept is Evergreen or a seasonal promotion**
+  before writing an on-demand brief (mashups, rewrites the user asks for).
+  The unattended daily routine can't ask, so it writes Evergreen.
+- **Offer: Buy 2 Get 2 Free (B2G2) by default.** Another offer only when the
+  user names one for a seasonal promotion.
 - **Creative ID**: the next number after the highest `NK` ID in Evergreen
   Video; confirm it's unused before writing it.
 - Concept Name, naming tables and the other fields follow the conventions in
