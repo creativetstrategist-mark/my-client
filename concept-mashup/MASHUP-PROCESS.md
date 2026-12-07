@@ -17,13 +17,24 @@ apply here.
 
 ## Step 1 — Intake
 
-Needed: Concept A script, Concept B script, target product.
-Useful if given: Creative IDs / Notion links of A and B, persona, offer,
-any note on *why* each one won (hook rate, CVR, market).
+The user sends **2 Creative IDs** (e.g. `NK133`, `NK284`) and the target
+product. Persona, offer, or why each one won are optional extras.
 
-If a source concept is a Notion page or Creative ID, fetch it from Evergreen
-Video (`collection://2cf4ac62-7aac-81a8-86bf-000b96778943`) to get the full
-script and properties.
+Look each ID up in Evergreen Video
+(`collection://2cf4ac62-7aac-81a8-86bf-000b96778943`): query in rows mode
+with `Creative ID` `string_is` the ID, then fetch the page. The script is in
+the page's **HOOK** table (one row per hook variation) and **BODY** table
+(Visual / Copy-Text Overlay / Note). Also note Product, Avatar, Offer,
+Landing Page and Test Results from the properties.
+
+Edge cases:
+- **More than one page with the same ID** (e.g. NK284 has a "(1)" copy): use
+  the one with a filled script. If both are filled and differ, ask which one.
+- **No match in Evergreen Video**: search Notion for the ID (it may sit in
+  German Creatives or elsewhere). If still nothing, ask the user.
+- **HOOK/BODY tables empty** (common on Genjutsu/visual iterations where the
+  script lives in the video): say so and ask the user to paste the script.
+  Don't invent one from the concept name.
 
 ## Step 2 — Extract the messaging (show this in chat)
 
@@ -72,6 +83,10 @@ Do the same breakdown for A and B, side by side:
       Blackout: bottle opener in the **handle**, $79.90, black magnetic box).
 - [ ] Kept lines from a source about a *different* product still make true
       claims about the target product.
+- [ ] Kept lines from older winners still pass **today's** product rules.
+      Older pages can break them (e.g. NK133 says the feather is "etched"
+      across the steel, but the Feather pattern is laser-applied). Fix the line,
+      don't copy the slip.
 - [ ] No spec-sheet jargon (alloy codes, HRC, "edge retention", "blade
       geometry", mm or gram specs).
 - [ ] Hook is paid off before the offer. Offer lands at 60–80%, with 2–4 beats after.
