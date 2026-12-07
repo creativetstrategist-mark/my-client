@@ -64,6 +64,9 @@ Full detail: `brand-pack/01-brand/product-catalog.md`. Persona docs:
   the 3 focus products above — the source pack the user uploaded also
   covers the rolling sharpener line and 4 other knife personas/products
   which are out of scope for this routine.
+- `concept-mashup/MASHUP-PROCESS.md` — on-demand process for fusing 2
+  winning NK concepts into 1 new concept. Follow it whenever the user sends
+  two concepts/scripts and asks for a mashup.
 - `daily-ad-rewrites/processed-inspo-log.md` — dedup ledger. Every TrendTrack
   ad used by the daily routine gets logged here (ad id/URL, date used, which
   products it was adapted for). **Check this before picking new inspo ads**
