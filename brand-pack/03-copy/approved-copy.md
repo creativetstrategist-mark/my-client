@@ -73,6 +73,10 @@ copy.
 > "Holiday Sale" in every new brief, under the same limits. It is an override
 > of the superlative ban for **that one name only**: no "best deal ever", no
 > "lowest price of the year". See process doc §C.8.2.
+>
+> 📌 **Ended 2026-12-09 (strategist): back to evergreen.** *"No more 'Biggest
+> Sale of the Year', we'll turn it into an evergreen."* The ban on "sale"
+> above applies in full again, to every new brief. See process doc §C.8.3.
 
 
 > "Instead of hiking prices like everyone else — we made a better call."

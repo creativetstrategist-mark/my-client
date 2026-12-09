@@ -519,7 +519,7 @@ Set on creation. `Concept Name` is the title property.
 | `Category` | select | `Net New` · `Iteration` · `Adaptation`. A TrendTrack rewrite is `Adaptation`. |
 | `Status` | status | Start at `Not started`. |
 | `Strategist` | select | `Claude` when the routine authors it. |
-| `Specialty` | text | Free text. `Generalist` is the common value. **Holiday Sale briefs take `Holiday Sale`** — the strategist's call, 2026-11-23, on NK963-964 (§C.8.1). **From 2026-12-02, new briefs take `Biggest Sale of the Year`** (§C.8.2). **Sharpener briefs always take the same Specialty as the knife briefs** (strategist, 2026-12-09). |
+| `Specialty` | text | Free text. `Generalist` is the common value. **Holiday Sale briefs take `Holiday Sale`** — the strategist's call, 2026-11-23, on NK963-964 (§C.8.1). **From 2026-12-02, new briefs take `Biggest Sale of the Year`** (§C.8.2). **Sharpener briefs always take the same Specialty as the knife briefs** (strategist, 2026-12-09). **Back to `Generalist` from 2026-12-09** (evergreen, §C.8.3). |
 | `Content` | text | **Always `AI VO`.** See D.1.2 — this is the default for every brief this routine writes. |
 | `Landing Page` | select | `PDP` · `Offer Page` · `6 Reasons - General` · `6 Reasons - Outdoor` · `6 Reasons - Sharpener` · `6 Reasons - Santoku` |
 | `Date` | date | Brief date. |
@@ -1448,6 +1448,29 @@ NK907-916 keep "Black Friday". The 🎄 CHRISTMAS SUBTITLES callout rule is
 unchanged (optional, at most one brief per batch). It lasts until the
 strategist says evergreen; then everything reverts as listed at the end of
 §C.8.1.
+
+
+### C.8.3 Back to evergreen — 2026-12-09
+
+Ruled by the strategist on 2026-12-09: *"No more 'Biggest Sale of the Year',
+we'll turn it into an evergreen."* The seasonal run (Black Friday → Holiday
+Sale → Biggest Sale of the Year) is over, and everything reverts as listed at
+the end of §C.8.1:
+
+- **approved-copy's ban on "sale" returns in full.** No "sale", no
+  "discount", no sale name of any kind in the VO or on screen. The offer is a
+  mechanic: B2G2 on the knives, 40% OFF + 2 FREE DISCS on the sharpener.
+- **`Specialty` is `Generalist`**, on knife and sharpener briefs alike.
+- **`event` in the name is `Evergreen`.**
+- **The concept name drops the season**: `<Concept> - <Product>`.
+- **No seasonal supers, and no 🎄 CHRISTMAS SUBTITLES callout.**
+- The guards that were never seasonal stay: no invented deadline, no price on
+  screen, no percentage beyond a real offer.
+
+**NK1145** (Family Kitchen, Rolling Sharpener) was created hours before the
+ruling and was converted the same day, as the strategist asked. Briefs already
+in production keep their season unless the strategist says otherwise:
+NK1083-1085 stay "Biggest Sale of the Year", NK963-1082 "Holiday Sale".
 
 ---
 

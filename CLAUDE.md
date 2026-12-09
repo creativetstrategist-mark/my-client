@@ -41,15 +41,16 @@ Full detail: `brand-pack/01-brand/product-catalog.md`. Persona docs:
 
 ## Universal copy rules (apply to every rewrite, every product)
 
-- **Current season: Biggest Sale of the Year** (since 2026-12-02, replacing
-  "Holiday Sale"; until the strategist says we are back to evergreen). Every
-  new brief is themed "Biggest Sale of the Year" from the first hook to the
-  close: Specialty `Biggest Sale of the Year` (the same Specialty on
-  Rolling Sharpener briefs as on knife briefs, always), supers `BIGGEST SALE OF THE
-  YEAR`, naming event `Christmas`, same B2G2 offer, no delivery promise, and no
-  other sale superlative. The 🎄 CHRISTMAS SUBTITLES callout (from NK958) is
-  optional: only once in a while, at most one brief per batch. Full rules:
-  process doc §C.8.2 (on top of §C.8.1).
+- **Current season: Evergreen** (since 2026-12-09, when the strategist retired
+  "Biggest Sale of the Year"; Holiday Sale and Black Friday are over too). New
+  briefs carry no sale theme: never "sale" or "discount" in the copy
+  (approved-copy), no seasonal supers, and the concept name carries no season
+  tag. Specialty `Generalist` on knife and Rolling Sharpener briefs alike
+  (the sharpener always takes the knives' Specialty), naming event
+  `Evergreen`. Offers are unchanged: B2G2 on the knives, 40% OFF + 2 FREE
+  DISCS on the sharpener. The 🎄 CHRISTMAS SUBTITLES callout went with the
+  season. Briefs already written keep their season. History: process doc
+  §C.8 to §C.8.3.
 
 - **No spec-sheet jargon, ever**: no alloy codes, HRC/Rockwell numbers,
   "edge retention," "blade geometry," mm/gram specs. Say the plain material
