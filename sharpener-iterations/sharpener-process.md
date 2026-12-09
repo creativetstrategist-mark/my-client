@@ -124,17 +124,23 @@ Before writing, check both:
    this play made, plus the ones Andy made by hand before it existed.
 2. **Notion.** Rolling Knife Sharpener pages whose Concept Name contains the
    source ID: `(<ID>) - Sharpener` or `| Sharpener (<ID>)`.
-3. **The source's family.** Look up the source's iterations and its parent
-   (Concept Names containing `(<ID>)`, and the ID the source's own name
-   carries). If one of them already has a sharpener version, or a sharpener
-   page tells the same story without an ID in its name (NK264), ask Mark
-   before writing. He skipped NK168 this way on 2026-12-02 (its child NK651
-   was already NK1096). Winners Mark skipped are listed in the ledger.
+3. **The source's family.** Look up the source's iterations, its parent, and
+   its siblings: the same concept made for other products, with the same
+   Concept Name, date and strategist (NK401 Feather, NK402 Santoku and NK403
+   Blackout are one "Your Lucky Day"). Search Concept Names containing `(<ID>)`
+   and the source's own Concept Name, and check the ID the source's own name
+   carries. Also look for a sharpener page that tells the same story without an
+   ID in its name (NK264). Winners Mark skipped are listed in the ledger.
 
-**A winner that already has a sharpener version is skipped** (Mark,
-2026-12-02: "Skip it once already applied"). Tell Mark, with the link. There
-is no override keyword: two sharpener versions of one winner would compete for
-the same test.
+**A used concept is skipped without asking** (Mark, 2026-12-02: "Skip it once
+already applied"; 2026-12-09: "skip if those concepts are already used"). It is
+used when the winner, its parent, its child, a sibling or the same story
+already has a sharpener version (NK168 → NK651's NK1096, NK719 → NK300's
+NK690, NKFD046 → NKEOFY005's NK1097, NK401 → NK402's NK691). Tell Mark, with
+the link to the existing version. Ask Mark only when the overlap is borderline:
+a shared label or premise over a different story (NK174 against NK284, which
+Mark had written). There is no override keyword: two sharpener versions of one
+concept would compete for the same test.
 
 **Mark's tracker.** Mark keeps the winners lined up for this play in
 `Knife to Rolling Knife Sharpener iterations`
@@ -554,3 +560,4 @@ like a clean one.
 | 2026-12-02 | `NK174` (read as `Sharpener NK174`; editor "Faddy", which is Fahad on the Editor list, named by Mark when asked) | NK1098 "Return Hunters (NK174) - Sharpener", DANA, created and fetched back. The next-ID re-check found no clash. Gate PASS, 36% of the source's 4-word runs kept, length 104%. The offer Super row starts 59% through the body; the winner's offer line was at 54%. NK174 passed all three dedup checks. Its H1 cut's captions match the brief word for word. The next-ID lookup hit Notion's shared SQL quota again, so the max came from the In Progress view, and a search found no NK1098. Mark's tracker row set to Iterated with code NK1098 on his say-so |
 | 2026-12-07 | `NK184` (read as `Sharpener NK184`) | Skipped by the ledger rule, nothing created. NK184 is already on the sharpener as Andy's NK689 "What if \| Sharpener (NK184)" (editor Umar), listed under Made by hand. NK184 has no row in Mark's tracker, so nothing there to update |
 | 2026-12-09 | `NK759` (read as `Sharpener NK759`) | Skipped by the ledger rule, nothing created. NK759 is already on the sharpener as Andy's NK1054 "Return Lunatic Female Whisper (NK759) - Sharpener" (editor Umar), and its parent NK578 as NK765. NK759 has no row in Mark's tracker, so nothing there to update |
+| 2026-12-09 | Mark: "I will give you least of the winning concepts we have, skip if those concepts are already used", then `NK402 NK651 NK578 NK401 NK719 NK624` | All six skipped as already used, nothing created: NK402 is NK691, NK651 is NK1096, NK578 is NK765, NK719 is NK690 (via its parent NK300), NK624 is NK764, and NK401 is the Feather version of NK402's "Your Lucky Day" concept, so it is used through NK691 (ledger row added). §3 now names siblings (the same concept for another product) as part of the family, and a used concept is skipped without asking; Mark is asked only when the overlap is borderline. Tracker untouched: the NK719 (Already Used) and NK651 (Iterated) rows were already right, and the other four have no rows |
