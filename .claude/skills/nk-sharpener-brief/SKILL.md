@@ -1,6 +1,6 @@
 ---
 name: nk-sharpener-brief
-description: Write NorthernKnife Rolling Knife Sharpener video briefs from TrendTrack inspo and publish them to the Notion Evergreen Video database, using the knife routine's process (same template, naming convention, copy rules and originality gate) with the sharpener's own product facts, offer and DANA persona. Use for the daily sharpener routine, or whenever someone hands over an inspo ad, link or script and asks for a sharpener script, sharpener brief or "a sharpener version".
+description: Write NorthernKnife Rolling Knife Sharpener video briefs from TrendTrack inspo and publish them to the Notion Evergreen Video database, using the knife routine's process (same template, naming convention, copy rules and originality gate) with the sharpener's own product facts, offer and DANA persona. On demand only: use when the strategist calls for sharpener briefs ("run the sharpener briefs", "give me 3 sharpener briefs"), or hands over an inspo ad, link or script and asks for a sharpener script, sharpener brief or "a sharpener version". Never on a schedule.
 ---
 
 # NK sharpener brief
@@ -13,14 +13,20 @@ per product from each ad; with one product, each ad becomes exactly one
 Notion page. Never split an ad into several briefs, and never brief an ad that
 is already in the ledger. The 3 hooks are variants inside that one brief.
 
+**On demand only.** There is no scheduled task. Work starts when the
+strategist calls for it and covers only what was asked for; never start a run,
+or a second batch, on your own.
+
 Two modes:
 
-- **Daily mode** (the scheduled task): pick **3** unused inspo ads yourself and
-  write 3 briefs, one per ad. Nobody is there to answer questions, so every
-  decision that needs the strategist goes in the report instead.
-- **Hand-off mode** (someone gives you an inspo link or script in chat): write
-  one brief from it, and ask the strategist the questions daily mode would
-  defer (editor, anything unclear).
+- **Batch mode** (the strategist calls for sharpener briefs without giving an
+  ad): pick unused inspo ads yourself, as many as were asked for (**3** if no
+  number was given), and write one brief per ad.
+- **Hand-off mode** (the strategist gives you an inspo link or script): write
+  one brief from it.
+
+In both, the strategist is in the chat: ask for the editor (Step 8) and about
+anything unclear rather than guessing.
 
 ## Step 0 — get on the branch and sync the shared rules
 
@@ -76,9 +82,10 @@ newest sharpener brief this routine created. Compare the block order with
 structure, follow the live page and add a dated line to
 `sharpener/brief-process.md` §6.
 
-## Step 4 — pick the inspo (daily mode)
+## Step 4 — pick the inspo (batch mode)
 
-Go through these TrendTrack boards in order until you have 3 usable ads. Read
+Go through these TrendTrack boards in order until you have as many usable ads
+as were asked for (3 if no number was given). Read
 them, never move, add or remove their items (two of them are shared boards).
 
 | # | Board | id | Notes |
@@ -101,7 +108,7 @@ them, never move, add or remove their items (two of them are shared boards).
 - `create_ad_share_link` for each ad you keep. That `/share/ad/` link is the
   AD INSPO embed: it must play without a login (knife §D0 step 4).
 
-**Fewer than 3 usable?** Write what there is and say so. Never pad with a spent
+**Fewer usable ads than asked for?** Write what there is and say so. Never pad with a spent
 or non-English ad.
 
 ## Step 5 — write each brief
@@ -167,9 +174,11 @@ Short, in this order:
 
 1. **Briefs**: per brief — Creative ID, concept, Notion link, inspo advertiser
    and share link, runtime, offer position (%), voice.
-2. **Editor shortlist** per brief, with runtime (`brief-process.md` §5). Every
-   page is waiting on this: Editor empty, `EDITOR` in the names, Status
-   `Not started`.
+2. **Editor shortlist** per brief, with runtime (`brief-process.md` §5), and
+   ask the strategist to pick. Pages are created with Editor empty, `EDITOR`
+   in the names and Status `Not started`; once the strategist answers, set
+   `Editor`, put the name in every naming string (targeted edits, never
+   `replace_all_matches`), and set `Status` to `Ready for visuals`.
 3. **Tag sheet** per brief (nk-ad-naming format: each judgement value and the
    line that justifies it).
 4. **Refused claims** per source, one line each.
@@ -183,7 +192,4 @@ Short, in this order:
   say if it was already used.
 - If the link would need a login (Frame.io project links), ask for a public
   one (knife §D0 step 4).
-- Ask the strategist for the editor with the shortlist; once he answers, set
-  `Editor`, put the name in every naming string, and set `Status` to
-  `Ready for visuals`.
 - `Strategist` is the person handing it over (usually `Mark`), not `Claude`.

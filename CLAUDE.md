@@ -1,6 +1,6 @@
 # NorthernKnife — Rolling Knife Sharpener video-brief routine
 
-This branch (`claude/nifty-wright-phkcx9`) powers a daily automated job for
+This branch (`claude/nifty-wright-phkcx9`) powers an **on-demand** job for
 **one product only: the Rolling Knife Sharpener**. It pulls inspo ads from
 TrendTrack, writes them up as sharpener video scripts, and publishes each one
 as a production-ready brief in the Notion Evergreen Video database.
@@ -74,13 +74,17 @@ branch's: read the "Current season" line of its `CLAUDE.md`
 - **Every inspo link must play without a login.** Use the TrendTrack
   `/share/ad/` link.
 
-## The daily routine
+## How it runs: on demand only
 
-A scheduled task fires once a day in a fresh session. It runs the skill in
-daily mode:
+**There is no scheduled task, and there must not be one.** Work starts only
+when the strategist calls for it, and covers only what was asked for. Never
+start a run, a second batch, or a schedule on your own.
+
+When called (skill batch mode; 3 briefs if no number is given):
 
 1. Sync the shared rules from the knife branch.
-2. Pick **3** unused English video ads (boards in the order the skill lists).
+2. Pick as many unused English video ads as were asked for (boards in the
+   order the skill lists).
 3. Write one sharpener brief per ad and check it against the gates.
 4. Create each page in the Notion Evergreen Video database
    (`collection://2cf4ac62-7aac-81a8-86bf-000b96778943`), matching the
@@ -89,6 +93,11 @@ daily mode:
 5. Append the ads to `sharpener/processed-inspo-log.md`, commit and push to
    `claude/nifty-wright-phkcx9`.
 6. Report: links, editor shortlist, tag sheets, refused claims, open questions.
+   Ask for the editors; once they are named, set them on the pages and in the
+   names, and set Status `Ready for visuals`.
+
+Given a specific inspo ad, link or script instead, write one brief from it
+(skill hand-off mode).
 
 **If the Notion or TrendTrack connector is not available in a run, say so
 explicitly** rather than skipping delivery or reporting nothing to do.

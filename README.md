@@ -1,6 +1,6 @@
 # NorthernKnife — Rolling Knife Sharpener video-brief routine
 
-Daily automated job: pull inspo ads from TrendTrack, write them up as video
+On-demand job (no schedule): pull inspo ads from TrendTrack, write them up as video
 scripts for the **Rolling Knife Sharpener**, and publish each one as a
 production-ready brief in the Notion Evergreen Video database.
 
@@ -32,8 +32,13 @@ to `claude/vibrant-hopper-xg9l5l`. Each run copies them fresh from that branch
 before writing anything, so a new season, editor or copy ruling reaches the
 sharpener briefs the same day. They are never edited on this branch.
 
-## Running it by hand
+## Running it
 
-Paste an inspo link or script into a session on this branch and ask for a
-sharpener brief. The skill's hand-off mode writes one brief and asks for the
-editor.
+Nothing runs on its own. In a session on this branch:
+
+- **"Run the sharpener briefs"** (optionally with a number, 3 by default):
+  picks that many unused inspo ads and writes one brief per ad.
+- **Paste an inspo link or script** and ask for a sharpener brief: writes one
+  brief from it.
+
+Either way it creates the Notion pages, then asks for the editors.

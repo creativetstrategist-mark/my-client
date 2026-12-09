@@ -86,8 +86,8 @@ strategist confirms they apply to it. Never a review count or a star rating.
      claim; use it instead);
    - serrated knives, scissors, or anything that is not a straight-edge knife.
 5. **No endorsements** (§C.5): no chefs, butchers, "the pros", or a named
-   authority — unless the strategist writes the character himself (Andy's
-   "Butcher Rates Every Sharpener" is his, not a template).
+   authority — unless the strategist writes the character in (Andy's
+   "Butcher Rates Every Sharpener" is Andy's own, not a template).
 6. **Never the word "Japanese".** Two older briefs (NK695, NK1097) label the
    15° side "for Japanese knives"; NK1145 dropped it, and this routine
    follows NK1145. Name the angle, not an origin. *Open question for the

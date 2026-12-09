@@ -94,7 +94,7 @@ table (knife §D0).
 | `Offer` | `40% + Free Gifts` |
 | `Category` | `Net New` (the naming string says `Adapt` + `Src-<Brand>`, knife §D.3) |
 | `Status` | `Not started` (no editor yet — see §5) |
-| `Strategist` | `Claude` (the routine authors it). When the strategist hands a brief over in chat, use his name instead, as on NK1145. |
+| `Strategist` | `Claude` (the routine authors it). When the strategist hands a brief over in chat, use that person's name instead, as on NK1145. |
 | `Specialty` | **the same Specialty the knife briefs take** (strategist, 2026-12-09). `Generalist` while evergreen. |
 | `Content` | `AI VO` |
 | `Landing Page` | `6 Reasons - Sharpener` |
@@ -135,12 +135,15 @@ page after creating it and check the HOOK and BODY tables are intact.
 
 ## 5. Editor
 
-The editor is the strategist's call, asked every batch (knife §D.1.1). A
-scheduled run cannot ask, so it takes the documented "not reachable" path:
+The editor is the strategist's call, asked every batch (knife §D.1.1). Runs
+are on demand, so the strategist is in the chat: create the pages with
 **`Editor` empty, `EDITOR` in every naming string, `Status` = `Not started`**,
-and a shortlist in the run report with each brief's runtime next to it:
+then ask, giving this shortlist with each brief's runtime next to it. Once the
+editors are named, set `Editor`, put the name in every naming string, and set
+`Status` to `Ready for visuals`. If no answer comes, leave the pages as they
+are and say they are waiting on it.
 
-1. **Waheed** — the sharpener line's regular editor (8 of his first 11 briefs).
+1. **Waheed** — the sharpener line's regular editor (edited 8 of the first 11 sharpener briefs).
    Unrestricted runtime.
 2. **Hasnain, Umar** — the strategist's performance picks (knife §D.1.1 rule 5).
 3. Others by runtime: **Onyeka caps at 72s, Hammad at 90s**. Never Huzaifa.
@@ -162,3 +165,7 @@ dated, newest last.
 - **2026-12-09** — Strategist: one inspo concept = one creative brief. Written
   into the top of this file; replaces the knife routine's one-brief-per-product
   multiplication for the sharpener.
+- **2026-12-09** — Strategist: the routine is **on demand only**. The daily
+  scheduled task was deleted the day it was made; runs start only when the
+  strategist calls for them. Volume is whatever is asked for per call, 3 if
+  no number is given. §5 now asks for the editor in the chat.
