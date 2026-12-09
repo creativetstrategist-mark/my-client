@@ -44,7 +44,8 @@ Full detail: `brand-pack/01-brand/product-catalog.md`. Persona docs:
 - **Current season: Biggest Sale of the Year** (since 2026-12-02, replacing
   "Holiday Sale"; until the strategist says we are back to evergreen). Every
   new brief is themed "Biggest Sale of the Year" from the first hook to the
-  close: Specialty `Biggest Sale of the Year`, supers `BIGGEST SALE OF THE
+  close: Specialty `Biggest Sale of the Year` (the same Specialty on
+  Rolling Sharpener briefs as on knife briefs, always), supers `BIGGEST SALE OF THE
   YEAR`, naming event `Christmas`, same B2G2 offer, no delivery promise, and no
   other sale superlative. The 🎄 CHRISTMAS SUBTITLES callout (from NK958) is
   optional: only once in a while, at most one brief per batch. Full rules:

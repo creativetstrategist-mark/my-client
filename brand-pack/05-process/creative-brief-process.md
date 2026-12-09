@@ -519,7 +519,7 @@ Set on creation. `Concept Name` is the title property.
 | `Category` | select | `Net New` · `Iteration` · `Adaptation`. A TrendTrack rewrite is `Adaptation`. |
 | `Status` | status | Start at `Not started`. |
 | `Strategist` | select | `Claude` when the routine authors it. |
-| `Specialty` | text | Free text. `Generalist` is the common value. **Holiday Sale briefs take `Holiday Sale`** — the strategist's call, 2026-11-23, on NK963-964 (§C.8.1). **From 2026-12-02, new briefs take `Biggest Sale of the Year`** (§C.8.2). |
+| `Specialty` | text | Free text. `Generalist` is the common value. **Holiday Sale briefs take `Holiday Sale`** — the strategist's call, 2026-11-23, on NK963-964 (§C.8.1). **From 2026-12-02, new briefs take `Biggest Sale of the Year`** (§C.8.2). **Sharpener briefs always take the same Specialty as the knife briefs** (strategist, 2026-12-09). |
 | `Content` | text | **Always `AI VO`.** See D.1.2 — this is the default for every brief this routine writes. |
 | `Landing Page` | select | `PDP` · `Offer Page` · `6 Reasons - General` · `6 Reasons - Outdoor` · `6 Reasons - Sharpener` · `6 Reasons - Santoku` |
 | `Date` | date | Brief date. |
@@ -1426,7 +1426,7 @@ place of "Holiday Sale":
 | | |
 |---|---|
 | `Concept Name` | `<Concept> Biggest Sale of the Year - <Product>`; for an iteration, `<Concept> Biggest Sale of the Year (<parent>) - <Product>`, e.g. *Worth it Biggest Sale of the Year (NKEOFY005) - Feather* (NK1083) |
-| `Specialty` | **`Biggest Sale of the Year`** |
+| `Specialty` | **`Biggest Sale of the Year`**, on every product: **the Rolling Sharpener takes the same Specialty as the knives** (strategist 2026-12-09: *"Always use the same 'specialty' of knives to sharpeners"*; first applied on NK1145) |
 | Supers | **`BIGGEST SALE OF THE YEAR`** on every hook, `BIGGEST SALE OF THE YEAR · BUY 2, GET 2 FREE` on the offer line |
 | `event` in the name | **`Christmas`** — the vocabulary has no "Biggest Sale" value; never invent one |
 | `Offer` | unchanged — B2G2 |
