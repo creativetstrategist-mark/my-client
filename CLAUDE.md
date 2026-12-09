@@ -97,6 +97,9 @@ say so explicitly rather than silently skipping delivery.
 ## Notion page fields (every brief, daily routine and mashups)
 
 - **Strategist is always `Mark`.**
+- **Status is always `Ready for visuals`** when a page is added to Notion
+  (daily routine and on-demand briefs alike). Don't move back a page the
+  team has already advanced past it.
 - **Always ask whether the concept is Evergreen or a seasonal promotion**
   before writing an on-demand brief (mashups, rewrites the user asks for).
   The unattended daily routine can't ask, so it writes Evergreen.

@@ -175,7 +175,7 @@ Never invoke any skill during this process unless the user says so.
 | Category / Iteration checkbox | `Net New` / unchecked for a mashup. |
 | Specialty | `Generalist` |
 | Content | `AI VO` (or `AI VO Whisper`, `AI VO Texan`, `Text Over` as the brief needs) |
-| Status | `Not started` (the team moves it to "Assigned to Editor"). |
+| Status | **Always `Ready for visuals`** on every page Claude creates. Never move back a page the team has already advanced (e.g. "Assigned to Editor", "Ready to edit"). |
 | Editor | **Ask the user every time.** Set the property and use the name in the naming slot. |
 | Date | Today. |
 | Landing Page | From the source pages; Blackout and Feather use `6 Reasons - General`, Santoku uses `6 Reasons - Santoku` (naming slot `6r-Santoku`). |
