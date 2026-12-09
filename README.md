@@ -1,41 +1,39 @@
-# NorthernKnife — daily ad-rewriting routine
+# NorthernKnife — Rolling Knife Sharpener video-brief routine
 
-Daily automated job: pull winning ad inspiration from TrendTrack, rewrite it for
-NorthernKnife's three focus products, and publish the results as
-production-ready briefs in the Notion Video Brief Database.
+Daily automated job: pull inspo ads from TrendTrack, write them up as video
+scripts for the **Rolling Knife Sharpener**, and publish each one as a
+production-ready brief in the Notion Evergreen Video database.
 
-Brand: [NorthernKnife](https://northernknife.com/) — hand-forged,
-Viking-inspired knives.
+It reuses the knife routine on branch `claude/vibrant-hopper-xg9l5l` (same
+template, naming convention, copy rules and originality gate) with the
+sharpener's own product facts, offer and persona.
 
 ## Layout
 
 ```
-brand-pack/                       creative reference library
-  START-HERE.md                   entry point — read this first
-  01-brand/product-catalog.md     the 3 focus products + never-violate rules
-  02-personas/                    JOHN, MIKE, SARAH, VANCE
-  03-copy/approved-copy.md        house proof stack, offer language, hooks
-  04-winning-briefs/              two real briefs + the winners index
-  05-process/                     THE most important file (see below)
-daily-ad-rewrites/
-  processed-inspo-log.md          dedup ledger — check before picking inspo
-CLAUDE.md                         operating instructions for the routine
+.claude/skills/
+  nk-sharpener-brief/SKILL.md     THE workflow: what every run does, step by step
+  nk-ad-naming/                   naming convention (synced from the knife branch)
+sharpener/                        owned by this branch
+  product.md                      facts, offer, hard rules, collision sources
+  brief-process.md                changes from the knife process, Notion page, drift log
+  dana-persona.md                 the DANA avatar
+  reference-brief-nk1145.md       the page to reproduce
+  processed-inspo-log.md          dedup ledger
+brand-pack/                       knife routine's library (synced, never edited here)
+daily-ad-rewrites/                knife routine's ledger (synced, read for collisions)
+CLAUDE.md                         operating instructions
 ```
 
-**Start at `brand-pack/START-HERE.md`.** The single most important file is
-`brand-pack/05-process/creative-brief-process.md` — Section C is the copy-voice
-rulebook, Section D/D0 is the exact live Notion brief template, Section F is the
-originality gate.
+## How it stays in step with the knife routine
 
-## Two standing rules
+`brand-pack/`, `.claude/skills/nk-ad-naming/` and `daily-ad-rewrites/` belong
+to `claude/vibrant-hopper-xg9l5l`. Each run copies them fresh from that branch
+before writing anything, so a new season, editor or copy ruling reaches the
+sharpener briefs the same day. They are never edited on this branch.
 
-1. **Where a document conflicts with the real shipped ad corpus, the corpus
-   wins.** The known conflicts are catalogued in the process doc §C.6.
-2. **The live Notion template beats the transcription in §D.** It is edited
-   faster than this repo. Diff before every batch; drift history is §C.7.
+## Running it by hand
 
-## Provenance
-
-The library was transcribed from the live Notion workspace **NK Creative
-Strategy Lab** on 2026-09-10. Every file records its Notion source IDs at the
-bottom so a stale page can be re-pulled.
+Paste an inspo link or script into a session on this branch and ask for a
+sharpener brief. The skill's hand-off mode writes one brief and asks for the
+editor.
