@@ -65,6 +65,10 @@ Full detail: `brand-pack/01-brand/product-catalog.md`. Persona docs:
   offers exist: B2G2, B1G1, the % tiers — never invent one.
 - **Never reuse the identical offer paragraph across product versions** in
   the same batch.
+- **Every inspo link on a brief must be publicly viewable from Notion**
+  (strategist, 2026-12-09): no login needed to watch it. TrendTrack
+  `/share/ad/` links are the default; a Frame.io project/view link needs a
+  public share link instead. Process doc §D0, AD INSPO step.
 
 ## Where things live
 

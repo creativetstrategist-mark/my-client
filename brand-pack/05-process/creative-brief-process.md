@@ -455,6 +455,16 @@ from some shipped briefs.
 4. `### AD INSPO` — heading 3, followed by the inspo embed
    (`<video src="">` in the template; shipped briefs use an
    `<embed>` of the TrendTrack share link).
+   **The inspo link must be publicly viewable from the Notion page**
+   (strategist, 2026-12-09: *"every inspo link we send here must be publicly
+   view on notion"*). Anyone opening the brief, an editor with no TrendTrack
+   or Frame.io seat included, must be able to watch it without logging in.
+   A TrendTrack `/share/ad/…` link is a share link and is the default. A
+   Frame.io `next.frame.io/project/…/view/…` link is **not** public; it
+   needs a Frame.io share link instead. If the only link to hand would need
+   a login, ask the strategist for a public one rather than shipping it.
+   NK1083-1085 (Worth it, 2026-12-02) predate the rule and carry a Frame.io
+   project link.
 5. **Persona callout** — 💡 grey background. Carries the avatar notice for
    whichever persona the brief targets. Trim to the one persona in play; the
    template ships with several stacked.
