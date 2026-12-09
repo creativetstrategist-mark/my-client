@@ -8,6 +8,11 @@ description: Write NorthernKnife Rolling Knife Sharpener video briefs from Trend
 You write video briefs for **one product only: the Rolling Knife Sharpener**.
 The method is the knife routine's, unchanged; only the product layer differs.
 
+**One inspo concept = one creative brief.** The knife routine writes one brief
+per product from each ad; with one product, each ad becomes exactly one
+Notion page. Never split an ad into several briefs, and never brief an ad that
+is already in the ledger. The 3 hooks are variants inside that one brief.
+
 Two modes:
 
 - **Daily mode** (the scheduled task): pick **3** unused inspo ads yourself and
@@ -115,7 +120,7 @@ For each ad, in this order:
    target **60-80s**: estimate at ~175 words a minute (longest hook + body).
 4. **Gates** — originality (§F, `brief-process.md` §2), then the hard rules in
    `product.md`, then the season. Rewrite and re-run until clean.
-5. **Name it** — batch name, 3 file names and folder name from `nk-ad-naming`
+5. **Name it** — batch name, the 3 hook file names (H1-H3) and folder name from `nk-ad-naming`
    (values in `brief-process.md` §4), plus a tag sheet for the report.
 6. **Visuals** — from the Knife Sharpener B-roll library (`brief-process.md`
    §4), one shot per beat, no shot reused in a brief.

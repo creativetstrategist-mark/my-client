@@ -54,6 +54,9 @@ branch's: read the "Current season" line of its `CLAUDE.md`
 
 ## Hard rules (the full list is in `sharpener/product.md`)
 
+- **One inspo concept = one creative brief.** Each inspo ad becomes exactly
+  one Notion page (the knife routine's one-brief-per-product step does not
+  apply). Never split an ad into several briefs; never reuse a logged ad.
 - **Sharpener only.** Never write a knife brief here, never show or name one of
   our knives in a sharpener brief (the knife on screen is a plain kitchen
   knife), and never use the knife B2G2 offer.

@@ -12,6 +12,14 @@ Order of authority when two sources disagree:
 3. This file and `sharpener/product.md` for anything sharpener-specific.
 4. The knife process doc for everything else.
 
+**One inspo concept = one creative brief** (strategist, 2026-12-09). The knife
+routine turns each inspo ad into one brief per focus product; the sharpener
+is one product, so each inspo ad becomes exactly **one** Notion page. Never
+split an ad into several briefs (no second version with another voice,
+avatar, hook set or demo), and never write a brief from an ad already in
+`sharpener/processed-inspo-log.md`. A run's brief count is its inspo count.
+The 3 hooks (H1-H3) are variants inside that one brief, not separate briefs.
+
 ---
 
 ## 1. Copy voice (knife §C)
@@ -151,3 +159,6 @@ dated, newest last.
   side (NK695 and NK1097 say it, NK1145 does not — routine avoids it);
   (b) do free returns / free shipping apply to the sharpener (routine leaves
   them out); (c) daily volume — set to 3 briefs a run.
+- **2026-12-09** — Strategist: one inspo concept = one creative brief. Written
+  into the top of this file; replaces the knife routine's one-brief-per-product
+  multiplication for the sharpener.
