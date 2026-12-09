@@ -41,4 +41,5 @@ Nothing runs on its own. In a session on this branch:
 - **Paste an inspo link or script** and ask for a sharpener brief: writes one
   brief from it.
 
-Either way it creates the Notion pages, then asks for the editors.
+Either way it shows you the script and asks which editor takes it **before**
+creating anything in Notion; the page is created once you name the editor.

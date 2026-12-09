@@ -25,8 +25,8 @@ Two modes:
 - **Hand-off mode** (the strategist gives you an inspo link or script): write
   one brief from it.
 
-In both, the strategist is in the chat: ask for the editor (Step 8) and about
-anything unclear rather than guessing.
+In both, the strategist is in the chat: ask for the editor **before creating
+any page** (Step 6), and ask about anything unclear rather than guessing.
 
 ## Step 0 — get on the branch and sync the shared rules
 
@@ -135,7 +135,26 @@ For each ad, in this order:
 Then check the run as a batch (`brief-process.md` §3): no repeated offer
 paragraph, hook-tactic set, demo, or structure on more than 2 briefs.
 
-## Step 6 — create the pages
+## Step 6 — ask for the editor, then wait (nothing goes to Notion yet)
+
+**The editor is asked before any page is created** (strategist, 2026-12-09).
+Once every brief has passed the gates, post one message with, per brief:
+
+- concept, inspo advertiser and share link;
+- the full script: the 3 hooks and the BODY lines, with the supers, so the
+  strategist reads what will go on the page;
+- runtime, offer position (%), voice;
+- the **editor shortlist** with that runtime next to it (`brief-process.md` §5).
+
+Then ask which editor takes each brief, as the last paragraph of the message,
+and **stop**. Do not create pages, take Creative IDs, or write the ledger
+before the answer. If the strategist asks for script changes instead, make
+them, re-run the gates, and ask again. If no answer comes, nothing is created:
+say the briefs are waiting on the editor (the drafts live only in this chat).
+If the strategist leaves the choice open ("any", "leave it empty"), create the
+page with `Editor` empty, `EDITOR` in the names and `Status` = `Not started`.
+
+## Step 7 — create the pages (after the editor is named)
 
 1. **Creative IDs** — knife §D.2: right before creating, find the top of the
    series with SQL on `collection://2cf4ac62-7aac-81a8-86bf-000b96778943`
@@ -145,15 +164,16 @@ paragraph, hook-tactic set, demo, or structure on more than 2 briefs.
    IDs.
 2. **Create** with `notion-create-pages`, parent
    `data_source_id: 2cf4ac62-7aac-81a8-86bf-000b96778943`, icon 📽️, the
-   properties in `brief-process.md` §4, and the content block for block as in
-   the reference page.
+   properties in `brief-process.md` §4 (`Editor` = the strategist's pick,
+   `Status` = `Ready for visuals`), the editor's name in every naming string,
+   and the content block for block as in the reference page.
 3. **Re-fetch every page.** Confirm the properties, the 3 file names, and that
    the HOOK and BODY tables are intact. Fix with targeted edits, never
    `replace_all_matches`.
 4. **Re-check the IDs** after creating. On a collision, move **your own** pages
    (Creative ID property, 4 naming strings, folder name).
 
-## Step 7 — log, commit, push
+## Step 8 — log, commit, push
 
 Append one row per ad to `sharpener/processed-inspo-log.md` (format in that
 file), then:
@@ -168,23 +188,20 @@ Retry a failed push up to 4 times with backoff. If it is rejected because the
 remote moved, `git pull --no-rebase origin claude/nifty-wright-phkcx9`, then
 push again. Push nowhere else.
 
-## Step 8 — report
+## Step 9 — report
 
-Short, in this order:
+Short, in this order (the script was already shown in Step 6; do not repeat it):
 
-1. **Briefs**: per brief — Creative ID, concept, Notion link, inspo advertiser
-   and share link, runtime, offer position (%), voice.
-2. **Editor shortlist** per brief, with runtime (`brief-process.md` §5), and
-   ask the strategist to pick. Pages are created with Editor empty, `EDITOR`
-   in the names and Status `Not started`; once the strategist answers, set
-   `Editor`, put the name in every naming string (targeted edits, never
-   `replace_all_matches`), and set `Status` to `Ready for visuals`.
-3. **Tag sheet** per brief (nk-ad-naming format: each judgement value and the
+1. **Briefs**: per brief — Creative ID, concept, Notion link, editor, status.
+2. **Tag sheet** per brief (nk-ad-naming format: each judgement value and the
    line that justifies it).
-4. **Refused claims** per source, one line each.
-5. **Skipped ads** and why; whether the shared rules were synced and what
-   changed; any SQL/connector problem.
-6. **Open questions** for the strategist (`brief-process.md` §6).
+3. **Refused claims** per source, one line each.
+4. **Skipped ads** and why; whether the shared rules were synced and what
+   changed; any SQL/connector problem; any Creative ID that moved.
+5. **Open questions** for the strategist (`brief-process.md` §6).
+
+If the strategist later changes an editor, set `Editor` and put the new name in
+every naming string (targeted edits, never `replace_all_matches`).
 
 ## Hand-off mode differences
 

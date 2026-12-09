@@ -93,19 +93,19 @@ table (knife §D0).
 | `Avatar` | `DANA - KNIFE SHARPENER` (SARAH only for a gift-led source, see persona file) |
 | `Offer` | `40% + Free Gifts` |
 | `Category` | `Net New` (the naming string says `Adapt` + `Src-<Brand>`, knife §D.3) |
-| `Status` | `Not started` (no editor yet — see §5) |
+| `Status` | `Ready for visuals` (the editor is named before the page is created — see §5) |
 | `Strategist` | `Claude` (the routine authors it). When the strategist hands a brief over in chat, use that person's name instead, as on NK1145. |
 | `Specialty` | **the same Specialty the knife briefs take** (strategist, 2026-12-09). `Generalist` while evergreen. |
 | `Content` | `AI VO` |
 | `Landing Page` | `6 Reasons - Sharpener` |
 | `Date` | the run date |
-| `Editor` | empty |
+| `Editor` | the strategist's pick (§5) |
 | `Iteration`, `German 🇩🇪` | unchecked |
 | icon | 📽️ |
 
 **Naming strings** come from `.claude/skills/nk-ad-naming/` — `type AI-VO`,
 `product Rolling Sharpener`, `avatar DANA`, `offer 40%+Gifts`,
-`strategist Claude`, `editor EDITOR`, `lp 6r-Sharpener`, `market Mkt-All`,
+`strategist Claude`, `editor` = the editor's name, `lp 6r-Sharpener`, `market Mkt-All`,
 `event` per the season, `category Adapt` with `Src-<Brand>` from the
 vocabulary or `Src-Other-<Brand>` (no spaces), `creator Cre-None`,
 `Len-TBD`. Judgement fields per the skill, with the tag sheet in the run
@@ -135,13 +135,14 @@ page after creating it and check the HOOK and BODY tables are intact.
 
 ## 5. Editor
 
-The editor is the strategist's call, asked every batch (knife §D.1.1). Runs
-are on demand, so the strategist is in the chat: create the pages with
-**`Editor` empty, `EDITOR` in every naming string, `Status` = `Not started`**,
-then ask, giving this shortlist with each brief's runtime next to it. Once the
-editors are named, set `Editor`, put the name in every naming string, and set
-`Status` to `Ready for visuals`. If no answer comes, leave the pages as they
-are and say they are waiting on it.
+The editor is the strategist's call, asked every run (knife §D.1.1), and
+**asked before anything goes into Notion** (strategist, 2026-12-09). Once the
+briefs pass the gates, show the strategist each script with its runtime and
+this shortlist, ask which editor takes each brief, and wait. Then create the
+pages with **`Editor` set, the name in every naming string, and `Status` =
+`Ready for visuals`**. No answer means no page: say the briefs are waiting on
+the editor. If the strategist leaves it open, create with `Editor` empty,
+`EDITOR` in the names and `Status` = `Not started`.
 
 1. **Waheed** — the sharpener line's regular editor (edited 8 of the first 11 sharpener briefs).
    Unrestricted runtime.
@@ -175,3 +176,8 @@ dated, newest last.
   the same Evergreen Video database, often minutes apart (NK1153-1154 were
   taken while NK1155 was being written): re-check the top Creative ID right
   before creating, not only at the start of the run.
+- **2026-12-09** — Strategist: **ask for the editor before placing the brief
+  on Notion.** The routine now shows the script and the editor shortlist,
+  waits for the pick, and only then creates the page, with the editor set and
+  Status `Ready for visuals` (it used to create the page with Editor empty and
+  ask afterwards). Skill Step 6, §4 and §5 updated.

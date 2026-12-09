@@ -86,15 +86,18 @@ When called (skill batch mode; 3 briefs if no number is given):
 2. Pick as many unused English video ads as were asked for (boards in the
    order the skill lists).
 3. Write one sharpener brief per ad and check it against the gates.
-4. Create each page in the Notion Evergreen Video database
+4. **Ask for the editor before anything goes into Notion.** Show the
+   strategist each script with its runtime and the editor shortlist, ask which
+   editor takes each brief, and wait for the answer. No page, Creative ID or
+   ledger row before it.
+5. Create each page in the Notion Evergreen Video database
    (`collection://2cf4ac62-7aac-81a8-86bf-000b96778943`), matching the
-   reference page. Strategist `Claude`, Editor empty, `EDITOR` in the names,
-   Status `Not started`.
-5. Append the ads to `sharpener/processed-inspo-log.md`, commit and push to
+   reference page, with the named editor on the page and in every naming
+   string, and Status `Ready for visuals`. Strategist `Claude` (or the person
+   handing the ad over).
+6. Append the ads to `sharpener/processed-inspo-log.md`, commit and push to
    `claude/nifty-wright-phkcx9`.
-6. Report: links, editor shortlist, tag sheets, refused claims, open questions.
-   Ask for the editors; once they are named, set them on the pages and in the
-   names, and set Status `Ready for visuals`.
+7. Report: links, tag sheets, refused claims, open questions.
 
 Given a specific inspo ad, link or script instead, write one brief from it
 (skill hand-off mode).
