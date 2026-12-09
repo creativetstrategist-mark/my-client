@@ -84,7 +84,7 @@ factual error. Do not build briefs around these.
 |---|---|
 | RAGNAR Tiger Cleaver | **NOT full tang.** 10-inch, **leather** sheath. |
 | LOKI Reaper | Opener notched **in the blade**. **No curved tip.** |
-| Rolling Sharpener | Separate line. **Never** reference knives, knife names, grilling or BBQ. |
+| Rolling Sharpener | Separate line. **Never** reference knives, knife names, grilling or BBQ. **No sharpener scripts in this workflow** (strategist, 2026-12-09); NK1145-1146 were the last. |
 
 Brand-level claims ("147,000+ customers") work on any product.
 

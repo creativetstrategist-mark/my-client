@@ -39,6 +39,10 @@ explicitly asks:
 Full detail: `brand-pack/01-brand/product-catalog.md`. Persona docs:
 `brand-pack/02-personas/`.
 
+**No Rolling Sharpener scripts in this workflow** (strategist, 2026-12-09: *"No
+more sharpener script here"*). NK1145 and NK1146 were the last. If a sharpener
+script comes in, check with the strategist before writing it.
+
 ## Universal copy rules (apply to every rewrite, every product)
 
 - **Current season: Evergreen** (since 2026-12-09, when the strategist retired
