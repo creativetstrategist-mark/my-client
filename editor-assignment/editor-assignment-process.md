@@ -6503,6 +6503,134 @@ reasons attached.
 **Recorded plainly rather than padded.** The useful content of a run like this is the new
 technique, not a manufactured list of concerns.
 
+## 🚨 2026-12-09 (second run): two counts in one day, and the best originality documentation in the file
+
+Two of Mark's, gate-clean, both to Hammad, both already `Generalist` — net-new Rolling
+Sharpener concepts, both adapted from **HexClad** sources on TrendTrack:
+
+| Brief | Source | Shape |
+|---|---|---|
+| NK1145 Family Kitchen | A HexClad pan-set ad, a mom's testimonial | `Str-Testimonial`, female VO |
+| NK1146 Paper Test Review | A HexClad cookware review (*"100% worth the investment"*) | `Str-Listicle`, male VO, demo-led |
+
+No due day named, nothing threaded.
+
+### 🚨 The customer count: 147,000 here, "Over 150,000" three hours earlier
+
+Both of these carry, in a red callout: **"147,000 customers."**
+
+The three briefs assigned earlier **the same day** (NK1142–NK1144) carry: *"Customer count
+is **'Over 150,000'** (newest figure, from NK1138)."*
+
+**Same day, same strategist, two different counts — and the earlier batch is the one
+claiming to be newest.** One of the two is stale and this play cannot tell which, so it
+goes to Mark rather than being guessed at. The count is named in the 12-01 ruling as still
+reported, so it is in scope.
+
+📌 **The useful observation: yesterday's provenance citation is exactly what makes this
+visible.** On 12-02 the same reversion happened and was only detectable by comparing two
+batches by hand. Here one side says which brief its figure came from, so the conflict
+surfaces as a contradiction rather than as drift. **The mechanism worked; the number still
+needs settling.** If 150,000 supersedes, these two need updating before the VO is cut.
+
+### ⚠️ `Category` says Net New; the Batch name says `Adapt` and `Src-HexClad`
+
+Both briefs: `Category` = **`Net New`**, Batch name = **`\_Adapt\_`**, with
+**`Src-HexClad`** and a whole callout describing what transferred from the source.
+
+**The token is right and the property is wrong** — these are adaptations. This is a
+recurrence of the 11-23 NK964 mismatch, **same source (HexClad), same direction**. Minor,
+but it is now twice from the same origin, which suggests the property is set from a
+template that does not carry the Adapt case.
+
+### ✅ The "What transferred, and what could not" callout is the best originality documentation here
+
+Both briefs open with the source's shape **beat by beat**, then the swaps, then — the part
+that matters — **what could not transfer, with the reason for each**:
+
+> *"**What could not:** 'free from forever chemicals', 'PTFE-free' and 'safe for the whole
+> family' (**health claims**), soap and the dishwasher (**care**), metal-utensil safe,
+> scratch resistant and stay-cool handles (**claims we do not hold**), '**professional
+> cookware**' (an implied pro endorsement; 'a sharpening workshop at home' is his own
+> feeling), and 'save when you buy the set' (the offer is 40% OFF + 2 FREE DISCS). **Kept:
+> the lifetime warranty, which is ours.**"*
+
+📌 **The parenthetical on "professional cookware" is the subtlest line-drawing in the
+corpus**: it separates a **banned endorsement claim** from a **permissible subjective
+impression** of the same idea, and keeps the second. That is the distinction the 12-02
+endorsement rule needed in order to be usable rather than just prohibitive.
+
+### ✅ Claims capped by citation to prior briefs
+
+> *"**Claims are capped at what the sharpener briefs already hold**: sharp again 'in a few
+> minutes' (**NK664 says about a minute, NK953 under 5 minutes**) and no skill needed
+> (**NK953**)."*
+
+**A brief bounding its own claims against named earlier briefs.** Every accuracy guard
+until now stated a rule; this one states a ceiling and cites where the ceiling came from,
+so the next writer can check it rather than re-deciding. New, and the most portable idea
+in this run.
+
+### ✅ A claim reserved for another concept, enforced by banning the word
+
+> NK1146: *"**Collision guard:** the 'worth it' verdict belongs to **NK1097** 'Worth it
+> (NKEOFY005) - Sharpener' and **NK599** 'Worth The Money - Sharpener'. This concept leads
+> with the tests, and **the copy never says 'worth'**."*
+
+And the copy honours it — H1 is *"it **earned its spot** on my counter in one night"*.
+
+**A new guard shape.** Earlier collision guards fenced off *footage* (NK1093's fifteen
+IDs) and then *one editor's own briefs* (NK1143/NK1144 this morning). This one fences off
+a **claim**, assigns it to two named concepts, and enforces the boundary with a single
+banned word. Cheap to check and impossible to misread.
+
+### ✅ Same-day siblings fenced at line level, and the source's own history tracked
+
+- NK1146: *"Do not pull lines from **NK1145** (Family Kitchen, **today's other HexClad
+  sharpener brief**)"*, plus NK1097, NK599, NK953, NK664.
+- NK1145: *"**This share link already fed NK913-915** (the 3 knives, Black Friday,
+  2026-11-16). This is the first sharpener cut from it, and **every line is new**."*
+
+So the same TrendTrack link is tracked across three weeks and two product lines, with the
+earlier use named and the originality claim stated explicitly. That is `CLAUDE.md`'s *"the
+mechanic transfers, the words never do"* with an audit trail.
+
+### ✅ Two smaller craft items
+
+1. **The library's demographic gap, named with its consequence**: *"The library is **hands
+   and men only**, so the mom and family moments are stock ('Clip of…')."* The brief does
+   not ask for shots the bank cannot supply; it says where to go instead.
+2. **A notation rule separating screen text from filenames**: *"Grit on screen is written
+   '**400 GRIT**', never '#400'. Some shot names use '#': **that is only the library
+   label.**"* Same class as NK1141's Bjorn-utility filename test — the brief distinguishing
+   what the editor reads from what the viewer sees.
+
+### ✅ The knife/sharpener fence now names the contaminating shots
+
+> *"Use a plain supermarket kitchen knife in every demo. Never show or name our knives, and
+> **skip any library shot that shows one (the Valhalla shots, for example)**. No grilling,
+> no BBQ."*
+
+The positioning overlap closed on 12-02 is now enforced down to named shots.
+
+### ⚠️ Both briefs ban "Japanese" outright, which is stricter than the ruling
+
+Both red callouts say *"Never 'Japanese'"*. Mark's 12-02 ruling is that the ban is scoped
+to our knives and that *"fifteen degrees for Japanese knives, twenty for Western"* is
+**approved copy on sharpener briefs**.
+
+**No conflict in practice** — neither brief contains an angle line, so nothing is lost. A
+brief may be stricter than the rule. **Recorded only so a later reader does not read these
+as the ruling being reversed.**
+
+### ✅ Both briefs state their own offer position, and both check out
+
+NK1145: *"Offer at about 77% (`Off-Late`), 3 beats after it."* NK1146: *"Offer at about 70%
+(`Off-Mid`), 3 beats after it."* Verified against the body tables: both correct. **Evergreen
+is banned hard in both** — *"Never 'sale' or 'discount', in the VO or on screen, and no
+seasonal supers"*, with the offer framed as a mechanic — which is the written-in fix for
+the *"discount"* break that reached an editor on 12-02.
+
 ## Run history
 
 ¹ Out-of-scope rows are **not counted here**, per the hard rule — the column
@@ -6574,3 +6702,4 @@ a malformed row). See *What "never touch" covers*.
 | 2026-12-02 | **4** | — | — | 0 | **Fifth run of the day, on *"assign task"*.** Four of Andy's, gate-clean, queue empty, four editors: NK1066 → **Naveed**, NK1067 → **Onyeka**, NK1075 → **Hammad**, NK1090 → **Hasnain**. **First sweep where the `Specialty` step did something**: NK1075 arrived blank and was set to `Generalist` before posting. **Fetched first**, per the fourth run's lesson — no new rulings had landed. 🎯 **The structural finding: the queue is a backlog, not a stream.** NK1066/NK1067 were written **11-30** and NK1075 **12-01**; Mark's Biggest-Sale rules were written into his own briefs **12-02**. So **a rule written into a brief reaches only briefs written after it**, and everything already in the pipeline keeps arriving against the older rules — here for three days. That generalises this morning's same-day collision on NK1088: it is **queue depth**, not same-day timing, and the only fix is a rule written somewhere Andy reads before writing rather than in Mark's own callouts. 🚨 **NK1067 (11-30) breaks the 12-02 rules four times in one script**: *"Northern Knife's **best deal of the year**"*, *"**Up to 67% off**"*, *"Literally the **best price of the year**"*, *"the only thing evaporating is not the **discount**"* — a superlative twice, a percentage with *"up to"*, and the banned word. **NK1090 (today, 11:14) has one more**: *"just **the best deal I've ever found**"*. 📌 **One honest mitigation, because it changes whose call it is**: NK1090's line is **in the persona's voice** (the wife venting in a testimonial read), not brand voice, and Mark's ban reads as a ban on the brand's own superlatives — put to him that way rather than reported as a flat break. 🚨 ***"Free returns." written fresh on NK1075***, the exact phrase **cut from the fix list and re-recorded out of NK1094 this morning by name**; NK1075 predates that by a day — the same backlog effect on the claim with the clearest paper trail (the accepted claim is *"free shipping"*, not this). Also NK1075: *"Over a hundred thousand customers"*, the **fifth brief today** on the superseded count, and *"Thirty days to send it back"*, the fifth 30-day wording. ⚠️ **Two briefs today name two different best sellers**: NK1094's locked script says *"the classic LOKI Viking Knife… our **most popular** knife"*, NK1075 says *"the LOKI Blackout, **our best seller**"* — `CLAUDE.md` makes the Blackout the remake of the #1-selling Viking, so NK1075 has it backwards, and NK964's own callout already guards it. ⚠️ **Blackout scarcity again**: NK1066 H3 *"one of the **rarest** knives you can own"* — limited runs belong to the Feather; named in the 12-01 ruling as still reported. ✅ **The AppLovin footage gap is closed** — the NK1058 flag of 11-30 is answered: **every** Visual cell on NK1066 (nine) and NK1067 (eleven) is a food-cutting clip, per the platform rule. Nothing further owed. ✅ **Three craft items worth copying**: **NK1067's ordered trim list for the 60s cap** (*"if the cut lands over 55 s, cut these lines **in this order and nothing else**… **Never add words**"*) — the method for `Ite-Length`, and the second line it sacrifices is one of the banned superlatives; **NK1075 operationalises the originality gate for an adaptation** (*"every word is ours. **Do not lift anything from the Coolina video**"* plus an upload check, which is `CLAUDE.md`'s *"the mechanic transfers, the words never do"* as an instruction and a gate) with an equally concrete voice spec (old Norwegian forge hand, two named ElevenLabs routes, *"Re-record anything that comes out American"*); and **NK1090's upload check tests the one thing the concept depends on** (*"The tone flips on every BUT, **you can hear it without watching**"*) — a check on the mechanic rather than a checklist of house rules. ✅ **Two rulings visibly working, nothing flagged**: NK1075 carries **three accepted claims** (*"copper bolster"*, *"tiger-striped blade"*, *"rosewood and copper in the handle"*) and none was reported, and **`bottle opener tip` in an NK1075 Visual cell was not flagged** per this morning's correction. 🆕 **`Src-Coolina` is a new source token** — the first naming a competitor as the source in the Batch name itself. |
 | 2026-12-07 | **3** | — | — | 0 | **Run on *"assign task"*; the last flip completed 12-09 after a restart (see below).** Three of Mark's, gate-clean, queue empty, all to **Hammad**, all already `Generalist`: NK1139 (Blackout, MIKE), NK1140 (Feather, JOHN), NK1141 (Santoku, JOHN) — a mashup of **NK222**'s story frame and **NK133**'s engine, both winners. Fetched first; no rulings had landed. ⚠️ **The worker restarted between NK1140's flip and NK1141's, and the half-state lasted two days** — all three posted, two flipped, NK1141 left at `Ready to edit` until the next go signal. Recovered by the procedure in this file unchanged: **re-query, finish the flip, never re-post** (a query confirmed exactly one flip was owed). 📌 **First long-lived instance, and the safe failure held**: the Slack post had already gone, so **Hammad had the brief the whole time** and only the queue state was stale. The risk in this state is a later sweep double-posting, which the re-query is what prevents — so: on any restart mid-sweep, re-query before acting, however long ago the sweep was. 🎯 **This batch closes four long-running items, each by a rule written into the brief**: **the bestseller fact** (NK1139: *"the **all-black remake of the LOKI Viking Knife — our number one seller**"*, fixing the NK1075-vs-NK1094 contradiction of 12-02); **Blackout/Santoku scarcity** (NK1141: *"**No limited-drop, restock or sold-out lines. Those are Feather facts**"* — the guard with its reason — while NK1140 states the permitted Feather facts exactly); **the Feather pattern-origin leak** (NK1140: *"**Never describe how the Feather's pattern is made**"*); and ***"free returns"*** (all three: *"No 'free returns'"*). 📌 **The Feather one matters for its form**: every earlier attempt banned words and the error came back as a synonym — this bans **the class**, and the copy honours it (*"the feather design running the full length of the steel"*). **Ban the claim, not the vocabulary.** ✅ **The customer count is simply absent from all three** — after five briefs on 12-02 carrying the superseded 100,000, the fix is that the ads do not need the number. ✅ **Footage specification is the highest in this log**: every Visual cell is a Frame.io link, the library is named per product, reused NK133/NK222 clips are linked individually with *"Swap any reused clip that shows a Feather"*, and **the gaps are declared** (*"Not in the bank:… The linked clips stand in for them"*) — the **inverse of the 12-02 problem** where three briefs called the Visual column deliberately open while it was full. ✅ **Guards with reasons and checks where they are needed**: *"Never show a bottle opener in the blade (**that's the LOKI Reaper**)"* plus *"Check that the opener shown is the one in the handle"*; a **filename-level library test** on NK1141 (*"don't use any clip whose name says 'Bjorn utility' or just 'Bjorn knife'"*, where earlier briefs only said to skip them); *"Do not generate new AI footage without asking Mark or Andy first"*; and **offer placement meets the rule on all three** (~75–77%, three beats after). ⚠️ **One real error: NK1141's close puts the dragon on the handle** (*"if it doesn't live up to the dragon on the handle"*) while the same brief says *"sculpted in brass on the **bolster**"* three times — one line, cheap to fix before the VO. ⚠️ **The persona paste has been trimmed but trimmed wrong**: NK1140/NK1141 are **JOHN**, and the paste now carries SARAH, MIKE and DON-OPPORTUNIST without JOHN. Harmless, because each brief states its own persona direction in the instruction block, better than the paste ever did — 📌 **so the paste could go entirely**. That is the suggestion, not another report of the duplicate `DON`. 📌 **Standing decision: stop flagging the 30-day returns claim.** All three state it in Mark's own words, on at least seven briefs across two weeks; per the 12-02 rule (find the string in a brief he wrote this week before flagging it) **it is house copy and is not reported again**. A *different* returns claim, or "free returns", would still be reportable — and the briefs now ban the latter themselves. |
 | 2026-12-09 | **3** | — | — | 0 | **Run on *"Assign task"*.** Three of Mark's, gate-clean, queue empty, all to **Hammad**, all already `Generalist`: NK1142 (Feather), NK1143 (Santoku), NK1144 (Blackout) — a mashup of **NK759**'s whisper and pacing with **NK402**'s price objection (*"Well, it's your lucky day"*). New `Content` value **`AI VO Whisper`**: one female whispered voice for every line, the customer's included, *"a touch flatter, with a clear break on 'Well'"*. Fetched first; no rulings had landed. 🆕 **The customer count moved again, and this time it carries its source**: *"Over 150,000 (newest figure, **from NK1138**)"*. The sequence here is **100,000 → 147,000 (12-02) → Over 150,000**. 📌 **The provenance is the fix** — on 12-02 the afternoon batch reverted the morning's figure because nothing said which was current; these name the figure, call it newest, and cite where it came from. Recorded so no later run reports an older number as correct. 🆕 **A FULL SCRIPT block after the tables** — the whole VO in order as continuous prose, which for a single-voice read is right: the editor generates **one continuous track** instead of stitching twelve clips and matching the whisper across them. **Worth copying into any single-VO brief**; the one risk is a line later changed in only one of the two places. 🆕 **The deliverable count stated outright**: *"**This brief is 3 assets.** Cut the body once, then export 3 versions with the 3 hooks"* — exactly what NK1087's four-hooks-against-three-file-names confusion needed. 🆕 **A new guard class: editor-level anti-repetition, by brief ID.** NK1143: *"**Make it look different from NK1141 (also Hammad)**: no hook opens on the same first shot"*; NK1144 the same against NK1139, **plus music** (*"Not the rock bed from NK1139"*). Every collision guard here until now was about footage shared across concepts; this is about **one editor's consecutive briefs on the same product** — a risk only the person assigning work can see, now written into the brief. ✅ **Last run's one error is not repeated**: NK1141 put the dragon *"on the handle"*; NK1143 says *"sculpted in brass on the **bolster**"* four times, NK1144 once, and every Santoku visual cell agrees. Corrected without being raised. ✅ **Brass, on a mashup whose source ships copper** — NK402's delivered VO says *"copper bolster"* (accepted on 12-01, so not flaggable either way) and all three say **brass**: Mark corrected the source rather than inheriting it. ✅ **Library cross-contamination now named on two banks** (*"Don't swap in any clip named 'Bjorn utility'…"*; *"**The Blackout bank holds some Feather clips**, so check any swap shows the Blackout"*) — worth adding for the Feather bank if it has the same problem. ✅ **The standing guard set is all present**: the opener in the handle with its reason, the Feather pattern-origin class ban, no *"Japanese"*, **no sold-out line for Blackout or Santoku**, no *"free returns"*, no review counts, B2G2 buyer's choice, every cutting shot steak, no new AI footage without asking — and **Evergreen enforced at the footage level** (*"NK759's four-knives shot has a Black Friday sticker, so use it only if there's a version without one"*), with the **offer at ~70–73% and three beats after on all three**. ⚠️ **The only thing to report: the persona paste still omits JOHN** on the JOHN brief (third instance, after NK1140/NK1141). Costs nothing, since each brief states its own direction better than the paste did — **same suggestion, not a new finding: the paste could go**. 📌 **Two consecutive batches with nothing to flag, and that is the finding**: across six briefs on 12-07 and 12-09 there were no claim flags, no accuracy errors, no contradictions, no count problem and no footage ambiguity. The guards that took two months to accumulate are now in the briefs themselves, per product and per row, with their reasons attached. **Recorded plainly rather than padded** — the useful content of such a run is the new technique, not a manufactured list of concerns. |
+| 2026-12-09 | **2** | — | — | 0 | **Second run of the day, on *"assign task"*.** Two of Mark's, gate-clean, queue empty, both to **Hammad**, both already `Generalist`: NK1145 (Family Kitchen) and NK1146 (Paper Test Review) — net-new Rolling Sharpener concepts, both adapted from **HexClad** sources. Fetched first; no rulings had landed. 🚨 **Headline: two customer counts in one day.** Both carry *"**147,000 customers**"* in a red callout, while NK1142–NK1144, assigned three hours earlier by the same strategist, carry *"**Over 150,000** (newest figure, from NK1138)"*. One is stale and this play cannot tell which, so it goes to Mark rather than being guessed. 📌 **The useful part: yesterday's provenance citation is what makes this visible** — on 12-02 the same reversion was only detectable by comparing batches by hand; here one side names its source, so the conflict surfaces as a contradiction rather than drift. **The mechanism worked; the number still needs settling**, and if 150,000 supersedes these two need updating before the VO is cut. ⚠️ **`Category` says `Net New` while the Batch name says `Adapt` with `Src-HexClad`** and a whole callout on what transferred — **the token is right and the property is wrong**, a recurrence of the 11-23 NK964 mismatch from the **same source and in the same direction**, which suggests a template that does not carry the Adapt case. ✅ **The "What transferred, and what could not" callouts are the best originality documentation in this file**: the source's shape beat by beat, the swaps, and **what could not transfer with a reason for each** (health claims, care claims, claims we do not hold, the offer). 📌 **The subtlest line in the corpus is the parenthetical on *"professional cookware"***: *"(an implied pro endorsement; 'a sharpening workshop at home' is **his own feeling**)"* — separating a banned endorsement from a permissible subjective impression of the same idea and keeping the second, which is what the 12-02 endorsement rule needed to be usable rather than merely prohibitive. ✅ **Claims capped by citation**: *"Claims are capped at what the sharpener briefs already hold: 'in a few minutes' (**NK664 says about a minute, NK953 under 5 minutes**)"* — a brief bounding its own claims against named earlier briefs, stating a ceiling and where it came from. **New, and the most portable idea here.** ✅ **A new guard shape: a claim reserved for another concept, enforced by banning the word** — NK1146: *"the 'worth it' verdict belongs to **NK1097** and **NK599**… the copy **never says 'worth'**"*, honoured by H1's *"earned its spot"*. Earlier collision guards fenced footage, then one editor's own briefs; this fences a **claim**. ✅ **Same-day siblings fenced at line level** (*"Do not pull lines from NK1145, today's other HexClad sharpener brief"*) and **the source's own history tracked** (*"This share link already fed NK913-915… This is the first sharpener cut from it, and every line is new"*) — `CLAUDE.md`'s *"the mechanic transfers, the words never do"* with an audit trail. ✅ Two craft items: **the library's demographic gap named with its consequence** (*"hands and men only, so the mom and family moments are stock"*) and **a notation rule separating screen text from filenames** (*"'400 GRIT', never '#400'… the '#' is only the library label"*). ✅ **The knife/sharpener fence now names the contaminating shots** (*"skip any library shot that shows one (the Valhalla shots, for example)"*). ⚠️ **Both ban *"Japanese"* outright, stricter than the 12-02 ruling** (which approves the angle line on sharpener briefs) — **no conflict in practice**, since neither has an angle line; recorded only so a later reader does not read it as the ruling being reversed. ✅ **Both state their own offer position and both check out** (~77% `Off-Late`, ~70% `Off-Mid`, three beats after), and **Evergreen is banned hard in both** (*"Never 'sale' or 'discount', in the VO or on screen"*, the offer as a mechanic) — the written-in fix for the *"discount"* break that reached an editor on 12-02. |
