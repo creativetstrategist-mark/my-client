@@ -71,6 +71,10 @@ script comes in, check with the strategist before writing it.
   offers exist: B2G2, B1G1, the % tiers — never invent one.
 - **Never reuse the identical offer paragraph across product versions** in
   the same batch.
+- **Ask the strategist who edits a brief before drafting it** (strategist,
+  2026-12-09: *"You haven't ask me first who's the editor"*). At the start of
+  every new script, and before each sibling batch, the editor question comes
+  first, not after the page is built.
 - **Every inspo link on a brief must be publicly viewable from Notion**
   (strategist, 2026-12-09): no login needed to watch it. TrendTrack
   `/share/ad/` links are the default; a Frame.io project/view link needs a
