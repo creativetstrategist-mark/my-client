@@ -6631,6 +6631,88 @@ is banned hard in both** — *"Never 'sale' or 'discount', in the VO or on scree
 seasonal supers"*, with the offer framed as a mechanic — which is the written-in fix for
 the *"discount"* break that reached an editor on 12-02.
 
+## ✅ 2026-12-09 (third run, on *"Check again"*): one brief, and the cleanest claims boundary yet
+
+One of Mark's, gate-clean, to Hammad, already `Generalist`: **NK1147 "3 Months In -
+Sharpener"**, created half an hour after the empty sweep above. Net-new sharpener concept,
+adapted from a **Parisa Wang handbag ad told by its founder**.
+
+🆕 **New source token: `Src-Other-ParisaWang`.** The convention now extends to
+`Other-` plus the brand name, for a source outside the usual set (HexClad, Coolina).
+
+### ✅ The strongest statement of the claims boundary in this file
+
+The *"what could not transfer"* list is the longest yet — the 7 prototypes, 6 months of
+development, *"months of developing and testing materials"*, *"sold out almost
+instantly"*, *"you asked, we heard you"*, the Leather Working Group certification,
+full-grain leather, *"luxury"*, and *"here's how it's holding up"* — and it ends with the
+principle:
+
+> *"**We hold none of the founder's development story, so none of it appears.**"*
+
+📌 **That is the cleanest formulation of the originality gate in the corpus.** The
+source's credibility rested on facts the brand does not have, so the whole beat is dropped
+rather than imitated with substitutes. Earlier briefs listed banned words; this one names
+*why the beat cannot exist here at all*.
+
+### ✅ A habit is not a claim, and the brief says which is which
+
+The red callout pre-empts the reading where a first-person detail is heard as a product
+claim:
+
+> *"No durability claims beyond the lifetime warranty: never 'holding up', 'still like
+> new' or 'lasts forever'. **'Still on my counter' is about her using it, not about
+> wear.**"*
+> *"No time-saved claims beyond 'a few minutes'. **'Every week' and '3 months' are her
+> habits, not product claims.**"*
+
+**This is the same move as yesterday's *"a sharpening workshop at home is his own
+feeling"***, now applied to time and wear. The pattern is worth naming: **a testimonial
+detail is not a claim, and the brief states the line so the editor and the reviewer read
+it the same way.** It also keeps copy that a blunter rule would have deleted.
+
+### ✅ The speaker swap is named outright
+
+> *"**The speaker changes:** the founder becomes a buyer (DANA), and her 3 months with the
+> sample becomes the buyer's own 3 months with the sharpener."*
+
+That is the NK999-era *who is speaking* question answered inside the brief, before anyone
+has to ask it of a delivered cut.
+
+### ✅ A collision guard that names the mechanic, not just the ID
+
+> *"Do not pull lines from NK1145 or NK1146 (today's other sharpener briefs), **NK534 'I
+> Ignored This For A Year' (the other time-based sharpener hook)**, NK1097, NK1056 or
+> NK953."*
+
+Earlier guards listed IDs; this one says **why** NK534 collides — both concepts are built
+on elapsed time. A guard that carries its reason survives the next person who does not
+remember what NK534 was.
+
+### ✅ Two smaller things
+
+- **The library gap now drives a shot-type decision**, not just stock sourcing: *"**Keep
+  this one on hands**: the voice is a woman and the library is hands and men only."*
+- **A continuity instruction tied to the copy's own list**: *"**Knife by knife:** on the
+  chef's knife, paring knife, long slicer and 'the old one' lines, show a different plain
+  knife each time."*
+
+Offer at about 75% with three beats after, Evergreen banned hard, the knife/sharpener fence
+naming its contaminating shots (now the Tiger Cleaver shots too), grit written `400 GRIT`,
+never *"free returns"*, no invented deadline.
+
+### ⚠️ Two carried items, neither new
+
+1. **The customer count.** NK1147 says **147,000**, like NK1145/NK1146. So the sharpener
+   line is consistent on 147,000 and the three whisper briefs of the same day say *"Over
+   150,000 (newest figure, from NK1138)"*. **It is now three against three, with only the
+   150,000 side citing a source.** That does not settle it — provenance is an argument, not
+   a majority — and it stays Mark's call. Noted only because a third brief has now landed
+   on 147,000.
+2. **`Category` = `Net New` while the Batch name says `Adapt`** with a source token and a
+   whole transfer callout. **Third instance in two days**, now from a third different
+   source, which confirms it is the template rather than the source.
+
 ## Run history
 
 ¹ Out-of-scope rows are **not counted here**, per the hard rule — the column
@@ -6704,3 +6786,4 @@ a malformed row). See *What "never touch" covers*.
 | 2026-12-09 | **3** | — | — | 0 | **Run on *"Assign task"*.** Three of Mark's, gate-clean, queue empty, all to **Hammad**, all already `Generalist`: NK1142 (Feather), NK1143 (Santoku), NK1144 (Blackout) — a mashup of **NK759**'s whisper and pacing with **NK402**'s price objection (*"Well, it's your lucky day"*). New `Content` value **`AI VO Whisper`**: one female whispered voice for every line, the customer's included, *"a touch flatter, with a clear break on 'Well'"*. Fetched first; no rulings had landed. 🆕 **The customer count moved again, and this time it carries its source**: *"Over 150,000 (newest figure, **from NK1138**)"*. The sequence here is **100,000 → 147,000 (12-02) → Over 150,000**. 📌 **The provenance is the fix** — on 12-02 the afternoon batch reverted the morning's figure because nothing said which was current; these name the figure, call it newest, and cite where it came from. Recorded so no later run reports an older number as correct. 🆕 **A FULL SCRIPT block after the tables** — the whole VO in order as continuous prose, which for a single-voice read is right: the editor generates **one continuous track** instead of stitching twelve clips and matching the whisper across them. **Worth copying into any single-VO brief**; the one risk is a line later changed in only one of the two places. 🆕 **The deliverable count stated outright**: *"**This brief is 3 assets.** Cut the body once, then export 3 versions with the 3 hooks"* — exactly what NK1087's four-hooks-against-three-file-names confusion needed. 🆕 **A new guard class: editor-level anti-repetition, by brief ID.** NK1143: *"**Make it look different from NK1141 (also Hammad)**: no hook opens on the same first shot"*; NK1144 the same against NK1139, **plus music** (*"Not the rock bed from NK1139"*). Every collision guard here until now was about footage shared across concepts; this is about **one editor's consecutive briefs on the same product** — a risk only the person assigning work can see, now written into the brief. ✅ **Last run's one error is not repeated**: NK1141 put the dragon *"on the handle"*; NK1143 says *"sculpted in brass on the **bolster**"* four times, NK1144 once, and every Santoku visual cell agrees. Corrected without being raised. ✅ **Brass, on a mashup whose source ships copper** — NK402's delivered VO says *"copper bolster"* (accepted on 12-01, so not flaggable either way) and all three say **brass**: Mark corrected the source rather than inheriting it. ✅ **Library cross-contamination now named on two banks** (*"Don't swap in any clip named 'Bjorn utility'…"*; *"**The Blackout bank holds some Feather clips**, so check any swap shows the Blackout"*) — worth adding for the Feather bank if it has the same problem. ✅ **The standing guard set is all present**: the opener in the handle with its reason, the Feather pattern-origin class ban, no *"Japanese"*, **no sold-out line for Blackout or Santoku**, no *"free returns"*, no review counts, B2G2 buyer's choice, every cutting shot steak, no new AI footage without asking — and **Evergreen enforced at the footage level** (*"NK759's four-knives shot has a Black Friday sticker, so use it only if there's a version without one"*), with the **offer at ~70–73% and three beats after on all three**. ⚠️ **The only thing to report: the persona paste still omits JOHN** on the JOHN brief (third instance, after NK1140/NK1141). Costs nothing, since each brief states its own direction better than the paste did — **same suggestion, not a new finding: the paste could go**. 📌 **Two consecutive batches with nothing to flag, and that is the finding**: across six briefs on 12-07 and 12-09 there were no claim flags, no accuracy errors, no contradictions, no count problem and no footage ambiguity. The guards that took two months to accumulate are now in the briefs themselves, per product and per row, with their reasons attached. **Recorded plainly rather than padded** — the useful content of such a run is the new technique, not a manufactured list of concerns. |
 | 2026-12-09 | **2** | — | — | 0 | **Second run of the day, on *"assign task"*.** Two of Mark's, gate-clean, queue empty, both to **Hammad**, both already `Generalist`: NK1145 (Family Kitchen) and NK1146 (Paper Test Review) — net-new Rolling Sharpener concepts, both adapted from **HexClad** sources. Fetched first; no rulings had landed. 🚨 **Headline: two customer counts in one day.** Both carry *"**147,000 customers**"* in a red callout, while NK1142–NK1144, assigned three hours earlier by the same strategist, carry *"**Over 150,000** (newest figure, from NK1138)"*. One is stale and this play cannot tell which, so it goes to Mark rather than being guessed. 📌 **The useful part: yesterday's provenance citation is what makes this visible** — on 12-02 the same reversion was only detectable by comparing batches by hand; here one side names its source, so the conflict surfaces as a contradiction rather than drift. **The mechanism worked; the number still needs settling**, and if 150,000 supersedes these two need updating before the VO is cut. ⚠️ **`Category` says `Net New` while the Batch name says `Adapt` with `Src-HexClad`** and a whole callout on what transferred — **the token is right and the property is wrong**, a recurrence of the 11-23 NK964 mismatch from the **same source and in the same direction**, which suggests a template that does not carry the Adapt case. ✅ **The "What transferred, and what could not" callouts are the best originality documentation in this file**: the source's shape beat by beat, the swaps, and **what could not transfer with a reason for each** (health claims, care claims, claims we do not hold, the offer). 📌 **The subtlest line in the corpus is the parenthetical on *"professional cookware"***: *"(an implied pro endorsement; 'a sharpening workshop at home' is **his own feeling**)"* — separating a banned endorsement from a permissible subjective impression of the same idea and keeping the second, which is what the 12-02 endorsement rule needed to be usable rather than merely prohibitive. ✅ **Claims capped by citation**: *"Claims are capped at what the sharpener briefs already hold: 'in a few minutes' (**NK664 says about a minute, NK953 under 5 minutes**)"* — a brief bounding its own claims against named earlier briefs, stating a ceiling and where it came from. **New, and the most portable idea here.** ✅ **A new guard shape: a claim reserved for another concept, enforced by banning the word** — NK1146: *"the 'worth it' verdict belongs to **NK1097** and **NK599**… the copy **never says 'worth'**"*, honoured by H1's *"earned its spot"*. Earlier collision guards fenced footage, then one editor's own briefs; this fences a **claim**. ✅ **Same-day siblings fenced at line level** (*"Do not pull lines from NK1145, today's other HexClad sharpener brief"*) and **the source's own history tracked** (*"This share link already fed NK913-915… This is the first sharpener cut from it, and every line is new"*) — `CLAUDE.md`'s *"the mechanic transfers, the words never do"* with an audit trail. ✅ Two craft items: **the library's demographic gap named with its consequence** (*"hands and men only, so the mom and family moments are stock"*) and **a notation rule separating screen text from filenames** (*"'400 GRIT', never '#400'… the '#' is only the library label"*). ✅ **The knife/sharpener fence now names the contaminating shots** (*"skip any library shot that shows one (the Valhalla shots, for example)"*). ⚠️ **Both ban *"Japanese"* outright, stricter than the 12-02 ruling** (which approves the angle line on sharpener briefs) — **no conflict in practice**, since neither has an angle line; recorded only so a later reader does not read it as the ruling being reversed. ✅ **Both state their own offer position and both check out** (~77% `Off-Late`, ~70% `Off-Mid`, three beats after), and **Evergreen is banned hard in both** (*"Never 'sale' or 'discount', in the VO or on screen"*, the offer as a mechanic) — the written-in fix for the *"discount"* break that reached an editor on 12-02. |
 | 2026-12-09 | **0** | — | — | 0 | **Run on *"Assign task"* — nothing in scope.** The first empty sweep in this log. Fetched first (no rulings had landed), then both reads: the board saved view and SQL, both empty. Nothing was posted, flipped or changed. **Recorded so a later reader knows the sweep ran and found nothing, rather than wondering whether one was skipped** — per the hard rule, "nothing in scope" is the whole report for an empty queue, with no other figure beside it. ⚠️ **Still open from the run before: the customer count.** NK1145/NK1146 say *"147,000 customers"*; NK1142–NK1144, assigned three hours earlier the same day, say *"Over 150,000 (newest figure, from NK1138)"*. Nothing arrived in this sweep to settle it, and all five are already with Hammad, so it remains Mark's call and is still worth making before those VOs are recorded. |
+| 2026-12-09 | **1** | — | — | 0 | **Run on *"Check again"* after the empty sweep above** — **NK1147 "3 Months In - Sharpener"** had been created half an hour later. Mark's, gate-clean, queue empty again after, to **Hammad**, already `Generalist`. Net-new sharpener concept adapted from a **Parisa Wang handbag ad told by its founder**. 🆕 **New source token `Src-Other-ParisaWang`** — the convention extends to `Other-` plus the brand for a source outside the usual set. ✅ **The strongest statement of the claims boundary in this file**: the longest *"what could not transfer"* list yet (prototypes, development months, *"sold out almost instantly"*, certification, *"luxury"*, *"here's how it's holding up"*), ending with the principle — ***"We hold none of the founder's development story, so none of it appears."*** Earlier briefs listed banned words; this names **why the beat cannot exist here at all**, because the source's credibility rested on facts the brand does not have. ✅ **A habit is not a claim, and the brief says which is which**: *"**'Still on my counter' is about her using it, not about wear**"* and *"**'Every week' and '3 months' are her habits, not product claims**"* — the same move as yesterday's *"his own feeling"*, now applied to time and wear. **The pattern is worth naming**: a testimonial detail is not a claim, the brief states the line so the editor and the reviewer read it the same way, and it keeps copy a blunter rule would have deleted. ✅ **The speaker swap is named outright** (*"the founder becomes a buyer (DANA), and her 3 months with the sample becomes the buyer's own"*) — the NK999-era *who is speaking* question answered inside the brief. ✅ **A collision guard that names the mechanic, not just the ID**: *"NK534 'I Ignored This For A Year' (**the other time-based sharpener hook**)"* — a guard carrying its reason survives the next person who does not remember what NK534 was. ✅ Smaller: **the library gap now drives a shot-type decision** (*"Keep this one on hands: the voice is a woman and the library is hands and men only"*) and **a continuity instruction tied to the copy's own list** (*"show a different plain knife each time"*). Offer ~75% with three beats after; Evergreen banned hard; the knife/sharpener fence names its contaminating shots (now the Tiger Cleaver too). ⚠️ **Two carried items, neither new**: **the customer count** — NK1147 says **147,000** like NK1145/NK1146, so it is **three against three** with only the *"Over 150,000"* side citing a source, which is an argument and not a majority, so it stays Mark's call; and **`Category` = `Net New` against an `Adapt` Batch name**, **third instance in two days and now from a third source**, which confirms the template rather than the source. |
