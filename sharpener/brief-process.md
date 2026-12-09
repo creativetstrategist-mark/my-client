@@ -169,3 +169,9 @@ dated, newest last.
   scheduled task was deleted the day it was made; runs start only when the
   strategist calls for them. Volume is whatever is asked for per call, 3 if
   no number is given. §5 now asks for the editor in the chat.
+- **2026-12-09** — Knife branch (strategist): **no sharpener scripts in the knife
+  workflow**; its catalog says NK1145-1146 were the last there. Sharpener briefs
+  now come only from this routine. The knife routine still writes briefs into
+  the same Evergreen Video database, often minutes apart (NK1153-1154 were
+  taken while NK1155 was being written): re-check the top Creative ID right
+  before creating, not only at the start of the run.
