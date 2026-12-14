@@ -7031,6 +7031,71 @@ is written for his own brief, so it is scoped to that page as written; but the r
 he gives is general. **Not acted on — put to him as a question**, because whether it
 reaches Andy's return-story family is a creative call.
 
+## 🔧 2026-12-14 (fourth run): the opener fix, and what a page edit cannot reach
+
+**Mark: *"fix the bottle opener error in NK1181 and NK1186"*.** Both are Andy's and
+both were already `Assigned to Editor`, so this is an authorised edit to another
+strategist's live page — the NK795 pattern, second use.
+
+### What was changed
+
+One string per page, one occurrence each:
+
+| | Before | After |
+|---|---|---|
+| **NK1181** body blk 12 | *"…and a bottle opener **notched into the blade**."* | *"…and a bottle opener **notched into the butt of the handle**."* |
+| **NK1186** body blk 12 | *"…and a bottle opener **notched into the blade**."* | *"…and a bottle opener **notched into the butt of the handle**."* |
+
+The replacement keeps Andy's verb and sentence rhythm and takes its location wording
+from Mark's own briefs the same day: *"the opener is at the tip of the handle, the
+butt end. Never the blade or the spine"* (NK1192–NK1194). `update_content` fails on a
+second match, so both calls succeeding **confirms the phrase appeared exactly once per
+page** — no closing-callout or script-block copy was missed.
+
+**No thread note**, per the 2026-11-17 standing instruction: a script correction is
+the page, and the page is the notification.
+
+### ✅ What was deliberately left alone
+
+The Visual cells reading **"Montage clip of blackout showing the blade and handle and
+bottle opener tip"**. That is a **library clip name**, and *"opener tip"* is Mark's own
+correct phrasing for the butt end (NK1085: *"The opener is at the tip of the handle,
+the butt end"*). This is the 2026-12-07 lesson applied directly: **the error class was
+only ever *the blade*, never the word "tip"**, and the rule written then — find the
+string in a brief Mark wrote this week before changing it — is what kept this edit to
+two cells instead of dozens.
+
+### 🚨 The limit of the fix: both lines are transcripts, not instructions
+
+This is the part that matters, and it is new. **In both briefs the body copy is a
+transcription of audio that already exists**, so correcting the page corrects the
+subtitles and the record but **not the spoken line**:
+
+- **NK1181** is a song. *"The copy below is what is on this track, word for word"*, and
+  *"No ElevenLabs on this one. The voice is on the Suno track. Do not generate a VO."*
+  The erroneous line is **sung on Andy's Suno track**. The brief's own route is the one
+  to use: *"If one line on the track is not clean, say so in the thread and Andy re-runs
+  the track."*
+- **NK1186** changes only the subtitle style: *"same VO, same music, same cut… Start from
+  the NK222 project file."* The line therefore sits in **NK222's delivered VO**, and all
+  **8** style exports inherit it.
+
+So a page edit alone leaves a correct page over incorrect audio — and the editor is
+told to match the page to the track word for word, which now makes the page the odd one
+out. **Reported to Mark with the fix rather than presented as done.**
+
+**A related signal, not acted on:** NK1117 already carries *"Swap the NK222 shot if it
+shows the opener in the blade"* — so opener-in-the-blade was recognised at the **shot**
+level on 12-03. Whether NK222's **VO** carries it too is worth Mark checking; **NK222 was
+not opened here**, because its `Strategist` is not known from any in-scope read and the
+Callum rule forbids finding out by opening it.
+
+### ⚠️ NK1182 carries the identical line and was not touched
+
+Same phrase, same block position, reported in the same 12-14 report, sent to Umar under
+override an hour earlier. **Mark named two briefs; two were fixed.** Raised as a question
+rather than folded in — widening a named fix is how a two-cell edit becomes a 43-cell one.
+
 ## Run history
 
 ¹ Out-of-scope rows are **not counted here**, per the hard rule — the column
@@ -7109,3 +7174,4 @@ a malformed row). See *What "never touch" covers*.
 | 2026-12-14 | **18** | **1** (NK1004) | **1** (NK996) | **1** (NK1182) | **21 in scope; first run to hold three briefs at once, and the first gate failure since NK795.** 18 posted and flipped — Hammad (NK1116, NK1180, NK1181, NK1187, NK1188), Hasnain (NK1117, NK1184, NK1193), Umar (NK1179, NK1183, NK1186, NK1189), Naveed (NK1185, NK1194), **Abdul (NK1190, this play's first use of `C0CJTPM5E4U`)**, Anas (NK1191), Onyeka (NK1192), Waheed (NK1195). All 18 gated clean and already `Generalist`. Both closing reads agreed exactly: only the 3 held rows left, no mid-run arrivals. 🛑 **Held: NK996** — `Editor` = Onyeka but all four naming strings say `Andy\_EDITOR`, **with the page instruction "Put your name in place of EDITOR in every file name"**. A *documented* placeholder, which NK795 did not cover; held per *"never post a brief whose editor you could not verify"* and NK795's precedent, one-token fix offered, **and flagged as a ~2-minute Christmas ad held on 12-14**. 🛑 **Fallback: NK1004** — blank `Editor` (same placeholder), to `#11-mark` as needing an owner, status untouched. 🛑 **Held: NK1182** — the Suno track the whole ad is cut to is *"being generated, added here once Andy picks the take"* while a v1 file is attached, plus 2 `No library clip` gaps; the NK680 hold class as a stated dependency rather than a stop order. 🚨 **The customer count went backwards**: NK1187, NK1190 and NK1191 say **100,000**, the figure superseded 12-02, in briefs written 12-14 — and NK1188/1189 say 150,000 in the same four-brief family. Four values now live. 🚨 **The Blackout's opener is "notched into the blade" in NK1181, NK1182 and NK1186** (8 files), while NK1179 and NK1180 in the same batch get it right. 🚨 **"Free returns" in six briefs** (NK1186–NK1191) on a closed rule that four sibling briefs guard explicitly. 🚨 **NK1183 is built on a "Michelin chef"**, named 7 times as the proof mechanic, against the 12-02 endorsement ban — posted per precedent (claims are reported, not held), flagged at the top. 🚨 **NK1184/1185 put Feather-only scarcity and the 3-month restock on the Santoku** and call it *"the most viral knife of 2026"* while NK1180/1182 give that to the Feather. ⚠️ **NK1184 and NK1185 are the same brief word for word** — identical copy in all six blocks, different b-roll, different editors, neither naming the other. ⚠️ Also: **NK1180's BODY has no Visual cells** though it says the links are in the tables (sibling NK1181 has them); NK1191 calls for review screenshots on screen; the Feather restock reads *weeks* in NK1187 and *three months* in NK1184/1185; NK1187 is Evergreen-tokened with a pinned *"While this batch lasts"*; durability absolutes in four briefs; Tiger Cleaver size in three; Santoku handle species in four, against Mark's *"No wood species for the handle"*. ✅ **"The biggest deal we run" is gone from the "Too Expensive" family** — reported 12-10 on NK1148/1149/1150, absent from all four 12-14 rewrites. First reported phrase to visibly leave a family. ✅ **Andy has adopted the NK1151 template** (NK1179: shoot list, Suno track with a repair path, per-knife guards, and an explicit ban on "etched"). ✅ **NK1186 is the best-specified subtitle work here**: 8 deliverables, per-style type/colour/stroke/position specs, a contact sheet and 8 reference images, control named as control. ✅ **Mark's four are clean**, with two new techniques: **a per-editor length ceiling** (*"About 60s, under Onyeka's 72s"*) and **lineup facts scoped to the hero** (*"the Feather in the lineup gets neither here"*). ❔ **For Mark**: NK1195 bans the offer-timing engine by name (*"Never 'it dropped the day after I bought'… it needs an offer-timing claim we cannot make"*), which is exactly what NK1180, NK1181, NK1182, NK1183 and NK1186 run on. Scoped to his page as written; not acted on, put to him. |
 | 2026-12-14 (second run) | **0** | — | — | **1** (NK1182) | **Nothing assigned: the only brief in scope was the one held hours earlier, and re-reading it is what settled the run.** SQL allowance exhausted at the opening query, so **both saved views** were used per the fallback: the board returned 1 row, the table cross-check agreed exactly — **NK1182 is the only `Ready to edit` row that is not Callum's**. **NK996 and NK1004, held and reported this morning, have left the queue** (neither appears in either read), so both were acted on outside this play within hours of the report. 📝 **The held brief had been edited 11 minutes before the go signal** (`page_last_edited_at` 12:23:04, against 12:12:14 at the morning read), and the re-read caught a **partial** resolution: both `⚠️ No library clip` markers on the Berserker unboxing shots are **gone**, while the **MUSIC + VO TRACK line is unchanged** — still *"Track being generated, added here once Andy picks the take"*, same v1 file attached, under *"Cut the ad on it, never pause it"*. So the reason for the hold still stands and the brief stayed in `Ready to edit`. **Two things worth keeping.** First, **the re-read is not a formality**: a held brief can be edited between runs and resolve only partly, and only a fresh fetch distinguishes "fixed" from "fixed except the blocking part". Second, **a general go signal still does not lift a hold** — *"assign task"* does not name NK1182, and the NK680 precedent (held and reported across three runs until Mark wrote *"Assign the NK680 to editor"*) is the whole reason that rule reads the way it does. Reported again rather than suppressed, with the one thing that would clear it: Andy marking the take final, or Mark naming the brief. No Slack post this run — a hold is not the blank-editor case, so there was nothing to send to the fallback channel either. |
 | 2026-12-14 (third run) | **1** | — | — | 0 | **Hold lifted by name: *"send NK1182"*.** The second override in this file's history, and it followed NK680's procedure exactly. **Re-read first**, and the page was **unchanged** since the 12:23 edit — `page_last_edited_at` 12:23:04, the **MUSIC + VO TRACK** line still reading *"Track being generated, added here once Andy picks the take"*. So this is a **knowing override, not a lifted hold**: Mark had the flag twice today and named the brief anyway, which is what makes it actionable. Gate re-verified on the re-read (`Andy\_Umar` in the Batch name and all 3 File naming rows, `Editor` = Umar, `Specialty` = `Generalist`). Posted to `#11-umar-editing`, **then the superseded-note reply threaded under it**, then flipped. Both closing reads: **no `Ready to edit` rows at all** — the queue is fully drained for the first time since the log began. 📝 **The thread note is the part worth keeping.** Per the standing rule, an override says so to the editor: Umar opens a brief whose own page says its audio is still being chosen. The reply states that line is superseded and Mark has cleared it, points him at the attached file, and — because the brief says to cut on the track and never pause it — asks him to flag **before** re-timing the whole cut if the attached take is not the one Andy means to ship, routing him to the brief's own *"say so in the thread and Andy re-runs the track"*. That is the NK680 note adapted to an audio dependency rather than an unfinished script: name what is superseded, name who cleared it, and name the cheapest moment to raise the problem. ⚠️ **Not re-flagged to Mark, by design**: NK1182's claim issues (the opener *"notched into the blade"*, *"the biggest deal we've ever run"*, the Tiger Cleaver's ten inches, Berserker scarcity) were all reported hours earlier in the 12-14 run. An override clears the hold, not the findings, and repeating them on the same day would be noise rather than a report. |
+| 2026-12-14 (fourth run) | — | — | — | — | **Not a sweep: an authorised page edit.** Mark: *"fix the bottle opener error in NK1181 and NK1186"*. Both Andy's, both already `Assigned to Editor` — the NK795 pattern, second use. Replaced *"a bottle opener notched into the blade"* with *"…notched into the butt of the handle"*, one occurrence per page (both `update_content` calls succeeding **proves** there was no second copy in a closing callout or script block). Location wording taken from Mark's NK1192–NK1194 the same day. **No thread note**, per 2026-11-17. ✅ **Left alone: the `bottle opener tip` Visual cells** — a library clip name and Mark's own correct phrasing for the butt end; the 12-07 lesson is what held this to two cells. 🚨 **Reported with the fix: a page edit cannot reach either line.** Both bodies are transcripts of existing audio — NK1181's is **sung on the Suno track** (*"No ElevenLabs on this one… the copy below is what is on this track, word for word"*), NK1186's is **NK222's delivered VO** (*"same VO, same music, same cut"*), which all **8** subtitle exports inherit. So the pages are now correct over audio that is not, and the editors are told to match page to track word for word. NK1181's own route is *"say so in the thread and Andy re-runs the track"*. **NK222 was not opened** — its `Strategist` is unknown from any in-scope read, and the Callum rule forbids opening it to find out; flagged for Mark instead, alongside NK1117's existing *"Swap the NK222 shot if it shows the opener in the blade"*. ⚠️ **NK1182 carries the identical line and was not touched** — two briefs named, two fixed; raised as a question instead of widened. |
