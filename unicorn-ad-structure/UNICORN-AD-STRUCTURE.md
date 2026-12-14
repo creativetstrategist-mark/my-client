@@ -13,7 +13,7 @@ Nothing here is guessed. Every rule names the winners it comes from. The per-con
 |---|---|---|---|
 | v1 | 2026-12-14 | 2026-12 (initial), 31 concepts | First build. |
 | v1.1 | 2026-12-14 | 2026-12 (initial), 31 concepts | Added "The winning formula" summary at the top. |
-| v1.2 | 2026-12-14 | — | Customer count updated to 150,000 (strategist). Evidence files keep the numbers as shipped. |
+| v1.2 | 2026-12-14 | — | Customer count updated to 150,000 (strategist); the Rolling Sharpener keeps 100,000. Evidence files keep the numbers as shipped. |
 
 ---
 
@@ -417,7 +417,7 @@ Each guard below exists because a winning script got it wrong.
 | **Offer:** Buy 2 Get 2 Free with the buyer's choice on all four. Never a Buy 1 Get 1 screen and no countdown timer. Sharpener: 40% + gifts. Run seasonal offers (EOFY / Father's Day B2G1) only when they are actually live. | NK759; NK532/NK1096 briefs; NKEOFY005/NKFD046 |
 | **Never state a price**, in VO, on screen or on a PDP in frame. We sell in three currencies. | Process doc §C.3.2 (strategist, 22 Sep 2026) |
 | **No review counts or star ratings on screen. No "free returns".** | NK651 kept both; NK759 and NK624 ban both. ⚠️ Process doc §C.4's proof stack still lists "Free returns". Confirm with Andy which is current. |
-| **Customer count:** "over 150,000 customers" (current from 2026-12-14, strategist). | The winners said 147,000 (NK759, NK915) or 100,000 (older briefs). The files in `evidence/` keep the number each ad shipped with; new copy takes 150,000. |
+| **Customer count:** "over 150,000 customers" (current from 2026-12-14, strategist). On the Rolling Sharpener it stays "over 100,000 customers" (strategist, 2026-12-02, confirmed 2026-12-14). | The winners said 147,000 (NK759, NK915) or 100,000 (older briefs). The files in `evidence/` keep the number each ad shipped with; new copy takes 150,000. |
 
 ---
 
