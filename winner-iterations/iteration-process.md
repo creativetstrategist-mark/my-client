@@ -289,7 +289,7 @@ each in that row's Note as
 | Tiger Cleaver described as "tiger-striped" or "stripes" | The blade carries a tiger image: "a tiger across the face" | NK827 accuracy guard ("No dragon, no stripes") |
 | A price figure in any currency | "for what it costs" form | Process doc §C.3.2 |
 | "Free returns" | Cut it from the proof stack | Andy's rule block, 2026-11-09 |
-| "100,000 customers" | "147,000 customers" | Settled 2026-11-09 (editor-assignment log) |
+| "100,000 customers" or "147,000 customers" | "150,000 customers" | Strategist, 2026-12-14: *"150,000 is current"* (147,000 was settled 2026-11-09, editor-assignment log) |
 | Profanity with no bleep instruction | Keep the word, add `Bleep it, censor it on screen` in the Note | Editor-assignment log, NK779 and NK810 |
 
 **Flag, do not change:** an offer other than B2G2 in the locked copy (in an
