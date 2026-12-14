@@ -599,7 +599,7 @@ stops an editor cutting the video. Flagged to Mark instead.
 it, and pseudo-spec of the kind C.1 bans. Mark had it changed to "That's control
 you don't get from a normal handle": same comparison beat, no fabricated figure.
 So when reading the copy, watch for a quantified claim that is not one of the
-real company facts (the \$ prices, 100,000 customers, 5,000+ five-star reviews,
+real company facts (the \$ prices, 150,000 customers (2026-12-14; 100,000 when this was written), 5,000+ five-star reviews,
 the 30 days, the Feather's ~500-unit runs and ~3-month restock).
 
 **If a fix lands on a brief already handed out, tell the editor in its thread.**
@@ -954,6 +954,10 @@ inheritance.
 with an explicit on-screen instruction *"Super: OVER 147,000 CUSTOMERS"*. A figure
 Andy directs onto the screen as a super is the approved one. Treat 100,000 as the
 superseded figure and stop raising the fork.
+
+> **✅ Superseded 2026-12-14: the count is 150,000** (strategist: *"150,000 is
+> current"*). 147,000 and 100,000 are both stale from that date. The entries
+> below record what each brief said at the time and are left as written.
 
 **🔎 "Lifetime warranty" is a new recurring claim worth one question.** It appears
 in **all seven** Lucky Day / Return Box briefs on 2026-11-09, rendered as an
@@ -6999,6 +7003,11 @@ NK1187 also says **100,000**. **That is the figure that was superseded on 2026-1
 back in briefs written on 12-14. Live values across the batch are now **four**:
 100,000 · 147,000 (Mark, NK1195) · "Over 150,000" (NK1116, NK1117) · 150,000
 (NK1179, NK1180). Reported as a distribution; still Mark's call.
+
+**✅ Settled 2026-12-14: 150,000** (strategist: *"150,000 is current"*). From here,
+100,000 and 147,000 in a new brief are stale-count flags; "150,000" and "Over
+150,000" are both correct. Briefs already handed out are not changed by this
+note.
 
 ### 🚨 The Blackout's opener is on the blade in three live briefs
 
