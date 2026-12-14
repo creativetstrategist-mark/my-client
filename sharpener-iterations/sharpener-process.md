@@ -258,8 +258,9 @@ hype. A deal-led VANCE winner keeps its deal-first register for DANA.
   it describes the customer's knives. Never call the sharpener, or anything of
   ours, Japanese. The Santoku ban still holds on knife briefs.
 - **Customer count is 100,000** ("over 100,000 customers"; Mark, 2026-12-02),
-  as on Andy's NK1057 and the creator programme. A source line with 147,000
-  says 100,000 on the sharpener.
+  as on Andy's NK1057 and the creator programme. A source line with the knife
+  count (150,000 from 2026-12-14; 147,000 in older winners) says 100,000 on the
+  sharpener.
 - **Never personalise** (no engraved names or initials).
 - **No event words, ever** (Black Friday, Cyber Monday, Christmas, Holiday Sale,
   "biggest sale of the year"…), and no deadline or countdown: every brief is
@@ -465,7 +466,7 @@ python3 -I sharpener-iterations/sharpener_gate.py RUN.json
 ```
 
 Exit 0 = pass. It fails on: a NorthernKnife knife name, a knife-only claim,
-grilling or BBQ, a knife offer, a price, "Free returns", 147,000 (the
+grilling or BBQ, a knife offer, a price, "Free returns", 150,000 or 147,000 (the
 sharpener says 100,000), review counts, spec jargon, any event word or an `event` set in the run file (Evergreen only), fewer than 3
 hooks, no 40% line or no free discs, the word "sharpener" nowhere, an empty
 Visual cell, a repeated clip, or a clip that names our knives or states a wrong fact.
@@ -532,7 +533,7 @@ Per ID:
 - the brief created: Creative ID, Concept Name, persona, editor, Notion link;
 - the gate result, and how many of the source's 4-word runs survived;
 - every line where the product forced a real change of meaning, old → new, in one line each;
-- **flags for Mark:** a 147,000 → 100,000 change, a scarcity beat kept, an offer outside 60 to 80%, a hook count changed, a
+- **flags for Mark:** a 150,000 or 147,000 → 100,000 change, a scarcity beat kept, an offer outside 60 to 80%, a hook count changed, a
   creator source turned into AI VO, an event winner made evergreen (which lines changed), and any claim you could not verify;
 - anything skipped and why (dedup, no brief, not a knife winner).
 

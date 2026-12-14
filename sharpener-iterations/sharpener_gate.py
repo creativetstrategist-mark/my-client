@@ -65,7 +65,7 @@ BANNED_COPY = [
     (r"\bjapan(ese)?\b(?!\s+(knives|knife|blades?))",
      "WARN:'Japanese' outside Andy's angle line ('fifteen degrees for Japanese knives'); "
      "never call the sharpener or anything of ours Japanese"),
-    (r"147,?000|hundred and forty[- ]seven thousand",
+    (r"\b(147|150),?000|hundred and (forty[- ]seven|fifty) thousand",
      "customer count on the sharpener is 100,000 (Mark, 2026-12-02)"),
     (r"(five|5)[- ]star|\b\d[\d,]* reviews\b|star rating",
      "review count or star rating"),
