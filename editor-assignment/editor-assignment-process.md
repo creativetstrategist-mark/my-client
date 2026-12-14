@@ -6839,6 +6839,198 @@ a drift from it. **Closing this as a question.**
 
 `Src-Other-Pairs`, `Src-Other-PairsScotland`, `Src-Other-HollowSocks`.
 
+## 🚨 2026-12-14: 21 in scope, 3 held, and the first time the gate held back a brief since NK795
+
+**21 in scope, 18 posted and flipped, 3 held.** First run with three briefs stopped
+at once, first run to use **Abdul's** channel, and the batch where the
+superseded customer count came back.
+
+### 🛑 The three held, and why
+
+| Brief | Editor | Why it did not go out |
+|---|---|---|
+| **NK996** "Two Dads on Christmas - Multi" | Onyeka | Gate failure: `Editor` = `Onyeka`, but the Batch name **and all three** File naming rows say `Andy\_EDITOR` |
+| **NK1004** "Two Sons-in-law on Christmas - Multi" | *(blank)* | Blank-editor rule: posted to the fallback channel as needing an owner, status left at `Ready to edit` |
+| **NK1182** "Return Berserker Lunatic Song (NK222)" | Umar | Hold: the track the whole ad is cut to is *"being generated, added here once Andy picks the take"* |
+
+### 🆕 A *documented* `EDITOR` placeholder — a new case the spec did not cover
+
+NK795 (2026-11-09) was an **unreplaced** placeholder in one row of four: a template
+slip. NK996 and NK1004 are different. All four strings carry `EDITOR`, and the page
+says, as an instruction to the editor:
+
+> Put your name in place of EDITOR in every file name.
+
+So the placeholder is **deliberate**: Andy leaves the slot for whoever takes the
+brief. NK1004 confirms it — same family, same placeholder, and no `Editor` set at all.
+
+**Held anyway, and the reasoning is worth keeping.** The argument for sending NK996
+is real: the property says Onyeka, the instruction tells Onyeka to write "Onyeka" in,
+and the file names come out right. But the standing rule is *"Never post a brief
+whose editor you could not verify"*, NK795's precedent is that **a placeholder is a
+gate failure even when it names nobody**, and that one needed Mark's word
+("fix and assign") to move. Whether the instruction line is enough is Mark's call,
+not a gap to read past. Reported with the one-token fix offered, as NK795 prescribes.
+
+**⏰ It is time-critical.** NK996 is a ~2-minute **Christmas** gift ad and this is
+**2026-12-14**. Flagged in the report with the date, so a hold does not quietly cost
+the season. (Its backlog age is not the issue — it only entered `Ready to edit`
+today; the clock is Christmas, not the queue.)
+
+### 🛑 NK1182: an audio dependency the brief says is not final
+
+The page attaches `NK_berserker_lunatic_return_song_v1.m4a` and then, under
+**MUSIC + VO TRACK**, says *"Track being generated, added here once Andy picks the
+take."* The brief also says *"Cut the ad on it, never pause it."* An editor cutting
+2.5 minutes to a take that gets replaced re-times the whole thing. Two
+`⚠️ No library clip` markers on required Berserker shots compound it.
+
+This is the **NK680 hold class in a new form**: not "do not cut", but a stated
+dependency on something that has not landed. The spec's definition covers it —
+*"or to wait for something"*. Safe failure: the brief waits.
+
+### 🚨 The customer count went backwards, inside one family
+
+Andy's four "Too Expensive" briefs were written the same day, and they do not agree:
+
+| Brief | Count in copy |
+|---|---|
+| NK1188 Feather | *"over a hundred and fifty thousand"* **and** *"150,000 customers"* |
+| NK1189 Santoku | *"Over a hundred and fifty thousand"* **and** *"150,000 customers"* |
+| NK1190 Blackout | *"Over a hundred thousand"* **and** *"100,000 customers"* |
+| NK1191 Tiger Cleaver | *"Over a hundred thousand"* **and** *"100,000 customers"* |
+
+NK1187 also says **100,000**. **That is the figure that was superseded on 2026-12-02**,
+back in briefs written on 12-14. Live values across the batch are now **four**:
+100,000 · 147,000 (Mark, NK1195) · "Over 150,000" (NK1116, NK1117) · 150,000
+(NK1179, NK1180). Reported as a distribution; still Mark's call.
+
+### 🚨 The Blackout's opener is on the blade in three live briefs
+
+**NK1181, NK1182 and NK1186** all say *"a bottle opener notched into the blade."*
+`CLAUDE.md` and every Mark brief say the opener is **in the handle**, at the butt end.
+Andy's own **NK1179** carries the guard (*"Reaper: an opener built in, never say
+where"*) and **NK1180** gets it right (*"forged into the handle"*), so the rule is
+known inside the same batch. NK1186 ships it in **8 files**.
+
+### 🚨 "Free returns" in five briefs, on a rule that is closed
+
+**NK1186, NK1187, NK1188, NK1189, NK1190, NK1191** put *"Free returns"* in the copy.
+NK1180–NK1183 all carry an explicit **No "free returns"** guard, and NK1195 does too.
+So the rule is live and stated across the same batch — these six are the briefs
+without the guard.
+
+### 🚨 NK1183 is built on a Michelin chef
+
+*"This Michelin chef"*, 7 times, in hooks and body, as the proof mechanic:
+*"and this is a Michelin chef. He knows his knives"*, *"that's why a Michelin chef
+called it the best knife he's ever had."* Mark's 2026-12-02 endorsement ban is
+*"never 'pro chefs', 'pitmasters' or 'the pros'"*, and every Mark brief in this batch
+repeats *"never a chef, a pro, or 'a knife guy'."* This is not a stray phrase — it is
+the ad's spine, and it is an unverifiable real-world credential.
+
+**Posted and flipped anyway, per precedent**: claim content is reported, never held.
+The gate is the editor slot, and the spec says *"Do not widen it."* Flagged at the top
+of the report instead, because pulling it is Mark's call, not mine.
+
+### 🚨 Santoku scarcity and a 3-month restock, on the Santoku
+
+**NK1184 and NK1185** build their close on *"What if you waited too long. And the batch
+was gone"* and *"What if the next drop was three months away."* Both are **Feather-only**
+facts — Mark's NK1193, written two days later, says so outright: *"No Full-Tang and no
+scarcity on this knife. Both are Feather-only claims."* Both briefs also claim the
+Santoku is *"the most viral knife of 2026"*, while NK1180 and NK1182 give that to the
+**Feather** (*"the knife that went viral this year"*).
+
+### ⚠️ NK1184 and NK1185 are the same brief, word for word
+
+Identical `Concept Name`, identical Creative Brief Instruction, identical hook line,
+**identical body copy in all six blocks**. Created in the same second. What differs:
+the b-roll picks in the Visual cells, and the editor (**Hasnain** / **Naveed**).
+
+It reads deliberate — two editors' b-roll takes on one locked script. But neither page
+says the other exists, and both file-name sets use `_A_` with nothing to tell them
+apart, so two near-identical deliverables arrive with no way to label them. If it is a
+test, one line in each naming the other would fix it — the same sibling-fencing Mark
+does (*"Do not pull lines from NK1192"*).
+
+### ⚠️ Smaller, all reported
+
+- **NK1180's BODY has no Visual cells at all**, while the brief says *"The Frame links
+  in the tables are the NK168 ones."* There are none. Its sibling **NK1181**, same day
+  and template, **has** them — so this is one brief's omission, not the template.
+- **NK1191 calls for review screenshots on screen** twice, against *"No review counts
+  or star ratings on screen"* (stated in NK1116, NK1117 and NK1163).
+- **The Feather restock interval contradicts itself**: NK1187 says *"weeks"* twice;
+  NK1184/1185 say *"three months… Minimum."*
+- **NK1187 is Evergreen in its Batch name and urgent everywhere else**: a red caption
+  pinned for the whole ad reading *"While this batch lasts"*, plus *"Hurry. Once this
+  batch is gone"*. Mark's NK1192 answers it directly: *"The deal is always on. Never
+  imply it is new, just launched, or ending."*
+- **Durability absolutes** in NK1187 (*"never go dull"*, *"never chip on a bone"*) and
+  NK1189/1190/1191 (*"Yeah, they last for life. We're not joking."*), against
+  *"No durability claims past 'a month in' and the lifetime warranty."*
+- **Tiger Cleaver size** in NK1181, NK1182 and NK1186 (*"Ten-inch blade"*). NK1191,
+  a Tiger Cleaver brief, does **not** make it.
+- **Santoku handle species named** in NK1004, NK1179, NK1184 and NK1185 (*"rosewood"*),
+  where Mark's NK1193 says **"No wood species for the handle."** Not a claim error —
+  a cross-brief instruction conflict.
+- **Damascus layer count** on NK1179 (*"sixty-seven layers"*).
+- **NK1004 names the sale "Holiday Sale"**, where the recorded name is
+  "Biggest Sale of the Year". A second name, not a superlative.
+
+### ✅ "The biggest deal we run" is gone from the "Too Expensive" family
+
+Reported on 2026-12-10 in NK1148/1149/1150. The 12-14 rewrites — **NK1188, NK1189,
+NK1190, NK1191** — **do not contain it.** First time a reported phrase has visibly
+left a family on its next pass. (It survives in NK1180, NK1181, NK1182, NK1183,
+NK1186 and NK1187, all of which reuse older locked scripts — the backlog mechanism,
+not a new decision.)
+
+### ✅ Andy has adopted the NK1151 template
+
+**NK1179** carries the whole thing: a one-phone shoot list with props, a Suno
+music+VO track with a line-level repair path, a stated fallback until the shoot
+lands, and per-knife guards including *"Reaper: an opener built in, never say where"*
+and *"No bestseller claim on any knife."* It also bans **"etched"** by name — the
+error NK1004 makes. NK1151 was Andy's own; it has now become his house format.
+
+### ✅ NK1186 is the best-specified subtitle work in this file
+
+**8 deliverables from one brief** (A–H), the largest single-brief count this play has
+handled. Each style gets font, size, case, colour, stroke, shadow offset, position as
+a percentage of frame height, words per card and animation, with a contact sheet and
+**8 reference images**. The control (A) is named as the control.
+
+### ✅ Mark's four are clean, and two techniques are new
+
+- **A per-editor length ceiling**: *"About 60s, under Onyeka's 72s."* First time a
+  brief has budgeted against a specific editor's known limit.
+- **Lineup facts, scoped to the hero**: when other knives appear in a reorder row,
+  the brief states **their** rules too — and suppresses claims they would normally
+  carry: *"No Full-Tang and no scarcity on this knife. Both are Feather-only claims,
+  **and the Feather in the lineup gets neither here**."* A claim belongs to the brief's
+  subject, not to the product wherever it appears.
+- Also: **scarcity bounded rather than banned** (*"Scarcity exactly as stated: runs of
+  500. Never 'sold out', 'almost gone' or 'last chance'"*), and the pattern-origin rule
+  verbatim (*"Never describe how the feather got onto the blade"*).
+
+### ❔ For Mark: the offer-timing engine
+
+**NK1195 bans, by name, the mechanic five of Andy's live briefs run on.** Mark writes:
+
+> **No offer-timing story.** Never "it dropped the day after I bought", "yesterday it
+> was full price", or any before-and-after price.
+
+and explains why he changed engines: *"'I paid full price, then the deal dropped' is
+NK531's angle, and it needs an offer-timing claim we cannot make."*
+
+**NK1180, NK1181, NK1182, NK1183 and NK1186** are all built on exactly that — *"four
+days after his order, we launched… realized he'd missed it by 96 hours."* Mark's note
+is written for his own brief, so it is scoped to that page as written; but the reason
+he gives is general. **Not acted on — put to him as a question**, because whether it
+reaches Andy's return-story family is a creative call.
+
 ## Run history
 
 ¹ Out-of-scope rows are **not counted here**, per the hard rule — the column
@@ -6914,3 +7106,4 @@ a malformed row). See *What "never touch" covers*.
 | 2026-12-09 | **0** | — | — | 0 | **Run on *"Assign task"* — nothing in scope.** The first empty sweep in this log. Fetched first (no rulings had landed), then both reads: the board saved view and SQL, both empty. Nothing was posted, flipped or changed. **Recorded so a later reader knows the sweep ran and found nothing, rather than wondering whether one was skipped** — per the hard rule, "nothing in scope" is the whole report for an empty queue, with no other figure beside it. ⚠️ **Still open from the run before: the customer count.** NK1145/NK1146 say *"147,000 customers"*; NK1142–NK1144, assigned three hours earlier the same day, say *"Over 150,000 (newest figure, from NK1138)"*. Nothing arrived in this sweep to settle it, and all five are already with Hammad, so it remains Mark's call and is still worth making before those VOs are recorded. |
 | 2026-12-09 | **1** | — | — | 0 | **Run on *"Check again"* after the empty sweep above** — **NK1147 "3 Months In - Sharpener"** had been created half an hour later. Mark's, gate-clean, queue empty again after, to **Hammad**, already `Generalist`. Net-new sharpener concept adapted from a **Parisa Wang handbag ad told by its founder**. 🆕 **New source token `Src-Other-ParisaWang`** — the convention extends to `Other-` plus the brand for a source outside the usual set. ✅ **The strongest statement of the claims boundary in this file**: the longest *"what could not transfer"* list yet (prototypes, development months, *"sold out almost instantly"*, certification, *"luxury"*, *"here's how it's holding up"*), ending with the principle — ***"We hold none of the founder's development story, so none of it appears."*** Earlier briefs listed banned words; this names **why the beat cannot exist here at all**, because the source's credibility rested on facts the brand does not have. ✅ **A habit is not a claim, and the brief says which is which**: *"**'Still on my counter' is about her using it, not about wear**"* and *"**'Every week' and '3 months' are her habits, not product claims**"* — the same move as yesterday's *"his own feeling"*, now applied to time and wear. **The pattern is worth naming**: a testimonial detail is not a claim, the brief states the line so the editor and the reviewer read it the same way, and it keeps copy a blunter rule would have deleted. ✅ **The speaker swap is named outright** (*"the founder becomes a buyer (DANA), and her 3 months with the sample becomes the buyer's own"*) — the NK999-era *who is speaking* question answered inside the brief. ✅ **A collision guard that names the mechanic, not just the ID**: *"NK534 'I Ignored This For A Year' (**the other time-based sharpener hook**)"* — a guard carrying its reason survives the next person who does not remember what NK534 was. ✅ Smaller: **the library gap now drives a shot-type decision** (*"Keep this one on hands: the voice is a woman and the library is hands and men only"*) and **a continuity instruction tied to the copy's own list** (*"show a different plain knife each time"*). Offer ~75% with three beats after; Evergreen banned hard; the knife/sharpener fence names its contaminating shots (now the Tiger Cleaver too). ⚠️ **Two carried items, neither new**: **the customer count** — NK1147 says **147,000** like NK1145/NK1146, so it is **three against three** with only the *"Over 150,000"* side citing a source, which is an argument and not a majority, so it stays Mark's call; and **`Category` = `Net New` against an `Adapt` Batch name**, **third instance in two days and now from a third source**, which confirms the template rather than the source. |
 | 2026-12-10 | **17** | — | — | 0 | **Largest sweep in this log, and the first brief this play has seen with `Strategist` = `Claude`.** 17 in scope across 6 editors — Hammad (NK1118, NK1148, NK1152), Onyeka (NK1149, NK1153), Umar (NK1150, NK1151), Hasnain (NK1154, NK1156, NK1157, NK1160, NK1161), Waheed (NK1155), Naveed (NK1158, NK1159, NK1162, NK1163). **All 17 gated clean** (editor token = `Editor` in the Batch name and all File naming rows) and **all 17 already `Generalist`**, so the Specialty step had nothing to correct. Posted, flipped, 17→0 on both reads. 10 of Mark's, 4 of Andy's, 1 of Claude's, 2 earlier Mark briefs. 🆕 **NK1118 proves the Batch-name convention already handles a non-human strategist** (`Claude\_Hammad` parses, the gate read it correctly) and carries a delivery-mechanics instruction new to this play: the Frame **folder** URL in `Delivery Link`, not an f.io share link. 🚨 **Three claim problems, all in Andy's 4**: *"the biggest deal we run"* in the body of **all three** of NK1148/1149/1150 (the superlative class Mark banned 12-02); **NK1149 contradicts NK1150 on Santoku scarcity** inside one batch (NK1150 is right — scarcity is Feather-only); and **NK1149 instructs copper where Mark's NK1153/1156/1157 instruct brass** — not a claim error, copper is accepted, but four briefs in one week give editors two rules for one bolster. ⚠️ Carried: **Tiger Cleaver size** (NK1157, NK1158 — third occurrence), **Damascus layer count** (NK1151), **NK1148/1149/1150 have empty `Visual` *and* `Block` columns** with the shot list in prose keyed to block numbers, and **two spellings for how BJORN is said** (NK1151 *"Beejorn"* vs NK1142 *"Byorn"*). ⚠️ **Customer count: my knife-vs-sharpener framing is disproved** — NK1152 is Mark's, a knife brief, and says 147,000. Not split by product or person; Mark uses both on the same day. Still his call. ✅ **Mark's 10 are the tightest briefs in this file**: per-brief *"What transferred, and what could not"*, the count's scope as an instruction, **collision guards on a number** (6 weeks / a month / 8 weekends, so none says "3 months"), a guard naming briefs that *contain* an error (*"NK073 and NK080 both say 'hand-etched'; do not copy them"*), §-level citations, peers never authorities, and library gaps driving sourcing. ✅ **NK1151 is the first brief to commission original footage**: a nine-shot one-phone shoot list with props, a fallback until it lands, a Suno music+VO track with a line-level repair path, a bespoke subtitle spec, and per-knife guards for five knives. ✅ **The "Japanese" question closes**: NK1163 is the third brief where Mark bans it outright on a sharpener, stricter than his own ruling — his call being exercised, not drift. 🆕 New source tokens `Src-Other-Pairs`, `Src-Other-PairsScotland`, `Src-Other-HollowSocks`. |
+| 2026-12-14 | **18** | **1** (NK1004) | **1** (NK996) | **1** (NK1182) | **21 in scope; first run to hold three briefs at once, and the first gate failure since NK795.** 18 posted and flipped — Hammad (NK1116, NK1180, NK1181, NK1187, NK1188), Hasnain (NK1117, NK1184, NK1193), Umar (NK1179, NK1183, NK1186, NK1189), Naveed (NK1185, NK1194), **Abdul (NK1190, this play's first use of `C0CJTPM5E4U`)**, Anas (NK1191), Onyeka (NK1192), Waheed (NK1195). All 18 gated clean and already `Generalist`. Both closing reads agreed exactly: only the 3 held rows left, no mid-run arrivals. 🛑 **Held: NK996** — `Editor` = Onyeka but all four naming strings say `Andy\_EDITOR`, **with the page instruction "Put your name in place of EDITOR in every file name"**. A *documented* placeholder, which NK795 did not cover; held per *"never post a brief whose editor you could not verify"* and NK795's precedent, one-token fix offered, **and flagged as a ~2-minute Christmas ad held on 12-14**. 🛑 **Fallback: NK1004** — blank `Editor` (same placeholder), to `#11-mark` as needing an owner, status untouched. 🛑 **Held: NK1182** — the Suno track the whole ad is cut to is *"being generated, added here once Andy picks the take"* while a v1 file is attached, plus 2 `No library clip` gaps; the NK680 hold class as a stated dependency rather than a stop order. 🚨 **The customer count went backwards**: NK1187, NK1190 and NK1191 say **100,000**, the figure superseded 12-02, in briefs written 12-14 — and NK1188/1189 say 150,000 in the same four-brief family. Four values now live. 🚨 **The Blackout's opener is "notched into the blade" in NK1181, NK1182 and NK1186** (8 files), while NK1179 and NK1180 in the same batch get it right. 🚨 **"Free returns" in six briefs** (NK1186–NK1191) on a closed rule that four sibling briefs guard explicitly. 🚨 **NK1183 is built on a "Michelin chef"**, named 7 times as the proof mechanic, against the 12-02 endorsement ban — posted per precedent (claims are reported, not held), flagged at the top. 🚨 **NK1184/1185 put Feather-only scarcity and the 3-month restock on the Santoku** and call it *"the most viral knife of 2026"* while NK1180/1182 give that to the Feather. ⚠️ **NK1184 and NK1185 are the same brief word for word** — identical copy in all six blocks, different b-roll, different editors, neither naming the other. ⚠️ Also: **NK1180's BODY has no Visual cells** though it says the links are in the tables (sibling NK1181 has them); NK1191 calls for review screenshots on screen; the Feather restock reads *weeks* in NK1187 and *three months* in NK1184/1185; NK1187 is Evergreen-tokened with a pinned *"While this batch lasts"*; durability absolutes in four briefs; Tiger Cleaver size in three; Santoku handle species in four, against Mark's *"No wood species for the handle"*. ✅ **"The biggest deal we run" is gone from the "Too Expensive" family** — reported 12-10 on NK1148/1149/1150, absent from all four 12-14 rewrites. First reported phrase to visibly leave a family. ✅ **Andy has adopted the NK1151 template** (NK1179: shoot list, Suno track with a repair path, per-knife guards, and an explicit ban on "etched"). ✅ **NK1186 is the best-specified subtitle work here**: 8 deliverables, per-style type/colour/stroke/position specs, a contact sheet and 8 reference images, control named as control. ✅ **Mark's four are clean**, with two new techniques: **a per-editor length ceiling** (*"About 60s, under Onyeka's 72s"*) and **lineup facts scoped to the hero** (*"the Feather in the lineup gets neither here"*). ❔ **For Mark**: NK1195 bans the offer-timing engine by name (*"Never 'it dropped the day after I bought'… it needs an offer-timing claim we cannot make"*), which is exactly what NK1180, NK1181, NK1182, NK1183 and NK1186 run on. Scoped to his page as written; not acted on, put to him. |
