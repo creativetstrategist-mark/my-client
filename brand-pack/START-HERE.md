@@ -20,6 +20,11 @@ Viking-inspired knives.
    patterns, and the delete-on-sight list.
 5. **`04-winning-briefs/`** — two complete real briefs copied out of the live
    Notion database, plus an index of every concept currently tagged a winner.
+6. **`../unicorn-ad-structure/UNICORN-AD-STRUCTURE.md`** — the winning formula:
+   what the ads that held the target for weeks have in common, built from 31
+   winners (Notion briefs, Frame.io feedback, Triple Whale). Read "The winning
+   formula" section before drafting. Where it differs from this library, the
+   repo root `CLAUDE.md` says which rule wins.
 
 ## The one rule that outranks the documents
 

@@ -6,6 +6,13 @@ of every concept currently tagged a winner.
 Read the two full briefs before writing your first batch. **The register is
 blunter than you would guess** — that is the main thing they teach.
 
+**For what makes a winner last**, read
+`../../unicorn-ad-structure/UNICORN-AD-STRUCTURE.md`. It analyses 31 winners
+by how many weeks each held the target, with their verbatim hooks, bodies and
+Frame.io notes in `unicorn-ad-structure/evidence/`. Note its finding that the
+three "Multi" briefs among those 31 never sustained, so keep one hero knife
+even though NK420 below is a Multi brief.
+
 ## The full briefs in this folder
 
 | File | Concept | Product | Avatar | Why it's here |

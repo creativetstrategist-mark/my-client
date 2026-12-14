@@ -80,6 +80,51 @@ script comes in, check with the strategist before writing it.
   `/share/ad/` links are the default; a Frame.io project/view link needs a
   public share link instead. Process doc §D0, AD INSPO step.
 
+## Winning formula: the unicorn ad structure
+
+`unicorn-ad-structure/UNICORN-AD-STRUCTURE.md` is the structure of
+NorthernKnife's long-running winners. A unicorn holds the weekly target
+(First Click ROAS of 2.0 or more on 1,000+ local spend, per market) for many
+weeks. It was built on 2026-12-14 from the 31 winning concepts the strategist
+supplied, their Notion briefs, their Frame.io feedback and Triple Whale data.
+**Read its "The winning formula" section before drafting any script.**
+
+How it works with the daily routine:
+
+- The inspo still gives the mechanic, and every word is still new. Use the
+  formula to check the draft: **one hero knife**; the hook opens a tension the
+  body has to pay off; B2G2 arrives **as the answer** to that tension, never as
+  the opener; proof follows it; the close calls back to the hook, then
+  "Link's below."
+- Pick the version by persona and market: **Return Story** (MIKE or JOHN,
+  US/AU, long), **What if Manifesto** (JOHN, US, about 106 s), **Deal-answer**
+  (VANCE, AU/UK, 39-61 s). Its §9 accuracy guards and §10 anti-patterns apply to
+  every draft.
+- To see where the offer lands, put the draft one beat per line (hook first)
+  and run `python3 unicorn-ad-structure/tools/beat_timing.py draft.txt --offer N`,
+  where N is the offer's beat number as the tool prints it (B1 is the line
+  after the hook).
+
+Where the structure doc differs from the rules on this branch, **this
+branch's rules win** until the strategist rules otherwise:
+
+- **Season.** The doc quotes Black Friday copy from the winners ("we launched
+  our Black Friday sale"). We are Evergreen: name the mechanic (Buy 2 Get 2
+  Free), never "sale" (§C.8.3).
+- **Visual column.** Follow §D.1.5 (Mark Broll Selection naming). The doc's
+  visual notes say what a shot must show, not what goes in the cell.
+- **Proof stack.** The doc says no "free returns" (NK759 and NK624 banned it);
+  §C.4 still lists "Free returns. Free shipping." Follow §C.4 until the
+  strategist settles it.
+- **Sharpener.** Engine 6D (NK532) is a sharpener ad, out of scope here.
+
+From 2027 the strategist sends a new set of winners each month. Add each batch
+as `unicorn-ad-structure/MONTHLY-UPDATE-PROCESS.md` describes and track every
+concept in `unicorn-ad-structure/winners-ledger.md`. Never guess the
+structure: analyse only the winners supplied. The folder was built on branch
+`claude/youthful-hamilton-pbi38j` and copied here; keep both copies the same
+when a batch is added.
+
 ## Where things live
 
 - `brand-pack/` — the full reference library (read-only source material,
@@ -103,6 +148,8 @@ script comes in, check with the strategist before writing it.
   knives from NK`. A supporting knife (not the hero) gets its fixed
   montage line, e.g. `Montage clip tiger cleaver`, plus `broll clip of cutting
   using [knife]` when its line cuts. Rules: process doc §D.1.5.
+- `unicorn-ad-structure/` — the winning formula and the structure of the
+  long-running winners, with per-concept evidence (see the section above).
 - `daily-ad-rewrites/processed-inspo-log.md` — dedup ledger. Every TrendTrack
   ad used by the daily routine gets logged here (ad id/URL, date used, which
   products it was adapted for). **Check this before picking new inspo ads**
