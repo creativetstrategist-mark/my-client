@@ -7307,6 +7307,106 @@ was confirmed this way: 19 rows, every channel matching its editor, and **no oth
 in the database carrying a value**, which also proves nothing was written outside the
 intended set.
 
+## ✅ 2026-12-14 (ninth run): 12 assigned, nothing to flag, and two long-running items close
+
+**12 in scope, 12 posted, 12 flipped, 0 held.** All Mark's: three concepts × four
+products (**Sock Drawer**, **The Cheap One**, **Not Just One** × Feather, Blackout,
+Santoku, Tiger Cleaver). Every one gated clean, every one already `Generalist`.
+**The first batch of this size with nothing to report** — and the first run with the
+`Slack Thread` step live.
+
+### ✅ The `Slack Thread` step worked exactly as designed
+
+One `update_properties` per brief setting **`Status` and `Slack Thread` together**, as
+the standing instruction prescribes. Verified after: 12 rows, all `Assigned to Editor`,
+all carrying a link, and **every channel ID inside each URL matching that page's
+`Editor`**. No third write, no window, nothing to reconcile.
+
+### ✅ The customer count is settled — and the batch already complies
+
+Another session recorded Mark's ruling minutes before this run: **150,000 on knife
+briefs, 100,000 on Rolling Sharpener briefs**. Merged before gating (the file is not
+single-writer, and `git fetch` before recording is why it was seen).
+
+**All 12 say "Over 150,000 customers."** So the count question that ran from 2026-12-02
+to today — 100,000 → 147,000 → "Over 150,000" → 150,000, four values live in one batch
+this morning — **is closed, and the first briefs written after the ruling already match
+it.** Nothing to flag on any of the 12.
+
+### 🔄 The Tiger Cleaver size item closes, and I was over-flagging it
+
+**NK1201 and NK1204 put the size in the Tiger Cleaver's own fact list:** *"10 inches,
+high-carbon steel, rosewood handle, leather sheath"*, with an on-screen
+**`Super: HAND-FORGED · 10-INCH · ROSEWOOD`**. NK1199, NK1205 and NK1207 state it in
+copy too (*"10 inches of steel"*, *"a 10-inch beast"*).
+
+So **10 inches is Mark's own stated product fact**, not an error. The NK913/NK914 guard
+(*"never its size"*) is superseded. This play reported the size as a flag on
+**NK1157, NK1158** (12-10) and **NK1181, NK1182, NK1186** (12-14) — **those were
+over-flags**, and the item is removed from the reported set.
+
+**This is the third instance of one failure mode**, and the lesson already written for
+it would have caught it:
+
+| Date | String flagged | What it actually was |
+|---|---|---|
+| 2026-12-07 | `bottle opener tip` | Mark's own correct phrasing for the butt end |
+| 2026-12-14 (am) | the opener line in a song brief | a **transcript** of fixed audio, not editable copy |
+| **2026-12-14 (pm)** | `10 inches` on the Tiger Cleaver | **Mark's own stated product fact** |
+
+**The rule written on 12-07 — find the string in a brief Mark wrote this week — is the
+test, and it was not run on the size claim.** An old guard (NK913/NK914) was treated as
+current without checking it against this week's briefs. **Standing correction: before
+re-raising a claim from the reported set, confirm it is still absent from the
+strategist's current briefs.** A reported item is a hypothesis with a date on it, not a
+permanent rule.
+
+### ✅ The `Category` / Batch-name mismatch is fixed
+
+Reported three times in two days (12-10), from three different sources: `Category` =
+`Net New` against an `Adapt` token in the Batch name. **All 12 of these carry `_New_`
+with `Category` = `Net New`.** Consistent on every brief and every File naming row.
+**Closed.**
+
+### 🆕 The first `Mkt-AU` briefs this play has handled
+
+**NK1198, NK1205, NK1206 and NK1207** are `Mkt-AU` — every prior brief was `Mkt-US` or
+`Mkt-All`. They carry a full localisation spec, not just a market token: **two separate
+Australian ElevenLabs voices** (customer and brand), cast as separate takes with
+*"One voice doing both parts will come back in revision"*, and AU slang kept on purpose
+and named per brief (*"mate", "reckons", "old man"* / *"barbie"* / *"mum"* /
+*"missus"*). Worth knowing the play now routes more than one market.
+
+### ✅ Techniques worth copying
+
+- **Per-editor length ceilings, now on three editors**: *"under Onyeka's 72 s"*
+  (NK1192, NK1205), *"under Hammad's 90 s"* (NK1198). The budget is stated against the
+  editor who has to hit it.
+- **"No lineup, on purpose", with the reason**: NK1197, NK1202, NK1203, NK1204 omit the
+  4-knife catalogue because *"the argument is 1 knife you keep against a drawer of
+  knives you replace, so a 4-knife catalogue would work against it."* A structural
+  omission explained rather than left looking like a gap.
+- **Persona swaps justified in the brief**: MIKE on a Santoku (*"MIKE here because Sock
+  Drawer is a Return Story, the MIKE engine"*), JOHN on a Blackout (*"JOHN here because
+  this is the Cheap One engine"*). The editor is told why the usual pairing moved.
+- **Claims scoped to the hero, consistently**: *"Full-Tang is said about the Feather
+  only"*, *"No runs of 500 in this brief — that's the Feather's"*, and on NK1201
+  *"Nobody in this brief is called Full-Tang."*
+- **A guard that names the shot to skip, not just the claim**: *"Skip any library shot
+  named 'etched' or 'engraved', and the dragon fruit shot."*
+
+### ⚠️ The one open difference: tiger stripes
+
+Mark's briefs say the Tiger Cleaver has **no stripes** (*"No stripes and no dragon on it
+(the dragon is the Santoku's)"* — NK1199, NK1201, NK1204, NK1205, NK1207, and the same
+instruction behind NK1116/NK1117's *"Swap the NK222 shot if it shows a dragon or
+stripes"*). Andy's **NK1181, NK1182 and NK1186** call it *"a tiger-striped face"*.
+
+Stripes are on the accepted-as-shipped list (NK651, *"ten inches of tiger-striped
+blade"*), **so this is not a claim error** — it is two strategists giving editors
+opposite instructions about the same knife's appearance, which is the same class as the
+copper/brass dragon split. Reported, not acted on.
+
 ## Run history
 
 ¹ Out-of-scope rows are **not counted here**, per the hard rule — the column
@@ -7390,3 +7490,4 @@ a malformed row). See *What "never touch" covers*.
 | 2026-12-14 (sixth run) | — | — | — | — | **Mark: *"revert NK1186 too"*.** Reverted; both opener edits from the fourth run are now undone and both pages match their audio. **This corrects the scope recorded an hour earlier**: the rule is not keyed on a Suno track being provided but on **whether the script transcribes audio that already exists**. NK1186 has no track — it reuses the **NK222 project VO** — and Mark's answer makes clear that counts the same way. The narrow reading was corrected in place rather than left standing. 📝 **Added a practical test**, because the signal is in the brief's own words: *"the copy below is what is on this track, word for word"* and *"same VO, same music, same cut… start from the project file"* both mean **transcript, do not edit**; while *"The script is locked, **record every line fresh**"* (NK1116, NK1117) means the opposite — **editable**, because the audio does not exist yet and the editor records from the page. The question is always which came first, the page or the audio. ⚠️ **What the flag cost, recorded honestly:** flagging the gap instead of extending the rule was right, but NK1186 sat with a page/audio mismatch for the length of one round trip. The mitigation is the one used here — state the reason the wording misses the case in the same message as the flag — not to start guessing at scope. |
 | 2026-12-14 (seventh run) | — | — | — | — | **Standing instruction added, no briefs touched.** Mark: *"whenever you send the task on each slack channel… grab the link of each slack thread and add it on the 'slack thread' field inside notion"*. **Verified against the live data source first rather than assumed**: the property exists and is **`Slack Thread`, type `url`** — capital S, capital T, where the instruction said it lowercase. The value is `slack_send_message`'s own **`message_link`**, written verbatim; no lookup is needed, and it is the thread root, so it opens the thread. **⚠️ Parent's link, never a reply's** — a threaded reply's permalink comes back with `?thread_ts=…&cid=…` and points at the reply. **Folded into the flip as one `update_properties` call setting `Status` and `Slack Thread` together**, deliberately not a third write: a separate write could leave the brief flipped out of `Ready to edit` with the link lost and no sweep to revisit it, whereas one call means the brief is either assigned *and* tracked or still queued. Not posted ⇒ nothing written, so an empty field is itself the signal a brief never went out. **Two readings flagged rather than assumed**: the `#11-mark` fallback post (written, newest wins, though the page stays `Ready to edit`) and re-assignment (field updated to the new editor's thread). **Today's 19 posts not backfilled** — *"moving forward"* taken at its word; the links are still recoverable from the channels since each message carries its Creative ID, and a 19-page bulk write was offered rather than done. 📝 **Also found while verifying**: four `Product` options the abbreviated schema omits, including **`Rolling Knife Sharpener`**, which this play has been routing for weeks. The per-page footer's *"Some columns or options are omitted"* is literal — fetch the data source before concluding a property does not exist. That is what found `Slack Thread`. |
 | 2026-12-14 (eighth run) | — | — | — | — | **Backfill on request: *"backfill today's 19 posts"*.** Wrote `Slack Thread` on all **19 editor-channel posts** of 2026-12-14 from the `message_link` values returned at post time, then **verified by SQL**: 19 rows, **every channel ID inside the URL matching that page's `Editor`**, and no other row in the database carrying a value — so nothing landed on the wrong page and nothing outside the intended set. Hammad 5, Umar 5, Hasnain 3, Naveed 2, Abdul 1, Anas 1, Onyeka 1, Waheed 1. ⚠️ **Corrected this file's own count while doing it**: the day produced **20** posts, not 19 — 19 to editor channels plus the `#11-mark` fallback for NK1004. The previous entry wrote "all 19 … (18 assignments + NK1182 … plus the NK1004 fallback)", which counts to 20 while saying 19, and **Mark echoed the wrong number straight back into an instruction**. The backfill covered the 19 editor-channel posts (the unambiguous set, and what *"each slack channel"* means); **NK1004's fallback link stays unwritten** and open for Mark, since its page has since left `Ready to edit`. 📝 **Lesson: a number this file states gets read back as fact and acted on — count the list, do not summarise it.** ✅ **Also added the verification query**, which is worth having standing: because the channel is inside the URL, a `Slack Thread` value can be checked against the `Editor` property, so the one silent failure mode of a bulk write to this field is detectable in a single read. |
+| 2026-12-14 (ninth run) | **12** | — | — | 0 | **12 in scope, 12 assigned, 0 held — the first batch of this size with nothing to flag.** All Mark's: three concepts × four products (Sock Drawer, The Cheap One, Not Just One × Feather, Blackout, Santoku, Tiger Cleaver). Umar 2, Hasnain 3, Hammad 1, Naveed 2, Anas 1, Waheed 2, Onyeka 1. All gate-clean, all `Generalist`, queue empty after. ✅ **First run with the `Slack Thread` step live**, and it behaved as designed: one `update_properties` per brief setting `Status` and the link together, then verified — 12 rows, all assigned, all linked, **every channel ID inside each URL matching that page's `Editor`**. ✅ **The customer count is settled and already complied with**: another session merged Mark's ruling (knife briefs **150,000**, Rolling Sharpener **100,000**) minutes before this batch, and **all 12 say "Over 150,000"** — closing the item that ran from 12-02 through four live values this morning. The `git fetch` before recording is why the ruling was seen before gating. 🔄 **The Tiger Cleaver size item closes, and this file was over-flagging it**: NK1201 and NK1204 put *"10 inches"* in the knife's own fact list with a **`10-INCH` super**, so it is Mark's stated fact and NK913/NK914's *"never its size"* is superseded — the flags raised on NK1157, NK1158, NK1181, NK1182 and NK1186 were wrong. **Third instance of one failure mode** (after `bottle opener tip` and the transcript episode), and the 12-07 rule would have caught it: *find the string in a brief Mark wrote this week*. **Standing correction recorded: a reported item is a hypothesis with a date on it — re-verify before re-raising it.** ✅ **The `Category`/Batch-name mismatch is fixed**: reported 3× in two days, and all 12 now carry `_New_` with `Category` = `Net New`. Closed. 🆕 **First `Mkt-AU` briefs** (NK1198, NK1205, NK1206, NK1207), with two separate Australian voices cast as separate takes and AU slang kept on purpose — the play now routes more than one market. ✅ Techniques: **per-editor length ceilings on three editors** (Onyeka 72s, Hammad 90s), **"no lineup, on purpose" with its reason stated**, **persona swaps justified in-brief**, and claims scoped to the hero (*"Nobody in this brief is called Full-Tang"*). ⚠️ One open difference: Mark's briefs say the Tiger Cleaver has **no stripes** while Andy's NK1181/1182/1186 call it *"tiger-striped"* — stripes are on the accepted list, so an instruction conflict rather than a claim error, same class as the copper/brass dragon split. |
