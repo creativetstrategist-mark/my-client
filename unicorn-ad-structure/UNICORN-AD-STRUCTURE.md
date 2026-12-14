@@ -12,6 +12,58 @@ Nothing here is guessed. Every rule names the winners it comes from. The per-con
 | Version | Date | Batch | Change |
 |---|---|---|---|
 | v1 | 2026-12-14 | 2026-12 (initial), 31 concepts | First build. |
+| v1.1 | 2026-12-14 | 2026-12 (initial), 31 concepts | Added "The winning formula" summary at the top. |
+
+---
+
+## The winning formula
+
+> **A contradiction hook about one hero knife, then a story where the deal settles the tension, then "four knives for the price of two", proof, and a close that calls back to the hook.** It has to be cut cleanly. Once it wins, scale it by changing one thing at a time.
+
+**The beats, with where each falls in the script (share of the spoken words):**
+
+| Share of script | Beat | What it does |
+|---|---|---|
+| 0–4% | **Contradiction hook** | One line that creates a "why?": "shipped back the knife he loved", "more than a knife". The hero knife is on screen in the first frame. |
+| 4–20% | **Someone with a stake** | A customer, the brand, or the viewer's own objection. "He loved it." |
+| 10–35% | **Tension** | The deal causes the problem ("four days later we launched B2G2"), or an enemy is named ("same stamped steel, different box"). |
+| 30–57% | **The turn** | The brand steps in as a human ("Buddy… just this once"), or the hero is revealed as the answer, with hand-forged proof. |
+| 55–90% | **Offer as the answer** | "Here's what's going in the box": the hero first, then three more. It ends on "Four knives. Price of two." |
+| 85–97% | **Proof** | Lifetime warranty, 30-day trial, 147,000 customers. |
+| 95–100% | **Callback close** | A jab that loops back to the hook, then "Link's below." |
+
+**Pick the version by persona and market:**
+
+| Version | Who and where | Length | Winners |
+|---|---|---|---|
+| **Return Story** | MIKE (funny, insult hook) or JOHN; US and AU | 113–180 s | NK222, NK759, NK651, NK168, NK284 |
+| **What if Manifesto** | JOHN (calm, cinematic, no insults); US | about 106 s | NK184, NK326 |
+| **Deal-answer** | VANCE, AU and UK only; the deal is the hook's subject | 39–61 s | NK402, NK401, NKEOFY005 |
+
+**Non-negotiables:**
+
+- One hero product. "Multi" briefs never lasted.
+- The offer answers the hook and never opens the ad. With no offer at all, it doesn't last either.
+- In the US, don't shorten a long winner.
+- Real footage only, the knife always looks big, and no AI characters or scam-coded stock clips.
+- Follow the accuracy guards in §9:
+  - Never "etched" or "Japanese".
+  - The Blackout bottle opener is in the handle.
+  - No dragon or stripes on the Tiger Cleaver.
+  - No prices, no review counts, no "free returns".
+
+**How to scale a winner.** Keep the body locked and change one thing per cut, in this order:
+
+1. 3–10 new hooks.
+2. A new editor.
+3. A new voice (whisper, female whisper).
+4. Market slang (champ / mate / buckaroo).
+5. A new hero knife.
+6. The seasonal offer.
+
+The longest runs came from doing this, not from writing new scripts.
+
+> **How sure we are.** Only the Return Story and What if versions have clean proof: NK222, NK184 and NK326 held for 6–9 straight weeks outside the Black Friday season. Several of the newer winners ran during BFCM, and the short deal version has only been proven in AU and UK. Each new batch of winners will either back this up or narrow it.
 
 ---
 
