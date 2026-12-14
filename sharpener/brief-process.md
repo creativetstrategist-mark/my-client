@@ -32,8 +32,8 @@ The 3 hooks (H1-H3) are variants inside that one brief, not separate briefs.
 | §C.3.0 say the offer by name, in numerals | **Holds**: *"40% off, and the 2 polishing discs come free."* Never a paraphrase that avoids saying 40%, never spelled out. |
 | §C.3.1 JOHN on offer-led concepts | **Does not apply.** DANA is the sharpener avatar (`sharpener/dana-persona.md`). |
 | §C.3.2 never state a price | **Holds.** |
-| §C.4 close: CTA → proof stack → parting jab; "Link's below" last | **Holds.** Sharpener proof stack: 147,000 customers · lifetime warranty · 30-day money-back. |
-| §C.4.1 numerals | **Holds.** `40%`, `2 discs`, `400 GRIT`, `30 days`, `147,000`. |
+| §C.4 close: CTA → proof stack → parting jab; "Link's below" last | **Holds.** Sharpener proof stack: 150,000 customers · lifetime warranty · 30-day money-back. |
+| §C.4.1 numerals | **Holds.** `40%`, `2 discs`, `400 GRIT`, `30 days`, `150,000`. |
 | §C.5 register, no endorsements, no meat-cut names, no bread | **Holds.** Cutting demos are vegetables, fruit or paper (tomato, onion, cucumber, apple, a sheet of paper). |
 | §C.5.1 the lineup beat | **Never on the sharpener.** No second product, and never our knives. Its slot in the structure goes to the **demo beat**: the same plain knife failing, being rolled, then slicing clean. |
 | §C.5.2 name the product before the feature stack | **Holds.** One line: *"This is the Northern Knife Rolling Sharpener."* (NK1145 adds the name device: "the name tells you how it works: you roll it" — don't repeat that device from NK1145 verbatim.) |
