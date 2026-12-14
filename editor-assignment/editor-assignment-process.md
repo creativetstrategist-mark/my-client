@@ -7044,7 +7044,7 @@ One string per page, one occurrence each:
 | | Before | After |
 |---|---|---|
 | **NK1181** body blk 12 | *"…and a bottle opener **notched into the blade**."* | ↩️ **reverted — see the Suno rule below; NK1181 has a track, so its script is not revised** |
-| **NK1186** body blk 12 | *"…and a bottle opener **notched into the blade**."* | *"…and a bottle opener **notched into the butt of the handle**."* |
+| **NK1186** body blk 12 | *"…and a bottle opener **notched into the blade**."* | ↩️ **reverted too — Mark extended the rule to it; see below** |
 
 The replacement keeps Andy's verb and sentence rhythm and takes its location wording
 from Mark's own briefs the same day: *"the opener is at the tip of the handle, the
@@ -7096,7 +7096,7 @@ Same phrase, same block position, reported in the same 12-14 report, sent to Uma
 override an hour earlier. **Mark named two briefs; two were fixed.** Raised as a question
 rather than folded in — widening a named fix is how a two-cell edit becomes a 43-cell one.
 
-## 🎵 Standing rule: a brief with a Suno track provided does not get its script revised
+## 🎵 Standing rule: a script that transcribes audio already made does not get revised
 
 **Mark, 2026-12-14, verbatim: *"If there's a suno track provided no need to revise any
 script."*** Given in answer to this file's own question about NK1181, minutes after the
@@ -7133,14 +7133,24 @@ that the page is not where it gets fixed.
 | **NK1181** Return Feather Lunatic Song | Yes (v4, 2:29) | **No** — reverted |
 | **NK1182** Return Berserker Lunatic Song | Yes (v1 attached) | **No** — and this is the answer to the open question about its identical opener line |
 | **NK1179** Pack His Order | Yes (v3 Byorn B, 1:53) | **No** |
-| **NK1186** Lunatic Subtitle Styles | **No** — reuses the **NK222 project VO**, no track attached | Not covered by the literal rule; **fix kept**, and flagged to Mark as the one brief his wording does not reach |
+| **NK1186** Lunatic Subtitle Styles | **No Suno track** — reuses the **NK222 project VO** | **No** — Mark extended the rule to it on being asked: *"revert NK1186 too"* |
 
-**The distinction to hold:** the rule keys on *a Suno track being provided*, which is
-what makes the page a transcript. NK1186 has no track — its audio is NK222's delivered
-VO — so it sits outside the wording even though the same logic arguably applies.
-**Flagged rather than extended**, for the same reason the 43-cell replacement was
-stopped: a named instruction gets followed at its stated scope, and the gap gets
-reported.
+### ↩️ Corrected the same day: the rule is about transcripts, not about Suno
+
+This section first read the rule narrowly — keyed on *a Suno track being provided* — and
+so kept NK1186's fix, because NK1186 has no track: its audio is NK222's delivered VO.
+The gap was flagged to Mark rather than closed by inference. **He closed it: *"revert
+NK1186 too"***, and that edit was reverted as well.
+
+**So the operative test is not "is there a Suno track" but "does this script transcribe
+audio that already exists".** A reused project VO counts exactly as a Suno track does.
+Both make the page a record of the audio rather than an instruction for it.
+
+Flagging rather than extending was still the right move — a named instruction gets
+followed at its stated scope and the gap gets reported — but note what the flag cost:
+**one brief sat with a page/audio mismatch for the time it took to ask.** When the
+reason behind a rule plainly covers a case its wording misses, say so in the same
+breath as the flag, which is what was done here, and the round trip is one message.
 
 ### The general lesson, which is the one to keep
 
@@ -7157,6 +7167,18 @@ has three cases of the same mistake class:
 A brief's text is not uniformly instructions. A Visual cell can be a library clip
 **name**; a Copy cell can be a **transcript of fixed audio**. Neither takes a correction.
 Only text the editor will actually produce from does.
+
+### 🔎 How to tell, in practice
+
+A script is a transcript, and therefore off limits, when the brief says any of:
+
+- *"The copy below is what is on this track, word for word"* (NK1179, NK1180, NK1181)
+- *"same VO, same music, same cut… Start from the <ID> project file"* (NK1186)
+- *"The script is locked, record every line fresh"* — **this one is the opposite**: NK1116
+  and NK1117 say it, and they are **editable**, because the audio does not exist yet.
+  The editor records from the page, so the page is the instruction.
+
+The question is always **which came first, the page or the audio**.
 
 ## Run history
 
@@ -7238,3 +7260,4 @@ a malformed row). See *What "never touch" covers*.
 | 2026-12-14 (third run) | **1** | — | — | 0 | **Hold lifted by name: *"send NK1182"*.** The second override in this file's history, and it followed NK680's procedure exactly. **Re-read first**, and the page was **unchanged** since the 12:23 edit — `page_last_edited_at` 12:23:04, the **MUSIC + VO TRACK** line still reading *"Track being generated, added here once Andy picks the take"*. So this is a **knowing override, not a lifted hold**: Mark had the flag twice today and named the brief anyway, which is what makes it actionable. Gate re-verified on the re-read (`Andy\_Umar` in the Batch name and all 3 File naming rows, `Editor` = Umar, `Specialty` = `Generalist`). Posted to `#11-umar-editing`, **then the superseded-note reply threaded under it**, then flipped. Both closing reads: **no `Ready to edit` rows at all** — the queue is fully drained for the first time since the log began. 📝 **The thread note is the part worth keeping.** Per the standing rule, an override says so to the editor: Umar opens a brief whose own page says its audio is still being chosen. The reply states that line is superseded and Mark has cleared it, points him at the attached file, and — because the brief says to cut on the track and never pause it — asks him to flag **before** re-timing the whole cut if the attached take is not the one Andy means to ship, routing him to the brief's own *"say so in the thread and Andy re-runs the track"*. That is the NK680 note adapted to an audio dependency rather than an unfinished script: name what is superseded, name who cleared it, and name the cheapest moment to raise the problem. ⚠️ **Not re-flagged to Mark, by design**: NK1182's claim issues (the opener *"notched into the blade"*, *"the biggest deal we've ever run"*, the Tiger Cleaver's ten inches, Berserker scarcity) were all reported hours earlier in the 12-14 run. An override clears the hold, not the findings, and repeating them on the same day would be noise rather than a report. |
 | 2026-12-14 (fourth run) | — | — | — | — | **Not a sweep: an authorised page edit.** Mark: *"fix the bottle opener error in NK1181 and NK1186"*. Both Andy's, both already `Assigned to Editor` — the NK795 pattern, second use. Replaced *"a bottle opener notched into the blade"* with *"…notched into the butt of the handle"*, one occurrence per page (both `update_content` calls succeeding **proves** there was no second copy in a closing callout or script block). Location wording taken from Mark's NK1192–NK1194 the same day. **No thread note**, per 2026-11-17. ✅ **Left alone: the `bottle opener tip` Visual cells** — a library clip name and Mark's own correct phrasing for the butt end; the 12-07 lesson is what held this to two cells. 🚨 **Reported with the fix: a page edit cannot reach either line.** Both bodies are transcripts of existing audio — NK1181's is **sung on the Suno track** (*"No ElevenLabs on this one… the copy below is what is on this track, word for word"*), NK1186's is **NK222's delivered VO** (*"same VO, same music, same cut"*), which all **8** subtitle exports inherit. So the pages are now correct over audio that is not, and the editors are told to match page to track word for word. NK1181's own route is *"say so in the thread and Andy re-runs the track"*. **NK222 was not opened** — its `Strategist` is unknown from any in-scope read, and the Callum rule forbids opening it to find out; flagged for Mark instead, alongside NK1117's existing *"Swap the NK222 shot if it shows the opener in the blade"*. ⚠️ **NK1182 carries the identical line and was not touched** — two briefs named, two fixed; raised as a question instead of widened. |
 | 2026-12-14 (fifth run) | — | — | — | — | **A ruling that reversed the previous run.** Mark, verbatim: *"If there's a suno track provided no need to revise any script."* **The NK1181 opener edit was reverted** — put back to *"notched into the blade"* to match the Suno track. Not mere deference: these briefs' subtitles *"land on the sung words, not on a VO"*, so the page edit would have had Hammad caption a line the track does not sing, while leaving the ad itself unchanged. **Where a Suno track is provided, the script is a transcript, not an instruction, and is not edited** — the fix for a claim in a sung line is Andy re-running the track. **This also answers the open NK1182 question: no**, it has a track, so its identical opener line is not a page edit either; same for NK1180's *"our biggest deal ever"* and NK1179. ⚠️ **NK1186's fix was kept and the gap flagged**: it has **no Suno track** (it reuses the NK222 project VO), so Mark's wording does not literally reach it — reported rather than extended, for the same reason the 43-cell replacement was stopped. 📝 **The lesson, third instance of one class**: before editing a string, establish what the string *is*. A Visual cell can be a library clip **name** (12-07) and a Copy cell can be a **transcript of fixed audio** (this ruling); neither takes a correction. Only text the editor actually produces from does. The claim error itself remains real and remains reported — what changed is where it gets fixed. |
+| 2026-12-14 (sixth run) | — | — | — | — | **Mark: *"revert NK1186 too"*.** Reverted; both opener edits from the fourth run are now undone and both pages match their audio. **This corrects the scope recorded an hour earlier**: the rule is not keyed on a Suno track being provided but on **whether the script transcribes audio that already exists**. NK1186 has no track — it reuses the **NK222 project VO** — and Mark's answer makes clear that counts the same way. The narrow reading was corrected in place rather than left standing. 📝 **Added a practical test**, because the signal is in the brief's own words: *"the copy below is what is on this track, word for word"* and *"same VO, same music, same cut… start from the project file"* both mean **transcript, do not edit**; while *"The script is locked, **record every line fresh**"* (NK1116, NK1117) means the opposite — **editable**, because the audio does not exist yet and the editor records from the page. The question is always which came first, the page or the audio. ⚠️ **What the flag cost, recorded honestly:** flagging the gap instead of extending the rule was right, but NK1186 sat with a page/audio mismatch for the length of one round trip. The mitigation is the one used here — state the reason the wording misses the case in the same message as the flag — not to start guessing at scope. |
