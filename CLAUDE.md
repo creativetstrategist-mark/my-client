@@ -132,7 +132,8 @@ Five things that are easy to get wrong:
   and changes the whole cut's format device and grade.
 - **The locked Iteration 2 script changes only through the fix list** in spec §4.3:
   product-fact errors, "Japanese", prices, "Free returns", and the customer count
-  (150,000 from 2026-12-14; older winners say 100,000 or 147,000). Each change is marked `Changed:` so only that line is
+  (150,000 from 2026-12-14; older winners say 100,000 or 147,000; a
+  Rolling Sharpener iteration keeps 100,000). Each change is marked `Changed:` so only that line is
   re-recorded.
 - **New pages stop at `Ready for visuals`.** This play never messages an editor.
   The editor-assignment play does that after a human moves the page on.

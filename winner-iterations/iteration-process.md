@@ -290,6 +290,7 @@ each in that row's Note as
 | A price figure in any currency | "for what it costs" form | Process doc §C.3.2 |
 | "Free returns" | Cut it from the proof stack | Andy's rule block, 2026-11-09 |
 | "100,000 customers" or "147,000 customers" | "150,000 customers" | Strategist, 2026-12-14: *"150,000 is current"* (147,000 was settled 2026-11-09, editor-assignment log) |
+| On a Rolling Sharpener iteration: "147,000" or "150,000 customers" | "over 100,000 customers" | Strategist, 2026-12-14: *"keep the 100,000 for sharpener"* (first ruled 2026-12-02) |
 | Profanity with no bleep instruction | Keep the word, add `Bleep it, censor it on screen` in the Note | Editor-assignment log, NK779 and NK810 |
 
 **Flag, do not change:** an offer other than B2G2 in the locked copy (in an
