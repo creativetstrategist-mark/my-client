@@ -41,6 +41,10 @@ Full detail: `brand-pack/01-brand/product-catalog.md`. Persona docs:
 
 ## Universal copy rules (apply to every rewrite, every product)
 
+- **Customer count is always 150,000** ("over 150,000 customers", "a
+  hundred and fifty thousand people"). Never 100,000, 147,000 or any older
+  figure, even if a source doc or older brief still says so (the user's rule,
+  14 Dec 2026).
 - **No spec-sheet jargon, ever**: no alloy codes, HRC/Rockwell numbers,
   "edge retention," "blade geometry," mm/gram specs. Say the plain material
   + the consequence ("hand-forged high-carbon steel… holds that edge").

@@ -147,7 +147,7 @@ text exactly as shown, as a plain line (no link):
 | When the line… | Write |
 |---|---|
 | says "hand forge" in any form: hand-forged, hand forged, hand-forging (any case) | `Hand forging clip` |
-| has social proof: customer counts, review counts, star ratings ("147,000 customers…", "over five thousand five-star reviews") | `12 tiles collage of men holding their knives from NK` |
+| has social proof: customer counts, review counts, star ratings ("150,000 customers…", "over five thousand five-star reviews") | `12 tiles collage of men holding their knives from NK` |
 | features the Feather (and Feather isn't the brief's `Product`) | `Montage clip of feather showing the blade and handle` |
 | features the LOKI Blackout (not the brief's `Product`) | `Montage clip of blackout showing the blade and handle and bottle opener tip` |
 | features the Santoku (not the brief's `Product`) | `Montage clip of Santoku showing the norse blade design and dragon bolster` |
@@ -291,6 +291,13 @@ one `content_updates` entry per row:
   write the entries on one line joined by `<br /><br />`.
 
 Never change other cells, the copy, the Notes, page properties, or `Status`.
+
+**One copy exception, the customer count** (the user's rule, 14 Dec 2026):
+the count is always 150,000. If the brief's copy cells or script give an
+older figure ("100,000 customers", "over a hundred thousand people",
+"147,000…"), change just that figure to "150,000" / "a hundred and fifty
+thousand" in the same call. Leave the rest of the sentence as it is, and list
+the change in the report.
 
 ### 7. Verify and report
 
