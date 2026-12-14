@@ -86,7 +86,7 @@ factual error. Do not build briefs around these.
 | LOKI Reaper | Opener notched **in the blade**. **No curved tip.** |
 | Rolling Sharpener | Separate line. **Never** reference knives, knife names, grilling or BBQ. **No sharpener scripts in this workflow** (strategist, 2026-12-09); NK1145-1146 were the last. |
 
-Brand-level claims ("147,000+ customers") work on any product.
+Brand-level claims ("150,000+ customers") work on any product.
 
 **No personalisation, on any product** (strategist, 2026-11-25: *"no personalization on Northern Knife"*). No engraved names, initials or custom marks, so never promise one. When an inspo ad's hook is a personalised product, substitute the beat (NK1029 made the name the one his family gave the knife).
 **Never borrow another SKU's review count.**

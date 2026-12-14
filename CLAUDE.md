@@ -144,7 +144,7 @@ when a batch is added.
   is free to swap; footage from outside the library is `Clip of <what>`. New footage
   only when the beat is super specific. **Two fixed visuals skip the library:**
   a "Hand-Forged" line is always `Hand forging clip`, and a social-proof line
-  ("147,000 customers…") is always `12 tiles collage of men holding their
+  ("150,000 customers…") is always `12 tiles collage of men holding their
   knives from NK`. A supporting knife (not the hero) gets its fixed
   montage line, e.g. `Montage clip tiger cleaver`, plus `broll clip of cutting
   using [knife]` when its line cuts. Rules: process doc §D.1.5.

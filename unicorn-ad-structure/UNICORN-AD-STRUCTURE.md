@@ -13,6 +13,7 @@ Nothing here is guessed. Every rule names the winners it comes from. The per-con
 |---|---|---|---|
 | v1 | 2026-12-14 | 2026-12 (initial), 31 concepts | First build. |
 | v1.1 | 2026-12-14 | 2026-12 (initial), 31 concepts | Added "The winning formula" summary at the top. |
+| v1.2 | 2026-12-14 | — | Customer count updated to 150,000 (strategist). Evidence files keep the numbers as shipped. |
 
 ---
 
@@ -29,7 +30,7 @@ Nothing here is guessed. Every rule names the winners it comes from. The per-con
 | 10–35% | **Tension** | The deal causes the problem ("four days later we launched B2G2"), or an enemy is named ("same stamped steel, different box"). |
 | 30–57% | **The turn** | The brand steps in as a human ("Buddy… just this once"), or the hero is revealed as the answer, with hand-forged proof. |
 | 55–90% | **Offer as the answer** | "Here's what's going in the box": the hero first, then three more. It ends on "Four knives. Price of two." |
-| 85–97% | **Proof** | Lifetime warranty, 30-day trial, 147,000 customers. |
+| 85–97% | **Proof** | Lifetime warranty, 30-day trial, 150,000 customers. |
 | 95–100% | **Callback close** | A jab that loops back to the hook, then "Link's below." |
 
 **Pick the version by persona and market:**
@@ -80,7 +81,7 @@ The hook opens a tension the viewer has to see resolved. A person with a stake c
 | 3 | **Tension** | 10–35% | The deal causes the problem (return stories), or an enemy is named (the knife industry sells "stamped steel… just a different box"). |
 | 4 | **The turn** | 30–57% | The brand steps in as a human ("buddy… just this once"), or the hero knife is revealed as the answer, with hand-forged proof. |
 | 5 | **Offer block: the deal resolves the story** | 55–90% | "Here's what's going in the box": the hero first, then three more. The beat ends on "Four knives. Price of two." |
-| 6 | **Risk reversal and proof stack** | 85–97% | Lifetime warranty, 30-day trial, 147,000 customers, hand-forged by real blacksmiths. |
+| 6 | **Risk reversal and proof stack** | 85–97% | Lifetime warranty, 30-day trial, 150,000 customers, hand-forged by real blacksmiths. |
 | 7 | **Callback close** | 95–100% | A jab that loops back to the hook ("Don't be the lunatic…"), then "Link's below." |
 
 **The five rules every sustained winner followed:**
@@ -283,7 +284,7 @@ The timing below is measured. It is each beat's share of the spoken words in the
 | 3 | **Tension** | 8–35% | 21–32% | Return stories: **the deal launches as a plot event** ("four days later we launched the biggest deal we've ever run"), then he tries to fix it himself, fails and ships the knife back. What if: the enemy ("the knife industry has been lying… same stamped steel… just a different box"). | Split screen against a dull or stamped knife (NK146/NK184). Return stories: the returns queue and the box. |
 | 4 | **The turn** | 30–56% | 32–57% | Return stories: a staffer catches the return and calls him. "Buddy, I hear you. But you're making this ten times harder than it needs to be. Just this once…". What if: "The Feather Knife was built as the answer to all of that. Hand-forged by a real blacksmith. One blade at a time." | Forging and hand-finish b-roll, real people, never AI characters (NK313). |
 | 5 | **Offer block** | 53–90% | 57–78% | "Here's what's going in the box." Then the hero first ("the one he almost sent back"), then three more, about 7% of the script each. The block lands on **"Four knives. Price of two."** What if instead frames the deal as a what-if and adds scarcity: "next drop… three months away". | Each knife gets its own shots. "BUY 2 GET 2 FREE" as an on-screen super in Bebas Neue (Andy on NK313). |
-| 6 | **Risk reversal and proof** | 85–97% | 78–95% | "The deal is live right now, storewide. Every knife hand-forged one at a time… lifetime warranty, 30-day money-back trial, over 147,000 customers." | A collage of real customers holding knives (NK168). **No review counts on screen** (NK759). |
+| 6 | **Risk reversal and proof** | 85–97% | 78–95% | "The deal is live right now, storewide. Every knife hand-forged one at a time… lifetime warranty, 30-day money-back trial, over 150,000 customers." | A collage of real customers holding knives (NK168). **No review counts on screen** (NK759). |
 | 7 | **Callback close** | 95–100% | 95–100% | A jab that loops back to the hook: "Don't be the lunatic returning your favourite knife because you couldn't figure out how to add another one to your cart." / "What if you didn't think. What if you just clicked." Then **"Link's below."** as the last line (house rule, process doc §C.4). | End on the hero knife, or the four-knife box. |
 
 **Where the offer lands.** In the return stories the deal is *named* early (8–17%), but only as the event that causes the problem. It is *pitched to the viewer* in the offer block (55–90%), with two to four beats after it. This fits the house rule "the offer resolves the subject, never replaces it" (§C.3). Its core, 60–80%, is where "Four knives. Price of two." sits.
@@ -313,7 +314,7 @@ The skeleton in §5 is shared. Pick the engine by persona and market.
 | 43–53% | The one-off favour | "When your Feather gets here, we'll send it straight back to you…" |
 | 53–57% | Into the box | "Now he's got four knives on the way instead of a refund. Here's what's in the box." |
 | 57–85% | Four-knife tour | Feather ("the one he almost sent back"), then LOKI Viking, RAGNAR Tiger Cleaver and LOKI Blackout. |
-| 85–100% | Offer, proof and callback CTA | "Four knives. Price of two." The deal is live, "over 147,000 customers", then the CTA. |
+| 85–100% | Offer, proof and callback CTA | "Four knives. Price of two." The deal is live, "over 150,000 customers", then the CTA. |
 
 **Variants that worked:**
 - **The narrator's frame:**
@@ -416,7 +417,7 @@ Each guard below exists because a winning script got it wrong.
 | **Offer:** Buy 2 Get 2 Free with the buyer's choice on all four. Never a Buy 1 Get 1 screen and no countdown timer. Sharpener: 40% + gifts. Run seasonal offers (EOFY / Father's Day B2G1) only when they are actually live. | NK759; NK532/NK1096 briefs; NKEOFY005/NKFD046 |
 | **Never state a price**, in VO, on screen or on a PDP in frame. We sell in three currencies. | Process doc §C.3.2 (strategist, 22 Sep 2026) |
 | **No review counts or star ratings on screen. No "free returns".** | NK651 kept both; NK759 and NK624 ban both. ⚠️ Process doc §C.4's proof stack still lists "Free returns". Confirm with Andy which is current. |
-| **Customer count:** "over 147,000 customers". | NK759 close (older briefs say 100,000) |
+| **Customer count:** "over 150,000 customers" (current from 2026-12-14, strategist). | The winners said 147,000 (NK759, NK915) or 100,000 (older briefs). The files in `evidence/` keep the number each ad shipped with; new copy takes 150,000. |
 
 ---
 
@@ -497,7 +498,7 @@ The table columns are `Visual | Copy/ Text Overlay | Note`.
 | 11 | Knife 3 | **Lineup (72–78%).** | Check the guards. |
 | 12 | Knife 4 | **Lineup (78–85%).** | Blackout opener in the handle. |
 | 13 | Four knives, BUY 2 GET 2 FREE super | **"Four knives. Price of two." (84–87%)** | Bebas Neue super. |
-| 14 | Customer collage | **Viewer offer and proof (85–97%):** "Deal's live right now… hand-forged… lifetime warranty, 30-day money-back trial, over 147,000 customers." | No review counts, no price. |
+| 14 | Customer collage | **Viewer offer and proof (85–97%):** "Deal's live right now… hand-forged… lifetime warranty, 30-day money-back trial, over 150,000 customers." | No review counts, no price. |
 | 15 | Hero knife | **Callback (95–100%):** "Don't be the `[hook word]`…" then **"Link's below."** | Nothing after "Link's below." |
 
 For the **What if** engine, swap the body for the six movements in §6B. For **Lucky Day**, use §6C.

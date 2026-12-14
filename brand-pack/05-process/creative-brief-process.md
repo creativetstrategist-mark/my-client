@@ -228,7 +228,7 @@ Fixed shape: **CTA → proof stack → parting jab that loops back to the hook.*
 
 The proof stack is house language, used close to verbatim:
 
-> "147,000 customers. Lifetime warranty. 30-day money-back trial. Free returns.
+> "150,000 customers. Lifetime warranty. 30-day money-back trial. Free returns.
 > Free shipping."
 
 **"Link's below" is always the last line of the close.** The proof stack runs
@@ -245,7 +245,7 @@ table cells:
 |---|---|
 | `30 days` / `30-day money back` | "thirty days" |
 | `500 in a run` | "five hundred in a run" |
-| `147,000 customers` | "a hundred and forty-seven thousand customers" |
+| `150,000 customers` | "a hundred and fifty thousand customers" |
 | `$99.90` / `$79.90` | "ninety-nine ninety" |
 
 Spelled-out numbers read as soft in a direct-response close and force the VO to
@@ -270,13 +270,14 @@ it", not an unnamed "professional kitchen". Source ads lean on this constantly
 pack to swap in. **When a mechanism needs a claim to interrogate, use the
 brand's own** — "the last knife you'll ever need" is house language and is a big
 enough claim to carry a doubt. Volume proof is the only authority we have, and
-it is **147,000 customers, never inflated.**
+it is **150,000 customers, never inflated.**
 
 **This holds on reskins of our own winners too.** Ruled by the strategist
 2026-12-02, on NK1083 (the Biggest Sale of the Year Feather cut of NKEOFY005
 "Worth it"): the parent's *"There's a reason pro chefs and pitmasters use these
 knives"* became *"There's a reason 147,000 customers use these knives"*, the
-same rhythm with our own proof. NK862-864 (Black Friday) and NK1062 (AppLovin)
+same rhythm with our own proof. (147,000 was the count then; new copy says
+150,000, current from 2026-12-14.) NK862-864 (Black Friday) and NK1062 (AppLovin)
 predate the ruling and keep the old line; do not copy it from them.
 
 **Never name a cut of meat — "meat" is the word.** No brisket, no roast, no
@@ -942,7 +943,7 @@ left as they are.
 | When the line says… | The Visual cell says, exactly |
 |---|---|
 | **"Hand-Forged"** (any form: hand-forged, hand forged, hand forge) | `Hand forging clip` |
-| **Social proof**: the customer count ("147,000 customers…"), the proof stack, reviews | `12 tiles collage of men holding their knives from NK` |
+| **Social proof**: the customer count ("150,000 customers…"), the proof stack, reviews | `12 tiles collage of men holding their knives from NK` |
 
 - They are **not library shots**, so no `Shot:` prefix. Write the phrase as
   given.
@@ -1267,7 +1268,7 @@ routine:
 - **BJORN Santoku** — never the word "Japanese", in any usage.
 - **LOKI Blackout** — opener in the **handle**.
 
-Brand-level claims ("147,000+ customers") are portable across products.
+Brand-level claims ("150,000+ customers") are portable across products.
 Per-SKU review counts are not.
 
 ---
