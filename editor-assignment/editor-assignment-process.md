@@ -1827,14 +1827,25 @@ itself the signal that the brief never went out.
   spec posts in the new editor's channel. `Slack Thread` is then **updated to the new
   thread**, since the old one is the thread telling the previous editor to stop.
 
-### 📋 Today's 19 posts are not backfilled
+### ✅ Today's posts were backfilled on request (and the count was wrong first time)
 
-The instruction says *"moving forward"*, so nothing was written retroactively. The
-`message_link` for all 19 of 2026-12-14's posts (18 assignments + NK1182 under override,
-plus the NK1004 fallback) is still recoverable — each posted message carries its
-Creative ID in the link text, so the channels can be read back and matched. **Offered to
-Mark rather than done**, since it is a bulk write to 19 of Andy's and Mark's pages that
-he did not ask for.
+The instruction said *"moving forward"*, so nothing was written retroactively at first —
+the backfill was **offered** rather than done, since it is a bulk write to Andy's and
+Mark's pages he had not asked for. **Mark then asked: *"backfill today's 19 posts"***,
+and all 19 editor-channel links were written and verified.
+
+**⚠️ The "19" was this file's own arithmetic error, corrected to Mark when he used it.**
+2026-12-14 produced **20** posts: **19 to editor channels** (18 in the sweep + NK1182
+under override) **and 1 to the `#11-mark` fallback** (NK1004). The sentence replaced here
+said "all 19 … (18 assignments + NK1182 … plus the NK1004 fallback)", which counts to 20
+while calling it 19. Mark then echoed the wrong number back. **The backfill covered the
+19 editor-channel posts**, which is the unambiguous set and matches *"each slack
+channel"*; **NK1004's fallback link was not written** — its page has since left
+`Ready to edit`, so a fallback-post link is even less clearly wanted than when the
+reading was first flagged. Still open for Mark.
+
+**The lesson is cheap and worth keeping: a number this file states will be read back as
+fact and acted on.** Count the list, do not summarise it.
 
 ### 📝 Noted while verifying: the `Product` option list has grown
 
@@ -7264,6 +7275,25 @@ A script is a transcript, and therefore off limits, when the brief says any of:
 
 The question is always **which came first, the page or the audio**.
 
+### ✅ How to verify a `Slack Thread` backfill (or any batch of writes to it)
+
+The field is self-checking, because the channel is inside the URL:
+
+```sql
+SELECT "Creative ID", "Editor", "Slack Thread"
+FROM "collection://2cf4ac62-7aac-81a8-86bf-000b96778943"
+WHERE "Slack Thread" IS NOT NULL AND "Slack Thread" != ''
+ORDER BY "Creative ID" ASC
+```
+
+Then read each row's channel ID out of the URL and check it against that row's `Editor`
+via the mapping table. A link written to the wrong page shows up immediately as a
+channel that does not belong to that editor — which is the one failure mode a bulk write
+to this field has, and the one that would otherwise be silent. The 2026-12-14 backfill
+was confirmed this way: 19 rows, every channel matching its editor, and **no other row
+in the database carrying a value**, which also proves nothing was written outside the
+intended set.
+
 ## Run history
 
 ¹ Out-of-scope rows are **not counted here**, per the hard rule — the column
@@ -7346,3 +7376,4 @@ a malformed row). See *What "never touch" covers*.
 | 2026-12-14 (fifth run) | — | — | — | — | **A ruling that reversed the previous run.** Mark, verbatim: *"If there's a suno track provided no need to revise any script."* **The NK1181 opener edit was reverted** — put back to *"notched into the blade"* to match the Suno track. Not mere deference: these briefs' subtitles *"land on the sung words, not on a VO"*, so the page edit would have had Hammad caption a line the track does not sing, while leaving the ad itself unchanged. **Where a Suno track is provided, the script is a transcript, not an instruction, and is not edited** — the fix for a claim in a sung line is Andy re-running the track. **This also answers the open NK1182 question: no**, it has a track, so its identical opener line is not a page edit either; same for NK1180's *"our biggest deal ever"* and NK1179. ⚠️ **NK1186's fix was kept and the gap flagged**: it has **no Suno track** (it reuses the NK222 project VO), so Mark's wording does not literally reach it — reported rather than extended, for the same reason the 43-cell replacement was stopped. 📝 **The lesson, third instance of one class**: before editing a string, establish what the string *is*. A Visual cell can be a library clip **name** (12-07) and a Copy cell can be a **transcript of fixed audio** (this ruling); neither takes a correction. Only text the editor actually produces from does. The claim error itself remains real and remains reported — what changed is where it gets fixed. |
 | 2026-12-14 (sixth run) | — | — | — | — | **Mark: *"revert NK1186 too"*.** Reverted; both opener edits from the fourth run are now undone and both pages match their audio. **This corrects the scope recorded an hour earlier**: the rule is not keyed on a Suno track being provided but on **whether the script transcribes audio that already exists**. NK1186 has no track — it reuses the **NK222 project VO** — and Mark's answer makes clear that counts the same way. The narrow reading was corrected in place rather than left standing. 📝 **Added a practical test**, because the signal is in the brief's own words: *"the copy below is what is on this track, word for word"* and *"same VO, same music, same cut… start from the project file"* both mean **transcript, do not edit**; while *"The script is locked, **record every line fresh**"* (NK1116, NK1117) means the opposite — **editable**, because the audio does not exist yet and the editor records from the page. The question is always which came first, the page or the audio. ⚠️ **What the flag cost, recorded honestly:** flagging the gap instead of extending the rule was right, but NK1186 sat with a page/audio mismatch for the length of one round trip. The mitigation is the one used here — state the reason the wording misses the case in the same message as the flag — not to start guessing at scope. |
 | 2026-12-14 (seventh run) | — | — | — | — | **Standing instruction added, no briefs touched.** Mark: *"whenever you send the task on each slack channel… grab the link of each slack thread and add it on the 'slack thread' field inside notion"*. **Verified against the live data source first rather than assumed**: the property exists and is **`Slack Thread`, type `url`** — capital S, capital T, where the instruction said it lowercase. The value is `slack_send_message`'s own **`message_link`**, written verbatim; no lookup is needed, and it is the thread root, so it opens the thread. **⚠️ Parent's link, never a reply's** — a threaded reply's permalink comes back with `?thread_ts=…&cid=…` and points at the reply. **Folded into the flip as one `update_properties` call setting `Status` and `Slack Thread` together**, deliberately not a third write: a separate write could leave the brief flipped out of `Ready to edit` with the link lost and no sweep to revisit it, whereas one call means the brief is either assigned *and* tracked or still queued. Not posted ⇒ nothing written, so an empty field is itself the signal a brief never went out. **Two readings flagged rather than assumed**: the `#11-mark` fallback post (written, newest wins, though the page stays `Ready to edit`) and re-assignment (field updated to the new editor's thread). **Today's 19 posts not backfilled** — *"moving forward"* taken at its word; the links are still recoverable from the channels since each message carries its Creative ID, and a 19-page bulk write was offered rather than done. 📝 **Also found while verifying**: four `Product` options the abbreviated schema omits, including **`Rolling Knife Sharpener`**, which this play has been routing for weeks. The per-page footer's *"Some columns or options are omitted"* is literal — fetch the data source before concluding a property does not exist. That is what found `Slack Thread`. |
+| 2026-12-14 (eighth run) | — | — | — | — | **Backfill on request: *"backfill today's 19 posts"*.** Wrote `Slack Thread` on all **19 editor-channel posts** of 2026-12-14 from the `message_link` values returned at post time, then **verified by SQL**: 19 rows, **every channel ID inside the URL matching that page's `Editor`**, and no other row in the database carrying a value — so nothing landed on the wrong page and nothing outside the intended set. Hammad 5, Umar 5, Hasnain 3, Naveed 2, Abdul 1, Anas 1, Onyeka 1, Waheed 1. ⚠️ **Corrected this file's own count while doing it**: the day produced **20** posts, not 19 — 19 to editor channels plus the `#11-mark` fallback for NK1004. The previous entry wrote "all 19 … (18 assignments + NK1182 … plus the NK1004 fallback)", which counts to 20 while saying 19, and **Mark echoed the wrong number straight back into an instruction**. The backfill covered the 19 editor-channel posts (the unambiguous set, and what *"each slack channel"* means); **NK1004's fallback link stays unwritten** and open for Mark, since its page has since left `Ready to edit`. 📝 **Lesson: a number this file states gets read back as fact and acted on — count the list, do not summarise it.** ✅ **Also added the verification query**, which is worth having standing: because the channel is inside the URL, a `Slack Thread` value can be checked against the `Editor` property, so the one silent failure mode of a bulk write to this field is detectable in a single read. |
