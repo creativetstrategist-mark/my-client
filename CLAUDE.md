@@ -44,7 +44,9 @@ Full detail: `brand-pack/01-brand/product-catalog.md`. Persona docs:
 - **Customer count is always 150,000** ("over 150,000 customers", "a
   hundred and fifty thousand people"). Never 100,000, 147,000 or any older
   figure, even if a source doc or older brief still says so (the user's rule,
-  14 Dec 2026).
+  14 Dec 2026). **Except the Rolling Sharpener, which keeps 100,000** ("over
+  100,000 customers"; the user's rule, 14 Dec 2026: *"keep the 100,000 for
+  sharpener"*).
 - **No spec-sheet jargon, ever**: no alloy codes, HRC/Rockwell numbers,
   "edge retention," "blade geometry," mm/gram specs. Say the plain material
   + the consequence ("hand-forged high-carbon steel… holds that edge").
