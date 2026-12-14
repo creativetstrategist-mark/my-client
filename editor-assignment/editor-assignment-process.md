@@ -243,6 +243,7 @@ every brief in the database, not only their own.
 | Post-notify status | `Assigned to Editor` | ~~`Assigned to editor`~~ — capital `E` here |
 | `Status` property type | `status` (not `select`) | — |
 | `Editor` property type | `select` — bare first-name strings, **not** Notion person objects | — |
+| Slack-link property | `Slack Thread` — capital **S**, capital **T**, type `url` | ~~`slack thread`~~, ~~`Slack thread`~~, ~~`Slack Link`~~ |
 
 Because `Editor` is a select of bare first names, it carries no email and no
 Notion user identity. The Slack destination has to come from the mapping table
@@ -1761,6 +1762,89 @@ Ordering matters: **post first, then flip.** If the flip fails, the brief gets
 announced twice — noisy but harmless. Reversed, a failed post would silently
 lose the assignment altogether. Never flip a page that was not successfully
 posted.
+
+## 🔗 Write the Slack permalink back to `Slack Thread` — standing instruction, 2026-12-14
+
+**Mark, verbatim: *"Moving forward whenever you send the task on each slack channel I
+need you to grab the link of each slack thread and add it on the "slack thread" field
+inside notion, in that way I can easily track each thread."***
+
+**The property exists and is `Slack Thread`, type `url`** (verified against the live data
+source, 2026-12-14). Capital S, capital T — Mark wrote it lowercase in the instruction;
+the live string is what to write. It takes a bare URL, like `Delivery Link`.
+
+### Where the link comes from
+
+`slack_send_message` returns it directly — no lookup, no second call:
+
+```
+{"message_link":"https://nebulastudiosiege.slack.com/archives/C0APFKCF6ET/p1797250511654359",
+ "message_context":{"message_ts":"1797250511.654359","channel_id":"C0APFKCF6ET"}}
+```
+
+Write **`message_link`** verbatim. It is the permalink of the posted message, and because
+that message is the thread root, opening it opens the thread — which is what Mark is
+tracking.
+
+**⚠️ Always the parent's link, never a reply's.** When a brief also gets a thread reply
+(a due day, an override note), that reply's own `message_link` comes back with
+`?thread_ts=…&cid=…` appended. That is a link to the reply, not the thread. The value in
+`Slack Thread` is the bare parent permalink.
+
+### Fold it into the flip — do not make it a third write
+
+The sequence is now **post → one `update_properties` call setting both fields**:
+
+```
+notion-update-page(page_id, "update_properties",
+  {"Status": "Assigned to Editor", "Slack Thread": "<message_link>"})
+```
+
+**One call, both fields.** A separate third write would open a window where the status
+flipped but the link did not land — the brief leaves `Ready to edit`, so no sweep
+revisits it, and the link is silently lost. Setting both together removes that window
+entirely: either the brief is assigned *and* tracked, or it is still queued and the next
+sweep posts it again (noisy but visible, the failure mode this play already accepts).
+
+This does not change **post first, then write**. A link is only written for a message
+that actually went out.
+
+### When there is no link to write
+
+Same rule as the flip: **a brief that was not posted gets no `Slack Thread` value.** Gate
+failure, hold, malformed row — nothing is written, and the field stays empty, which is
+itself the signal that the brief never went out.
+
+### Two readings flagged to Mark rather than assumed
+
+- **The fallback post.** A blank-`Editor` brief is posted to `#11-mark`, not to an
+  editor, and keeps `Ready to edit`. That post *is* a Slack thread about that brief, so
+  the link is written — but the page is not assigned, and the next sweep posts it to the
+  fallback again and overwrites the value with the newer thread. Recorded as: **write
+  it, newest wins.** Flagged because Mark framed the instruction around *"each slack
+  channel"* posts to editors.
+- **Re-assignment.** When Mark moves an already-assigned brief to a new editor, the
+  spec posts in the new editor's channel. `Slack Thread` is then **updated to the new
+  thread**, since the old one is the thread telling the previous editor to stop.
+
+### 📋 Today's 19 posts are not backfilled
+
+The instruction says *"moving forward"*, so nothing was written retroactively. The
+`message_link` for all 19 of 2026-12-14's posts (18 assignments + NK1182 under override,
+plus the NK1004 fallback) is still recoverable — each posted message carries its
+Creative ID in the link text, so the channels can be read back and matched. **Offered to
+Mark rather than done**, since it is a bulk write to 19 of Andy's and Mark's pages that
+he did not ask for.
+
+### 📝 Noted while verifying: the `Product` option list has grown
+
+The full schema read for this change also shows four `Product` options the abbreviated
+listing omits: **`Gunnar Butcher XXL`**, **`Multi-JOHN`**, **`Rolling Knife Sharpener`**
+and **`ONYX 8" Chef Knife`**. `Rolling Knife Sharpener` has been in live use on briefs
+this play has routed for weeks while absent from every abbreviated schema dump — a
+reminder that **the per-page schema footer says "Some columns or options are omitted"
+and means it**. Fetch the data source itself before concluding a property or option
+does not exist. That is what found `Slack Thread`.
 
 ## Edge cases (every one below was observed in the live data on 2026-10-13)
 
@@ -7261,3 +7345,4 @@ a malformed row). See *What "never touch" covers*.
 | 2026-12-14 (fourth run) | — | — | — | — | **Not a sweep: an authorised page edit.** Mark: *"fix the bottle opener error in NK1181 and NK1186"*. Both Andy's, both already `Assigned to Editor` — the NK795 pattern, second use. Replaced *"a bottle opener notched into the blade"* with *"…notched into the butt of the handle"*, one occurrence per page (both `update_content` calls succeeding **proves** there was no second copy in a closing callout or script block). Location wording taken from Mark's NK1192–NK1194 the same day. **No thread note**, per 2026-11-17. ✅ **Left alone: the `bottle opener tip` Visual cells** — a library clip name and Mark's own correct phrasing for the butt end; the 12-07 lesson is what held this to two cells. 🚨 **Reported with the fix: a page edit cannot reach either line.** Both bodies are transcripts of existing audio — NK1181's is **sung on the Suno track** (*"No ElevenLabs on this one… the copy below is what is on this track, word for word"*), NK1186's is **NK222's delivered VO** (*"same VO, same music, same cut"*), which all **8** subtitle exports inherit. So the pages are now correct over audio that is not, and the editors are told to match page to track word for word. NK1181's own route is *"say so in the thread and Andy re-runs the track"*. **NK222 was not opened** — its `Strategist` is unknown from any in-scope read, and the Callum rule forbids opening it to find out; flagged for Mark instead, alongside NK1117's existing *"Swap the NK222 shot if it shows the opener in the blade"*. ⚠️ **NK1182 carries the identical line and was not touched** — two briefs named, two fixed; raised as a question instead of widened. |
 | 2026-12-14 (fifth run) | — | — | — | — | **A ruling that reversed the previous run.** Mark, verbatim: *"If there's a suno track provided no need to revise any script."* **The NK1181 opener edit was reverted** — put back to *"notched into the blade"* to match the Suno track. Not mere deference: these briefs' subtitles *"land on the sung words, not on a VO"*, so the page edit would have had Hammad caption a line the track does not sing, while leaving the ad itself unchanged. **Where a Suno track is provided, the script is a transcript, not an instruction, and is not edited** — the fix for a claim in a sung line is Andy re-running the track. **This also answers the open NK1182 question: no**, it has a track, so its identical opener line is not a page edit either; same for NK1180's *"our biggest deal ever"* and NK1179. ⚠️ **NK1186's fix was kept and the gap flagged**: it has **no Suno track** (it reuses the NK222 project VO), so Mark's wording does not literally reach it — reported rather than extended, for the same reason the 43-cell replacement was stopped. 📝 **The lesson, third instance of one class**: before editing a string, establish what the string *is*. A Visual cell can be a library clip **name** (12-07) and a Copy cell can be a **transcript of fixed audio** (this ruling); neither takes a correction. Only text the editor actually produces from does. The claim error itself remains real and remains reported — what changed is where it gets fixed. |
 | 2026-12-14 (sixth run) | — | — | — | — | **Mark: *"revert NK1186 too"*.** Reverted; both opener edits from the fourth run are now undone and both pages match their audio. **This corrects the scope recorded an hour earlier**: the rule is not keyed on a Suno track being provided but on **whether the script transcribes audio that already exists**. NK1186 has no track — it reuses the **NK222 project VO** — and Mark's answer makes clear that counts the same way. The narrow reading was corrected in place rather than left standing. 📝 **Added a practical test**, because the signal is in the brief's own words: *"the copy below is what is on this track, word for word"* and *"same VO, same music, same cut… start from the project file"* both mean **transcript, do not edit**; while *"The script is locked, **record every line fresh**"* (NK1116, NK1117) means the opposite — **editable**, because the audio does not exist yet and the editor records from the page. The question is always which came first, the page or the audio. ⚠️ **What the flag cost, recorded honestly:** flagging the gap instead of extending the rule was right, but NK1186 sat with a page/audio mismatch for the length of one round trip. The mitigation is the one used here — state the reason the wording misses the case in the same message as the flag — not to start guessing at scope. |
+| 2026-12-14 (seventh run) | — | — | — | — | **Standing instruction added, no briefs touched.** Mark: *"whenever you send the task on each slack channel… grab the link of each slack thread and add it on the 'slack thread' field inside notion"*. **Verified against the live data source first rather than assumed**: the property exists and is **`Slack Thread`, type `url`** — capital S, capital T, where the instruction said it lowercase. The value is `slack_send_message`'s own **`message_link`**, written verbatim; no lookup is needed, and it is the thread root, so it opens the thread. **⚠️ Parent's link, never a reply's** — a threaded reply's permalink comes back with `?thread_ts=…&cid=…` and points at the reply. **Folded into the flip as one `update_properties` call setting `Status` and `Slack Thread` together**, deliberately not a third write: a separate write could leave the brief flipped out of `Ready to edit` with the link lost and no sweep to revisit it, whereas one call means the brief is either assigned *and* tracked or still queued. Not posted ⇒ nothing written, so an empty field is itself the signal a brief never went out. **Two readings flagged rather than assumed**: the `#11-mark` fallback post (written, newest wins, though the page stays `Ready to edit`) and re-assignment (field updated to the new editor's thread). **Today's 19 posts not backfilled** — *"moving forward"* taken at its word; the links are still recoverable from the channels since each message carries its Creative ID, and a 19-page bulk write was offered rather than done. 📝 **Also found while verifying**: four `Product` options the abbreviated schema omits, including **`Rolling Knife Sharpener`**, which this play has been routing for weeks. The per-page footer's *"Some columns or options are omitted"* is literal — fetch the data source before concluding a property does not exist. That is what found `Slack Thread`. |
