@@ -257,7 +257,8 @@ hype. A deal-led VANCE winner keeps its deal-first register for DANA.
   knives, twenty for Western" is correct on the sharpener (Mark, 2026-12-02):
   it describes the customer's knives. Never call the sharpener, or anything of
   ours, Japanese. The Santoku ban still holds on knife briefs.
-- **Customer count is 100,000** ("over 100,000 customers"; Mark, 2026-12-02),
+- **Customer count is 100,000** ("over 100,000 customers"; Mark, 2026-12-02,
+  confirmed 2026-12-14 when the knives moved to 150,000),
   as on Andy's NK1057 and the creator programme. A source line with the knife
   count (150,000 from 2026-12-14; 147,000 in older winners) says 100,000 on the
   sharpener.
