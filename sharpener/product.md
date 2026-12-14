@@ -55,11 +55,12 @@ in the offer.** Never show them as part of the roller (NK1097).
 
 ## Proof stack on the sharpener
 
-> **150,000 customers · lifetime warranty · 30-day money-back**
+> **Over 100,000 customers · lifetime warranty · 30-day money-back**
 
 As read on NK1145: *"147,000 customers, a lifetime warranty, and 30 days to try
-it."* Brand-level, so it carries from the knives. The count is **150,000** from
-2026-12-14 (strategist: *"150,000 is current"*); NK1145 and the archived copy in
+it."* **The sharpener's count is 100,000** ("over 100,000 customers";
+strategist, 2026-12-02, confirmed 2026-12-14). It does not follow the knives,
+which say 150,000 from 2026-12-14. NK1145 and the archived copy in
 `reference-brief-nk1145.md` keep the 147,000 they shipped with. **Do not add "free returns"
 or "free shipping"** on the sharpener (NK1145's red callout) unless the
 strategist confirms they apply to it. Never a review count or a star rating.

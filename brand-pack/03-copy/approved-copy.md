@@ -34,7 +34,9 @@ per-product ones are not.
 > historical rows in `daily-ad-rewrites/` and the archived NK1145 brief in
 > `sharpener/reference-brief-nk1145.md`, because those record what actually
 > shipped, and rewriting them would falsify the corpus. **Anything new takes
-> 150,000.** The number is **customers, never reviews or stars**, and it is
+> 150,000.** The Rolling Sharpener is the exception: it keeps its own count,
+> **100,000** ("over 100,000 customers"; strategist, 2026-12-02, confirmed
+> 2026-12-14). The number is **customers, never reviews or stars**, and it is
 > never inflated past the current figure.
 
 ---
