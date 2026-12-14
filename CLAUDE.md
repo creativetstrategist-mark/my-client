@@ -69,6 +69,17 @@ Full detail: `brand-pack/01-brand/product-catalog.md`. Persona docs:
   products it was adapted for). **Check this before picking new inspo ads**
   so the routine doesn't reuse the same source twice in a row.
 
+## Unicorn ad structure (monthly)
+
+`unicorn-ad-structure/UNICORN-AD-STRUCTURE.md` is the evidence-built structure of
+NorthernKnife's long-running winners. A unicorn is an ad that holds the weekly
+target (First Click ROAS ≥2.0 at ≥1,000 local spend, per market) for a long run.
+From 2027 the strategist sends a new set of winners each month. Add each batch
+exactly as `unicorn-ad-structure/MONTHLY-UPDATE-PROCESS.md` describes, and
+track every concept in `unicorn-ad-structure/winners-ledger.md`. Never guess the
+structure: analyse only the winners supplied, using their Notion brief, their
+Frame.io feedback and their performance.
+
 ## The daily routine
 
 A scheduled Routine fires daily (see the trigger created for this repo) and:
