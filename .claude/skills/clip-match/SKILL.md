@@ -180,7 +180,9 @@ text exactly as shown, as a plain line (no link):
   says "hand-forged" twice.
 - **The collage always wins:** social proof gets the 12-tile collage even
   when the brief says only one knife is on screen (confirmed by the user on
-  NK1019).
+  NK1019). Exception, sharpener briefs that ban showing our knives (the
+  user's call on NK1225/NK1229, 17 Dec 2026): write `Clip of a 6-tile collage
+  of plain kitchen knives being sharpened and cutting (none of ours)` instead.
 - **The brief's own product** never gets a montage. Its lines use library
   shots, plus `Hand forging clip` and the collage where the rules above fire.
 - **`Product` = Multi** (confirmed by the user on NK1004/NK996/NK947): each
@@ -293,8 +295,8 @@ one `content_updates` entry per row:
 Never change other cells, the copy, the Notes, page properties, or `Status`.
 
 **One copy exception, the customer count** (the user's rule, 14 Dec 2026):
-the count is always 150,000. If the brief's copy cells or script give an
-older figure ("100,000 customers", "over a hundred thousand people",
+the count is always 150,000. If the brief's copy cells, script or fact
+callouts (e.g. the red 🚨 callout) give an older figure ("100,000 customers", "over a hundred thousand people",
 "147,000…"), change just that figure to "150,000" / "a hundred and fifty
 thousand" in the same call. Leave the rest of the sentence as it is, and list
 the change in the report.
