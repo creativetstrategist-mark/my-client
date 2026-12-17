@@ -295,11 +295,17 @@ one `content_updates` entry per row:
 Never change other cells, the copy, the Notes, page properties, or `Status`.
 
 **One copy exception, the customer count** (the user's rule, 14 Dec 2026):
-the count is always 150,000. If the brief's copy cells, script or fact
-callouts (e.g. the red 🚨 callout) give an older figure ("100,000 customers", "over a hundred thousand people",
+the count is always 150,000 (100,000 on a Rolling Sharpener brief, below). If the brief's copy cells or script give an
+older figure ("100,000 customers", "over a hundred thousand people",
 "147,000…"), change just that figure to "150,000" / "a hundred and fifty
 thousand" in the same call. Leave the rest of the sentence as it is, and list
 the change in the report.
+
+**On a Rolling Sharpener brief the count is 100,000** (the user's rule, 14 Dec
+2026: *"keep the 100,000 for sharpener"*). Leave "100,000" / "over a hundred
+thousand" as it is. If a sharpener brief gives 147,000 or 150,000, change just
+that figure to "100,000" / "a hundred thousand" the same way, and list it in the
+report.
 
 ### 7. Verify and report
 
