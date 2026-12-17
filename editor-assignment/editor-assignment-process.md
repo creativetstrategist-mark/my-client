@@ -7407,6 +7407,60 @@ blade"*), **so this is not a claim error** — it is two strategists giving edit
 opposite instructions about the same knife's appearance, which is the same class as the
 copper/brass dragon split. Reported, not acted on.
 
+## 📣 The bump play: chasing an editor's open threads (2026-12-17)
+
+**Mark: *"Go to umar's channel and message on each thread I've sent him from Dec. 10-14.
+Message him with this: @Umar Farooq Bumping this up!"***
+
+A new on-demand action, separate from the assignment sweep: **reply in an editor's
+existing brief threads to chase them**, with no Notion read and no status change.
+
+### ✅ Filter by message author, not by date alone
+
+`slack_read_channel` on `#11-umar-editing` (`C0B28C13XDW`) returned the window in one
+page (100 messages reached back to 2026-11-11, so Dec 10–14 was fully covered — no
+pagination needed). **9 messages in the window were from Mark's account**
+(`U0A127WHE9M`): 2 on Dec 10, 7 on Dec 14. Those got the reply.
+
+**The author filter is the whole technique, and it matters for more than tidiness.**
+Mark said *"each thread **I've** sent him"*, and an editor channel carries posts from
+several people. Filtering on `U0A127WHE9M` satisfies the literal request **and
+automatically keeps the sweep clear of other strategists' threads in the same window,
+including ones this play must never touch** — without needing a judgement call at that
+boundary, and without reading or naming anything out of scope. **Use the author filter
+on any future bump, never a date range alone.**
+
+**This play's own posts are indistinguishable from Mark's**, because the connector
+posts as his account (every one carries *"Sent using @Claude"*). So "threads Mark sent"
+correctly includes the brief posts this play made for him — which is what he meant.
+
+### ⚠️ A literal `@Name` does not notify — send the member ID
+
+Mark wrote the mention as **`@Umar Farooq`**. Sent as literal text that renders as plain
+grey text and **pings nobody**, which defeats a bump. Sent as **`<@U0B17QTTMRR>`** it
+renders as *@Umar Farooq* and notifies.
+
+**So the message sent was `<@U0B17QTTMRR> Bumping this up!`** — what Mark typed, rendered
+the way he meant it. Verified by reading a thread back: it came through as
+`<@U0B17QTTMRR|Umar Farooq> Bumping this up!`, a real mention.
+
+This is the **first use of the member-ID column** in the mapping table, which until now
+was recorded as *"for the optional @-mention — off by default, since Mark's own posts
+carry none"*. It is no longer unused: **a bump needs the ID, a brief post still does
+not.** It also confirms `<@UID>` passes through `slack_send_message` intact, alongside
+the known `**bold**` conversion.
+
+### The mechanics, for next time
+
+- Reply with `thread_ts` set to the **parent's** `ts`. Most brief posts have no replies
+  yet, so the reply opens the thread.
+- **No `reply_broadcast`.** A bump belongs in the thread, not pushed to the channel
+  again; Mark did not ask for it and it would double the noise he is trying to cut
+  through.
+- **Nothing in Notion changes.** A bump is not an assignment: no status, no
+  `Slack Thread` (the field already holds that thread's parent link from the original
+  post, which is still correct).
+
 ## Run history
 
 ¹ Out-of-scope rows are **not counted here**, per the hard rule — the column
@@ -7491,3 +7545,4 @@ a malformed row). See *What "never touch" covers*.
 | 2026-12-14 (seventh run) | — | — | — | — | **Standing instruction added, no briefs touched.** Mark: *"whenever you send the task on each slack channel… grab the link of each slack thread and add it on the 'slack thread' field inside notion"*. **Verified against the live data source first rather than assumed**: the property exists and is **`Slack Thread`, type `url`** — capital S, capital T, where the instruction said it lowercase. The value is `slack_send_message`'s own **`message_link`**, written verbatim; no lookup is needed, and it is the thread root, so it opens the thread. **⚠️ Parent's link, never a reply's** — a threaded reply's permalink comes back with `?thread_ts=…&cid=…` and points at the reply. **Folded into the flip as one `update_properties` call setting `Status` and `Slack Thread` together**, deliberately not a third write: a separate write could leave the brief flipped out of `Ready to edit` with the link lost and no sweep to revisit it, whereas one call means the brief is either assigned *and* tracked or still queued. Not posted ⇒ nothing written, so an empty field is itself the signal a brief never went out. **Two readings flagged rather than assumed**: the `#11-mark` fallback post (written, newest wins, though the page stays `Ready to edit`) and re-assignment (field updated to the new editor's thread). **Today's 19 posts not backfilled** — *"moving forward"* taken at its word; the links are still recoverable from the channels since each message carries its Creative ID, and a 19-page bulk write was offered rather than done. 📝 **Also found while verifying**: four `Product` options the abbreviated schema omits, including **`Rolling Knife Sharpener`**, which this play has been routing for weeks. The per-page footer's *"Some columns or options are omitted"* is literal — fetch the data source before concluding a property does not exist. That is what found `Slack Thread`. |
 | 2026-12-14 (eighth run) | — | — | — | — | **Backfill on request: *"backfill today's 19 posts"*.** Wrote `Slack Thread` on all **19 editor-channel posts** of 2026-12-14 from the `message_link` values returned at post time, then **verified by SQL**: 19 rows, **every channel ID inside the URL matching that page's `Editor`**, and no other row in the database carrying a value — so nothing landed on the wrong page and nothing outside the intended set. Hammad 5, Umar 5, Hasnain 3, Naveed 2, Abdul 1, Anas 1, Onyeka 1, Waheed 1. ⚠️ **Corrected this file's own count while doing it**: the day produced **20** posts, not 19 — 19 to editor channels plus the `#11-mark` fallback for NK1004. The previous entry wrote "all 19 … (18 assignments + NK1182 … plus the NK1004 fallback)", which counts to 20 while saying 19, and **Mark echoed the wrong number straight back into an instruction**. The backfill covered the 19 editor-channel posts (the unambiguous set, and what *"each slack channel"* means); **NK1004's fallback link stays unwritten** and open for Mark, since its page has since left `Ready to edit`. 📝 **Lesson: a number this file states gets read back as fact and acted on — count the list, do not summarise it.** ✅ **Also added the verification query**, which is worth having standing: because the channel is inside the URL, a `Slack Thread` value can be checked against the `Editor` property, so the one silent failure mode of a bulk write to this field is detectable in a single read. |
 | 2026-12-14 (ninth run) | **12** | — | — | 0 | **12 in scope, 12 assigned, 0 held — the first batch of this size with nothing to flag.** All Mark's: three concepts × four products (Sock Drawer, The Cheap One, Not Just One × Feather, Blackout, Santoku, Tiger Cleaver). Umar 2, Hasnain 3, Hammad 1, Naveed 2, Anas 1, Waheed 2, Onyeka 1. All gate-clean, all `Generalist`, queue empty after. ✅ **First run with the `Slack Thread` step live**, and it behaved as designed: one `update_properties` per brief setting `Status` and the link together, then verified — 12 rows, all assigned, all linked, **every channel ID inside each URL matching that page's `Editor`**. ✅ **The customer count is settled and already complied with**: another session merged Mark's ruling (knife briefs **150,000**, Rolling Sharpener **100,000**) minutes before this batch, and **all 12 say "Over 150,000"** — closing the item that ran from 12-02 through four live values this morning. The `git fetch` before recording is why the ruling was seen before gating. 🔄 **The Tiger Cleaver size item closes, and this file was over-flagging it**: NK1201 and NK1204 put *"10 inches"* in the knife's own fact list with a **`10-INCH` super**, so it is Mark's stated fact and NK913/NK914's *"never its size"* is superseded — the flags raised on NK1157, NK1158, NK1181, NK1182 and NK1186 were wrong. **Third instance of one failure mode** (after `bottle opener tip` and the transcript episode), and the 12-07 rule would have caught it: *find the string in a brief Mark wrote this week*. **Standing correction recorded: a reported item is a hypothesis with a date on it — re-verify before re-raising it.** ✅ **The `Category`/Batch-name mismatch is fixed**: reported 3× in two days, and all 12 now carry `_New_` with `Category` = `Net New`. Closed. 🆕 **First `Mkt-AU` briefs** (NK1198, NK1205, NK1206, NK1207), with two separate Australian voices cast as separate takes and AU slang kept on purpose — the play now routes more than one market. ✅ Techniques: **per-editor length ceilings on three editors** (Onyeka 72s, Hammad 90s), **"no lineup, on purpose" with its reason stated**, **persona swaps justified in-brief**, and claims scoped to the hero (*"Nobody in this brief is called Full-Tang"*). ⚠️ One open difference: Mark's briefs say the Tiger Cleaver has **no stripes** while Andy's NK1181/1182/1186 call it *"tiger-striped"* — stripes are on the accepted list, so an instruction conflict rather than a claim error, same class as the copper/brass dragon split. |
+| 2026-12-17 | — | — | — | — | **Not a sweep: the first bump play.** Mark: *"message on each thread I've sent him from Dec. 10-14… @Umar Farooq Bumping this up!"* Read `#11-umar-editing`, found **9 messages from Mark's account** in the window (2 on Dec 10, 7 on Dec 14 — one page covered it, back to Nov 11), and replied in each thread. ✅ **Filtered by message author, not by date alone**: Mark said *"threads **I've** sent"*, and an editor channel carries several people's posts, so filtering on `U0A127WHE9M` both answers the literal request and keeps the sweep clear of other strategists' threads in the same window — no judgement call at that boundary, nothing out of scope read or named. **Use the author filter on any future bump.** Note this play's own posts are indistinguishable from Mark's, since the connector posts as his account, so "threads Mark sent" rightly includes the briefs it posted for him. ⚠️ **A literal `@Name` does not notify**, so the message went as **`<@U0B17QTTMRR> Bumping this up!`** — what Mark typed, rendered so it actually pings. Verified by reading a thread back: `<@U0B17QTTMRR|Umar Farooq> Bumping this up!`. **First use of the member-ID column** in the mapping table, recorded until now as unused: a bump needs the ID, a brief post still does not. Also confirms `<@UID>` survives `slack_send_message`. Mechanics: `thread_ts` on the **parent**, **no `reply_broadcast`** (a bump belongs in the thread, not pushed to the channel again), and **nothing changes in Notion** — no status, and `Slack Thread` already holds the right parent link. |
