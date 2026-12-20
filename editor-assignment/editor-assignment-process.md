@@ -7461,6 +7461,73 @@ the known `**bold**` conversion.
   `Slack Thread` (the field already holds that thread's parent link from the original
   post, which is still correct).
 
+## 🗡️ Fifteen assigned clean, three concepts × five products (2026-12-17)
+
+**Mark: *"Assign task"*.** **15 in scope, 15 assigned, nothing held, nothing flagged** —
+the first sweep where every brief passed the gate on the first read. All Mark's, all
+`Generalist`, all created that day, all `Slack Thread` empty: three concepts × five
+products. **The Swap** — NK1215 (Santoku/Waheed), NK1218 (Blackout/Naveed), NK1219
+(Feather/Fahad), NK1220 (Tiger Cleaver/Umar), NK1221 (Sharpener/Ali). **Note In The Box**
+— NK1216 (Santoku/Hammad), NK1222 (Blackout/Hammad), NK1223 (Feather/Onyeka), NK1224
+(Tiger Cleaver/Hasnain), NK1225 (Sharpener/Ali). **Birthday Card** — NK1217
+(Santoku/Onyeka), NK1226 (Blackout/Waheed), NK1227 (Feather/Ali), NK1228 (Tiger
+Cleaver/Umar), NK1229 (Sharpener/Hasnain). Every editor token after the strategist value
+matched the `Editor` property in the Batch name and all three File naming rows. Posted
+first, then `Status` + `Slack Thread` in one call each; closing re-query returned **zero
+rows in scope**, and the channel-ID-vs-`Editor` read matched on all 15.
+
+🚨 **The Santoku's product facts changed on this batch.** Every Santoku-touching
+brief in it now reads, verbatim: *"the BJORN Series Santoku is never called Hand-Forged or
+Full-Tang, never the word 'Japanese', and the VO doesn't name the dragon's metal, so don't
+add one."* That **contradicts briefs already in editors' hands** — NK1193, NK1200,
+NK1203 and NK1206 all say "Hand-Forged" for the Santoku. It also **closes two items this
+doc had been carrying**: the copper/brass dragon conflict (resolved by removing the claim
+rather than picking a metal) and "no wood species for the handle" vs Andy naming rosewood
+(Mark now names rosewood himself). Reported to Mark, not acted on: the fix, if any, is
+to the briefs already out, which is his call.
+
+✅ **First batch since the customer-count ruling, and it holds.** All three sharpener
+briefs carry **100,000**; every knife brief says **"Over 150,000"**. No mixing.
+
+🆕 **First briefs routed to Fahad** (NK1219) **and Ali** (NK1221, NK1225, NK1227).
+Both channels were already in the verified mapping; neither had carried a brief until now.
+Nothing special was needed — the gate and the post format worked unchanged.
+
+✅ **Per-editor length caps are now written into the briefs as a routing constraint.**
+Several read *"It runs past Onyeka's 72 s and Hammad's 90 s caps, so neither of them takes
+it unless the cap is lifted"* — and where Mark does route past a cap he says so in the
+brief itself (NK1216 and NK1222 to Hammad: *"This runs past your usual 90 s cap on
+purpose"*; NK1223 to Onyeka: *"past your usual 72 s cap on purpose"*). **A cap line is not
+a gate failure**, and this play does not re-route on one: the cap belongs to Mark and the
+editor, and he has already decided. Post it as written.
+
+✅ **New wording in the Feather's pattern-origin ban**: *"no 'etched', 'engraved',
+**'laser'** or 'hand-finished'"*. First time **"laser"** is named in the ban — the
+repo's own product sheet still calls the pattern laser-applied, so the brief is stricter
+than the catalog: the fact may be true, the word is still not said on screen.
+
+⚠️ **Empty Visual cells, again, and worse on the new editors' briefs.** NK1227
+(Ali) has **9 BODY rows with no Visual**, NK1225 (Ali) about 6, NK1226 (Waheed) 2 —
+where their own siblings specify the shot. Same pattern as NK1180. Posted as written (an
+empty Visual is not a gate failure), but flagged: the two editors newest to this play got
+the briefs with the most gaps. **NK1228 also carries a garbled Visual cell** — *"a
+flimsy knifehday circled"*.
+
+ℹ️ **Mark re-sent *"Assign task"* several times while this sweep ran**, across a
+long stretch of connector churn and worker restarts. Each one was the same go signal for
+the sweep already in flight, not a new one, and the closing re-query confirmed it: nothing
+new had entered the queue. **A repeated go signal mid-sweep is the same signal** —
+finish the sweep and re-query, rather than starting a second pass over briefs already
+posted. The sweep survived the churn because the order is fixed: post, then write both
+fields in one call, so a restart can only ever leave a brief *queued*, never posted-and-
+lost. Eleven flips were re-issued after restarts with no duplicate posts.
+
+📦 **NK1216 and NK1222 already read `Uploaded on Drive`** at the closing check.
+Hammad turned both around and they moved two stages past assignment while this sweep was
+still finishing. Nothing to do — recorded because it is the first time the closing
+read has caught a brief that far ahead, and it confirms the flip does not block the
+editor's own progress.
+
 ## Run history
 
 ¹ Out-of-scope rows are **not counted here**, per the hard rule — the column
@@ -7546,3 +7613,4 @@ a malformed row). See *What "never touch" covers*.
 | 2026-12-14 (eighth run) | — | — | — | — | **Backfill on request: *"backfill today's 19 posts"*.** Wrote `Slack Thread` on all **19 editor-channel posts** of 2026-12-14 from the `message_link` values returned at post time, then **verified by SQL**: 19 rows, **every channel ID inside the URL matching that page's `Editor`**, and no other row in the database carrying a value — so nothing landed on the wrong page and nothing outside the intended set. Hammad 5, Umar 5, Hasnain 3, Naveed 2, Abdul 1, Anas 1, Onyeka 1, Waheed 1. ⚠️ **Corrected this file's own count while doing it**: the day produced **20** posts, not 19 — 19 to editor channels plus the `#11-mark` fallback for NK1004. The previous entry wrote "all 19 … (18 assignments + NK1182 … plus the NK1004 fallback)", which counts to 20 while saying 19, and **Mark echoed the wrong number straight back into an instruction**. The backfill covered the 19 editor-channel posts (the unambiguous set, and what *"each slack channel"* means); **NK1004's fallback link stays unwritten** and open for Mark, since its page has since left `Ready to edit`. 📝 **Lesson: a number this file states gets read back as fact and acted on — count the list, do not summarise it.** ✅ **Also added the verification query**, which is worth having standing: because the channel is inside the URL, a `Slack Thread` value can be checked against the `Editor` property, so the one silent failure mode of a bulk write to this field is detectable in a single read. |
 | 2026-12-14 (ninth run) | **12** | — | — | 0 | **12 in scope, 12 assigned, 0 held — the first batch of this size with nothing to flag.** All Mark's: three concepts × four products (Sock Drawer, The Cheap One, Not Just One × Feather, Blackout, Santoku, Tiger Cleaver). Umar 2, Hasnain 3, Hammad 1, Naveed 2, Anas 1, Waheed 2, Onyeka 1. All gate-clean, all `Generalist`, queue empty after. ✅ **First run with the `Slack Thread` step live**, and it behaved as designed: one `update_properties` per brief setting `Status` and the link together, then verified — 12 rows, all assigned, all linked, **every channel ID inside each URL matching that page's `Editor`**. ✅ **The customer count is settled and already complied with**: another session merged Mark's ruling (knife briefs **150,000**, Rolling Sharpener **100,000**) minutes before this batch, and **all 12 say "Over 150,000"** — closing the item that ran from 12-02 through four live values this morning. The `git fetch` before recording is why the ruling was seen before gating. 🔄 **The Tiger Cleaver size item closes, and this file was over-flagging it**: NK1201 and NK1204 put *"10 inches"* in the knife's own fact list with a **`10-INCH` super**, so it is Mark's stated fact and NK913/NK914's *"never its size"* is superseded — the flags raised on NK1157, NK1158, NK1181, NK1182 and NK1186 were wrong. **Third instance of one failure mode** (after `bottle opener tip` and the transcript episode), and the 12-07 rule would have caught it: *find the string in a brief Mark wrote this week*. **Standing correction recorded: a reported item is a hypothesis with a date on it — re-verify before re-raising it.** ✅ **The `Category`/Batch-name mismatch is fixed**: reported 3× in two days, and all 12 now carry `_New_` with `Category` = `Net New`. Closed. 🆕 **First `Mkt-AU` briefs** (NK1198, NK1205, NK1206, NK1207), with two separate Australian voices cast as separate takes and AU slang kept on purpose — the play now routes more than one market. ✅ Techniques: **per-editor length ceilings on three editors** (Onyeka 72s, Hammad 90s), **"no lineup, on purpose" with its reason stated**, **persona swaps justified in-brief**, and claims scoped to the hero (*"Nobody in this brief is called Full-Tang"*). ⚠️ One open difference: Mark's briefs say the Tiger Cleaver has **no stripes** while Andy's NK1181/1182/1186 call it *"tiger-striped"* — stripes are on the accepted list, so an instruction conflict rather than a claim error, same class as the copper/brass dragon split. |
 | 2026-12-17 | — | — | — | — | **Not a sweep: the first bump play.** Mark: *"message on each thread I've sent him from Dec. 10-14… @Umar Farooq Bumping this up!"* Read `#11-umar-editing`, found **9 messages from Mark's account** in the window (2 on Dec 10, 7 on Dec 14 — one page covered it, back to Nov 11), and replied in each thread. ✅ **Filtered by message author, not by date alone**: Mark said *"threads **I've** sent"*, and an editor channel carries several people's posts, so filtering on `U0A127WHE9M` both answers the literal request and keeps the sweep clear of other strategists' threads in the same window — no judgement call at that boundary, nothing out of scope read or named. **Use the author filter on any future bump.** Note this play's own posts are indistinguishable from Mark's, since the connector posts as his account, so "threads Mark sent" rightly includes the briefs it posted for him. ⚠️ **A literal `@Name` does not notify**, so the message went as **`<@U0B17QTTMRR> Bumping this up!`** — what Mark typed, rendered so it actually pings. Verified by reading a thread back: `<@U0B17QTTMRR|Umar Farooq> Bumping this up!`. **First use of the member-ID column** in the mapping table, recorded until now as unused: a bump needs the ID, a brief post still does not. Also confirms `<@UID>` survives `slack_send_message`. Mechanics: `thread_ts` on the **parent**, **no `reply_broadcast`** (a bump belongs in the thread, not pushed to the channel again), and **nothing changes in Notion** — no status, and `Slack Thread` already holds the right parent link. |
+| 2026-12-17 | 15 | 0 | 0 | 0 | **Three concepts × five products, all 15 clean on the first read** — no gate failure, no blank editor, nothing held. First briefs to **Fahad** and **Ali**. 🚨 **The Santoku's facts changed on this batch** (never Hand-Forged, never Full-Tang, no metal named for the dragon), contradicting NK1193/1200/1203/1206 already with editors, and closing the copper/brass dragon and handle-species items. First batch since the count ruling: sharpeners 100,000, knives "Over 150,000", no mixing. Caps now written into briefs as routing constraints, with knowing overrides — **a cap line is not a gate failure, post as written**. "Laser" named in the Feather pattern-origin ban for the first time. ⚠️ Empty Visual cells worst on the two new editors' briefs (NK1227 nine rows, NK1225 six, NK1226 two) plus a garbled cell in NK1228. Ran through heavy connector churn and worker restarts; **post-then-write-both-fields held** — 11 flips re-issued, zero duplicate posts. Mark re-sent the go signal several times mid-sweep: same signal, not a second pass. |
