@@ -7483,8 +7483,20 @@ add one."* That **contradicts briefs already in editors' hands** — NK1193, NK1
 NK1203 and NK1206 all say "Hand-Forged" for the Santoku. It also **closes two items this
 doc had been carrying**: the copper/brass dragon conflict (resolved by removing the claim
 rather than picking a metal) and "no wood species for the handle" vs Andy naming rosewood
-(Mark now names rosewood himself). Reported to Mark, not acted on: the fix, if any, is
-to the briefs already out, which is his call.
+(Mark now names rosewood himself). Reported to Mark, not acted on. **He ruled: *"Leave them"*** — the four
+briefs already with editors keep the Hand-Forged line, and get no correction and no
+thread note.
+
+✅ **So: a product fact that changes mid-flight does not reach back.** New briefs
+carry the new fact; briefs already posted stay as they were written. This matches the
+standing rule that a brief edit gets no thread note, and the reasoning behind
+*"accept them as shipped"* — work already in an editor's hands is not re-opened
+over a claim. **Do not raise the NK1193/1200/1203/1206 Hand-Forged line again**, and
+do not chase the same shape on a later fact change: report it once, in the run where
+the facts change, then let the old briefs run. What stays open is only the wider
+question of whether a *bigger* contradiction would be handled differently — Mark
+has not been asked that, and this ruling is not evidence either way, so a future case
+gets reported on its own terms rather than decided from here.
 
 ✅ **First batch since the customer-count ruling, and it holds.** All three sharpener
 briefs carry **100,000**; every knife brief says **"Over 150,000"**. No mixing.
